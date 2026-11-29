@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>COMET 1.2.0 분석 — SAIN zzap과 비교</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+img { max-width: 100%; }
+.home { font-family: var(--font-mono); font-size: 13px; color: var(--accent); text-decoration: none; }
+.home:hover { text-decoration: underline; }
+/* Layout: one reading column (~70ch), summary table first, then one section per mod, then compatibility + advice. */
+:root {
+  --bg: #f3f4f1;
+  --surface: #ffffff;
+  --fg: #1d2421;
+  --muted: #5a6560;
+  --line: #d6dbd6;
+  --accent: #3f6b4f;
+  --warn: #9a5b00;
+  --warn-bg: #fbf1df;
+  --bad: #a3322a;
+  --bad-bg: #f8e5e3;
+  --good: #2f6b3f;
+  --good-bg: #e3f0e6;
+  --font-body: "IBM Plex Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #151a18; --surface: #1c2320; --fg: #e3e8e4; --muted: #9aa69f; --line: #2e3833;
+    --accent: #8cc49d; --warn: #e6b45a; --warn-bg: #2e2617; --bad: #f08a80; --bad-bg: #321d1b;
+    --good: #8cc49d; --good-bg: #1b2d21; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #151a18; --surface: #1c2320; --fg: #e3e8e4; --muted: #9aa69f; --line: #2e3833;
+  --accent: #8cc49d; --warn: #e6b45a; --warn-bg: #2e2617; --bad: #f08a80; --bad-bg: #321d1b;
+  --good: #8cc49d; --good-bg: #1b2d21; color-scheme: dark;
+}
+body {
+  background: var(--bg); color: var(--fg); font-family: var(--font-body);
+  font-size: 16px; line-height: 1.7;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 32px 64px;
+}
+[hidden] { display: none !important; }
+.wrap { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px; }
+header { display: flex; flex-direction: column; gap: 12px; }
+.topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.kicker { font-family: var(--font-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.lang { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.lang button {
+  font: 500 13px var(--font-mono); padding: 6px 14px; border: 0; background: var(--surface);
+  color: var(--muted); cursor: pointer;
+}
+.lang button[aria-pressed="true"] { background: var(--accent); color: var(--bg); }
+.lang button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+h1 { font-size: clamp(26px, 5vw, 34px); line-height: 1.25; margin: 0; text-wrap: balance; font-weight: 700; }
+h2 { font-size: 22px; margin: 0; text-wrap: balance; }
+h3 { font-size: 16px; margin: 0; color: var(--accent); }
+p { margin: 0; }
+.lede { color: var(--muted); }
+.meta { font-family: var(--font-mono); font-size: 13px; color: var(--muted); }
+section { display: flex; flex-direction: column; gap: 16px; }
+section > .block { display: flex; flex-direction: column; gap: 8px; }
+.modhead { display: flex; flex-direction: column; gap: 4px; border-top: 2px solid var(--fg); padding-top: 16px; }
+.ver { font-family: var(--font-mono); font-size: 13px; color: var(--muted); }
+ul { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 6px; }
+ol { margin: 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: 6px; }
+code, .num { font-family: var(--font-mono); font-size: .9em; }
+.num { font-variant-numeric: tabular-nums; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 520px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+th { font-size: 13px; color: var(--muted); font-weight: 500; }
+td:first-child { font-weight: 500; white-space: nowrap; }
+.pill { display: inline-block; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 999px; margin-right: 6px; white-space: nowrap; }
+.ok { background: var(--good-bg); color: var(--good); }
+.mid { background: var(--warn-bg); color: var(--warn); }
+.no { background: var(--bad-bg); color: var(--bad); }
+.note { background: var(--warn-bg); border-left: 3px solid var(--warn); padding: 12px 16px; border-radius: 0 6px 6px 0; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 24px; }
+.two > div { min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+@media (max-width: 600px) { .two { grid-template-columns: 1fr; } }
+footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 16px; display: flex; flex-direction: column; gap: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<!-- ===================== KOREAN ===================== -->
+<div data-lang="ko" class="wrap" style="gap:40px">
+<header>
+  <div class="topbar">
+    <a class="home" href="../../index.html#ko">← SPT-UserModIntel 목록</a>
+    <div class="lang" role="group" aria-label="언어">
+      <button type="button" data-set="ko">한국어</button>
+      <button type="button" data-set="en">English</button>
+    </div>
+  </div>
+  <h1>COMET 1.2.0 분석 — SAIN zzap과 무엇이 다른가</h1>
+  <p class="lede">COMET은 PMC를 진짜 사람처럼 싸우게 만드는 봇 전술 모드입니다. 같은 일을 하는 SAIN zzap과 작동 방식이 어떻게 다른지, zzap에서 무엇이 빠지고 무엇이 새로 들어갔는지를 소스 코드로 직접 대조했습니다.</p>
+  <p class="meta">제작자 Chazut · MIT 라이선스 · COMET 1.2.0 (커밋 0812238, 2026-11-28) · 비교 대상 SAIN zzap Remix7.6 (커밋 d8655293) · SPT 4.1.6 · 분석 2026-11-29</p>
+</header>
+
+<section>
+  <h2>결론 먼저</h2>
+  <ul>
+    <li><b>COMET 1.2.0은 사실상 "zzap 전술을 공식 SAIN용 별도 모드로 옮긴 것"에 Chazut의 추가 기능을 더한 것입니다.</b> COMET 저장소의 <code>SOURCE_BASELINE.md</code> 제목이 "zzap behavior baseline"이고, 기준 커밋으로 zzap Remix7.6(<code>d8655293</code>)을 적어 두었습니다. README와 <code>THIRD_PARTY_NOTICES.md</code>에도 "전투 전술 대부분은 R_F가 설계했고 허락을 받아 가져왔다"고 표기되어 있습니다.</li>
+    <li><b>두 모드는 같이 쓸 수 없습니다.</b> COMET은 시작할 때 <code>SAIN.dll</code>의 지문(SHA-256)을 확인하고, 공식 SAIN 4.5.1이 아니면 스스로 꺼집니다. zzap은 SAIN 자체를 고친 판이므로 COMET이 꺼집니다.</li>
+    <li><b>가장 큰 차이는 "누구에게 적용되나"입니다.</b> zzap은 모든 봇(스캐브·보스·레이더 포함, 봇 종류별 켬/끔)에, COMET은 PMC와 AI 플레이어 스캐브에만 적용됩니다.</li>
+    <li>11-14 베타 1 이후 178개 커밋이 쌓였습니다(1.0.0 → 1.1.0 → 1.2.0). 그사이 COMET이 따로 붙였던 추가 제한을 대부분 걷어내고 zzap 규칙으로 되돌렸습니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>작동 방식 한눈에 보기</h2>
+  <div class="scroll"><table>
+    <thead><tr><th></th><th>SAIN zzap</th><th>COMET 1.2.0</th></tr></thead>
+    <tbody>
+      <tr><td>정체</td><td>SAIN 자체를 고친 비공식 포크입니다. SAIN 파일을 통째로 바꿔 끼웁니다.</td><td>공식 SAIN 4.5.1 위에 얹는 별도 모드입니다. SAIN 파일은 그대로 둡니다.</td></tr>
+      <tr><td>끼어드는 방법</td><td>SAIN 코드를 직접 고칩니다.</td><td>SAIN·게임 함수 327곳에 끼어드는 패치(Harmony)로 동작을 바꾸고, 전술이 끝나면 SAIN에 조종을 돌려줍니다. 그중 12곳은 함수 안 명령을 직접 고치는 방식(트랜스파일러)입니다.</td></tr>
+      <tr><td>적용 봇</td><td>모든 봇. 봇 종류별로 전술을 켜고 끌 수 있고, 기본값은 "스캐브는 근접전 전술 제외"입니다.</td><td>PMC와 AI 플레이어 스캐브만. 일반 스캐브·보스·호위병·레이더 등은 원래 SAIN 그대로입니다.</td></tr>
+      <tr><td>설정 화면</td><td>게임 안 F6 창과 웹. ZZAP 탭에 쉬운 켬/끔 스위치 26개.</td><td>웹 편집기(<code>127.0.0.1:6969/comet</code>). 모듈 106개, 설정 889개. 난이도 Hard(기본)·Normal·Easy.</td></tr>
+      <tr><td>프리셋</td><td>zzap 프리셋을 같이 줍니다(TwitchPlayers 사격값, ORBIT 성격 분포).</td><td>SAIN 프리셋은 주지 않습니다. 사용자가 쓰던 SAIN 프리셋을 그대로 씁니다.</td></tr>
+      <tr><td>기록·시험</td><td>레이드 일지, 진단 로그, 자동 레이드 시험장(SimLab).</td><td>전투·무기·조종 일지, 결정 횟수 집계, Raid Review·Satellite 재생 데이터. 시험 코드 약 8.2만 줄.</td></tr>
+      <tr><td>코드 크기</td><td>SAIN 전체 포함 약 11.2만 줄.</td><td>클라 약 6.5만 줄 + 공용 약 3만 줄 + 서버 약 1,600줄.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <div class="modhead"><h2>zzap에 있는데 COMET에서 빠진 것</h2></div>
+  <ol>
+    <li><b>스캐브·보스·호위병·레이더·로그용 전술.</b> COMET은 PMC와 플레이어 스캐브만 맡습니다. 예외는 하나뿐입니다: 맞았을 때의 반응(P07)만 등록된 다른 봇 종류에도 적용합니다.</li>
+    <li><b>레이드를 넘는 플레이어 학습.</b> zzap의 "내 플레이 스타일에 적응"(<code>PlayerStyle.AdaptEnabled</code>·<code>LearnFromOutcomes</code>)은 일부러 뺐습니다. COMET의 기억(E03·E04)은 "이번 교전 안에서만" 유지됩니다.</li>
+    <li><b>문 몸통박치기.</b> zzap의 doordash·DualSideDoorBreach 기반 박치기(<code>BotRamEnabled</code>·<code>DoorModRam</code>)는 제외했습니다. 대신 게임 원래의 문 발차기 동작을 기다리는 방식을 씁니다.</li>
+    <li><b>zzap 프리셋.</b> 사격·조준·반응 값과 성격 분포가 들어 있는 프리셋은 없습니다. README는 TwitchPlayers 프리셋을 추천합니다.</li>
+    <li><b>zzap 전용 세부 스위치.</b> 봇 종류별 켬/끔(<code>SAINZzapBotSettings</code>) 같은 포크 전용 스위치는 "옮기지 않는다"고 적혀 있습니다. COMET은 "PMC 켬/끔"과 "플레이어 스캐브 켬/끔" 두 개만 있습니다.</li>
+    <li><b>게임 안 설정 창과 SimLab.</b> F6의 ZZAP 탭과 자동 레이드 시험장은 없고, 웹 편집기와 자체 시험 코드로 대신합니다.</li>
+  </ol>
+</section>
+
+<section>
+  <div class="modhead"><h2>COMET에 새로 들어간 것 (zzap 코드에서 찾지 못한 것)</h2></div>
+  <div class="block">
+    <h3>보고 듣기</h3>
+    <ul>
+      <li><b>빛에 따른 첫 발견.</b> 어두운 곳에 있으면 플레이어든 봇이든 처음 발견되는 시간이 늦어집니다. 야간투시경과 무기 라이트도 따집니다. 끌 수 있습니다(<code>LightBasedDetection</code>). zzap에는 매복 중 라이트 끄기만 있습니다.</li>
+      <li><b>걸음마다 다른 발소리 거리.</b> 헤드셋을 쓴 봇 기준으로 살금살금 5 m, 걷기 20 m, 달리기 30 m까지 들립니다. 비·벽·층·장비가 거리를 줄입니다.</li>
+    </ul>
+  </div>
+  <div class="block">
+    <h3>무기·탄창</h3>
+    <ul>
+      <li><b>버린 탄창 다시 줍기.</b> 급하게 탄창을 버리고 장전한 봇이 교전 뒤 15 m 안이면 그 탄창(남은 탄 포함)을 주우러 갑니다.</li>
+      <li><b>손해 보는 탄창 교체 막기.</b> 22발 든 탄창을 빼고 10발짜리를 넣는 일을 막습니다.</li>
+      <li><b>탄 종류 확인.</b> 겉모양만 맞는 탄창(.300 탄이 든 STANAG를 5.56 M4에)을 쓰지 않습니다.</li>
+      <li><b>고개 돌린 적에게 첫 한 발.</b> 상대(보스 포함)가 다른 곳을 보고 있으면 10 m에서 1초, 100 m에서 2초 조준한 뒤 한 발을 쏩니다. 상대가 돌아보거나 총을 맞으면 바로 반응합니다.</li>
+    </ul>
+  </div>
+  <div class="block">
+    <h3>판단·엄폐</h3>
+    <ul>
+      <li><b>보스·호위·세력 알아보기.</b> 보스, 호위병, RUAF·UNTAR·ISB·Black Division 병사를 보면 "근처에 더 있다"고 보고 조심합니다. 레이드 초반일수록 강합니다.</li>
+      <li><b>계절에 맞는 엄폐.</b> 가을·겨울의 잎 없는 덤불은 엄폐로 치지 않습니다. 굵은 나무와 벽은 그대로 씁니다.</li>
+      <li><b>맞는 자리에서 빠져나오기.</b> 엄폐가 들킨 뒤 같은 자리에서 또 맞으면 상대에게 안 보이는 곳으로 달려갑니다(Ground Zero 광고판 뒤에서 맞다 죽은 제보 대응).</li>
+      <li><b>닿을 수 없는 적 놓아주기.</b> 길이 없는 적을 45초 동안 아무 새 정보 없이 붙잡고 있으면 놓아줍니다(Shoreline에서 9분 넘게 멈춘 사례 대응).</li>
+      <li><b>반복 피킹 기억(E03).</b> 같은 창문을 계속 피킹하면 다음 피킹에 대비합니다.</li>
+    </ul>
+  </div>
+  <div class="block">
+    <h3>분대</h3>
+    <ul>
+      <li><b>건물 포위(S11).</b> 적이 들어간 건물의 출구를 분대가 전부 지킬 수 있으면 출구마다 한 명씩 서서 기다립니다.</li>
+      <li><b>수류탄 견제(S10).</b> 플레이어가 분대를 쏘면, 플레이어 눈에 안 띄는 분대원이 수류탄을 던지고 다른 한 명은 그 각도를 지킵니다.</li>
+    </ul>
+  </div>
+  <div class="block">
+    <h3>안정성·연동</h3>
+    <ul>
+      <li><b>오류 격리.</b> 한 모듈에서 오류가 나면 그 봇의 그 모듈만 끄고 SAIN에 넘깁니다. 다른 봇은 계속 정상입니다.</li>
+      <li><b>다른 모드 연동.</b> Fika(호스트만 판단), ORBIT 유령 모드, Questing Bots 잠들기, Raid Review·Satellite 재생, HORIZON 실시간 행동 표시.</li>
+      <li><b>웹 편집기.</b> 전술 하나하나를 켜고 끄고, 내 프리셋을 저장·불러오기·공유합니다.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="modhead"><h2>같은 전술인데 COMET이 일부러 다르게 만든 것</h2></div>
+  <ul>
+    <li><b>긴급 장전 조건.</b> zzap은 적이 보이기만 하면 "급함"으로 보고 탄창을 버립니다. COMET은 "탄이 적고 + 당장 압박을 받을 때"만 버립니다(Reserve에서 탄 절반 남은 탄창을 버리고, 81.6 m 떨어진 적에도 버린 기록이 근거).</li>
+    <li><b>2인 분대 마지막 생존자.</b> 동료가 죽어 혼자 남아도 복수 반응(S05)을 할 수 있습니다. zzap은 분대원이 둘 이상 남아 있어야 합니다.</li>
+    <li><b>다른 입구로 진입(S02).</b> 목표까지 거리를 위아래까지 포함해(3D) 잽니다. zzap은 수평 거리만 잽니다. 그래서 목표 바로 위·아래층에 있으면 COMET 봇은 계속 움직입니다.</li>
+    <li><b>엄폐 대처 두 가지.</b> 위 "맞는 자리에서 빠져나오기"와 "닿을 수 없는 적 놓아주기"는 COMET이 "승인된 차이"로 따로 표시한 부분입니다.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="modhead"><h2>COMET이 찾아낸, zzap에도 있는 문제 (고칠 후보)</h2></div>
+  <p>COMET 문서에는 레이드 기록으로 확인한 문제 중 "공식 SAIN과 zzap 둘 다 같다"고 적힌 것이 있습니다. zzap에서 직접 확인하지는 않았으므로 <b>후보</b>입니다.</p>
+  <ol>
+    <li><b>달리기가 걷기보다 덜 들림.</b> Factory에서 같은 PMC의 달리기는 5.85 m, 걷기는 10.47 m까지 들렸습니다. 소리 크기(0.475 대 0.85)가 거리에 곱해지기 때문입니다.</li>
+    <li><b>긴급 탄창 버리기가 너무 쉽게 발동.</b> 탄 10/20 남은 탄창, 81.6 m 떨어진 적에도 버렸습니다.</li>
+    <li><b>탄 많은 탄창을 적은 탄창으로 교체.</b> 22발을 빼고 10발을 넣었습니다(게임이 고른 탄창을 그대로 받아들임).</li>
+    <li><b>탄 종류가 안 맞는 탄창.</b> .300 탄이 든 탄창을 5.56 총에 넣고 사격을 멈췄습니다.</li>
+    <li><b>들킨 엄폐에 계속 머무름.</b> 다른 엄폐를 못 찾으면 그 자리에서 맞다가 죽습니다.</li>
+    <li><b>닿을 수 없는 적을 오래 붙잡음.</b> zzap의 멈춤 감시가 잡지 못하는 경우(엄폐는 있고 길이 반만 있을 때)입니다.</li>
+    <li><b>잎 없는 덤불을 엄폐로 씀.</b> 계절을 따지지 않습니다.</li>
+    <li><b>손전등 감지 계산 오류.</b> 방향 값이 정규화되지 않고 거리가 1 m로 고정된 부분이 원래 SAIN에서 물려받은 채로 있습니다.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>무엇을 고르면 되나</h2>
+  <div class="two">
+    <div>
+      <h3>SAIN zzap이 맞는 경우</h3>
+      <ul>
+        <li>스캐브·보스까지 모든 봇이 달라지길 원할 때</li>
+        <li>내 플레이 스타일을 레이드 사이에 배우는 봇을 원할 때</li>
+        <li>문 몸통박치기, zzap 프리셋을 그대로 쓰고 싶을 때</li>
+        <li>게임 안 F6 창에서 바로 설정하고 싶을 때</li>
+      </ul>
+    </div>
+    <div>
+      <h3>COMET이 맞는 경우</h3>
+      <ul>
+        <li>공식 SAIN을 그대로 두고 싶을 때(다른 SAIN 애드온과의 호환)</li>
+        <li>PMC만 똑똑해지고 스캐브·보스는 원래대로 두고 싶을 때</li>
+        <li>Fika, Satellite·Raid Review, HORIZON을 같이 쓸 때</li>
+        <li>빛·발소리·포위·수류탄 견제 같은 새 기능을 원할 때</li>
+      </ul>
+    </div>
+  </div>
+  <p class="note">두 모드는 동시에 설치하지 마십시오. zzap이 깔려 있으면 COMET이 스스로 꺼질 뿐 오류는 나지 않지만, COMET 기능은 하나도 동작하지 않습니다.</p>
+</section>
+
+<footer>
+  <p>방법: COMET 저장소(Chazut/COMET) 1.2.0 소스와 SAIN zzap 소스를 직접 대조했습니다. 설정 목록(<code>EditorCatalog.json</code>), 기준 문서(<code>SOURCE_BASELINE.md</code>), 대상 봇 조건(<code>BotEligibility.cs</code>), SAIN 확인 코드(<code>IntegrationAdapter.cs</code>)를 읽고, "새 기능"은 zzap 코드에서 해당 이름·동작을 검색해 없음을 확인했습니다.</p>
+  <p>한계: 게임 안에서 두 모드를 돌려 비교하지는 않았습니다. 레이드 사례 수치는 COMET 문서에 적힌 값입니다.</p>
+</footer>
+</div>
+
+<!-- ===================== ENGLISH ===================== -->
+<div data-lang="en" class="wrap" style="gap:40px" hidden>
+<header>
+  <div class="topbar">
+    <a class="home" href="../../index.html#en">← SPT-UserModIntel list</a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set="ko">한국어</button>
+      <button type="button" data-set="en">English</button>
+    </div>
+  </div>
+  <h1>COMET 1.2.0 review — how it differs from SAIN zzap</h1>
+  <p class="lede">COMET is a bot tactics mod that makes PMCs fight more like real players. This review compares it with SAIN zzap, which does a similar job: how each one works, what COMET dropped from zzap and what it added. Both were checked directly in source code.</p>
+  <p class="meta">Author Chazut · MIT license · COMET 1.2.0 (commit 0812238, 2026-11-28) · compared with SAIN zzap Remix7.6 (commit d8655293) · SPT 4.1.6 · reviewed 2026-11-29</p>
+</header>
+
+<section>
+  <h2>Short answer</h2>
+  <ul>
+    <li><b>COMET 1.2.0 is essentially zzap's tactics moved into a standalone mod for official SAIN, plus Chazut's own additions.</b> COMET's <code>SOURCE_BASELINE.md</code> is titled "zzap behavior baseline" and pins zzap Remix7.6 (<code>d8655293</code>). The README and <code>THIRD_PARTY_NOTICES.md</code> say R_F designed most of the combat tactics and gave permission to reuse them.</li>
+    <li><b>You cannot run both.</b> At startup COMET checks the SHA-256 fingerprint of <code>SAIN.dll</code> and turns itself off unless it is official SAIN 4.5.1. zzap is a modified SAIN, so COMET switches off.</li>
+    <li><b>The biggest difference is who it affects.</b> zzap applies to every bot (scavs, bosses and raiders too, with per-bot-type switches). COMET only applies to PMCs and AI player scavs.</li>
+    <li>178 commits landed after beta 1 on 11-14 (1.0.0 → 1.1.0 → 1.2.0). Most of the extra restrictions COMET had added were removed and replaced with zzap's rules.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>How they work, at a glance</h2>
+  <div class="scroll"><table>
+    <thead><tr><th></th><th>SAIN zzap</th><th>COMET 1.2.0</th></tr></thead>
+    <tbody>
+      <tr><td>What it is</td><td>An unofficial fork that changes SAIN itself. It replaces the SAIN files.</td><td>A separate mod on top of official SAIN 4.5.1. SAIN's files stay untouched.</td></tr>
+      <tr><td>How it hooks in</td><td>Edits SAIN's code directly.</td><td>Harmony patches on 327 SAIN and game methods, handing control back to SAIN when a tactic ends. 12 of them rewrite instructions inside a method (transpilers).</td></tr>
+      <tr><td>Bots affected</td><td>All bots, with per-bot-type switches. By default scavs skip the close-combat tactics.</td><td>PMCs and AI player scavs only. Ordinary scavs, bosses, guards and raiders keep stock SAIN.</td></tr>
+      <tr><td>Settings</td><td>In-game F6 window and web. 26 simple on/off switches on the ZZAP tab.</td><td>Web editor (<code>127.0.0.1:6969/comet</code>). 106 modules, 889 settings. Difficulty Hard (default), Normal, Easy.</td></tr>
+      <tr><td>Presets</td><td>Ships zzap presets (TwitchPlayers aim values, ORBIT personality mix).</td><td>No SAIN preset. Uses whatever SAIN preset you already run.</td></tr>
+      <tr><td>Logs and tests</td><td>Raid journal, diagnostic logs, automated raid test lab (SimLab).</td><td>Combat, weapon and control journals, decision counters, Raid Review and Satellite replay data. About 82k lines of tests.</td></tr>
+      <tr><td>Code size</td><td>About 112k lines including all of SAIN.</td><td>About 65k client + 30k shared + 1.6k server lines.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <div class="modhead"><h2>In zzap, but not in COMET</h2></div>
+  <ol>
+    <li><b>Tactics for scavs, bosses, guards, raiders and rogues.</b> COMET only drives PMCs and player scavs. One exception: the reaction to being hit (P07) also applies to other registered bot types.</li>
+    <li><b>Learning the player across raids.</b> zzap's "adapt to my play style" (<code>PlayerStyle.AdaptEnabled</code>, <code>LearnFromOutcomes</code>) was left out on purpose. COMET's memory (E03, E04) lasts only for the current fight.</li>
+    <li><b>Door ramming.</b> zzap's ramming based on doordash and DualSideDoorBreach (<code>BotRamEnabled</code>, <code>DoorModRam</code>) is excluded. COMET waits for the game's own door kick animation instead.</li>
+    <li><b>zzap presets.</b> No preset with aim, reaction and personality values. The README recommends the TwitchPlayers preset.</li>
+    <li><b>zzap-only fine switches.</b> Fork-only switches such as per-bot-type toggles (<code>SAINZzapBotSettings</code>) are stated to stay out of the port. COMET has just two: PMCs on/off and player scavs on/off.</li>
+    <li><b>In-game settings tab and SimLab.</b> No F6 ZZAP tab and no automated raid lab; COMET uses its web editor and its own tests.</li>
+  </ol>
+</section>
+
+<section>
+  <div class="modhead"><h2>New in COMET (not found in zzap's code)</h2></div>
+  <div class="block">
+    <h3>Sight and sound</h3>
+    <ul>
+      <li><b>Light-based first detection.</b> Standing in shadow delays first detection for players and bots alike. NVGs and weapon lights count. Can be turned off (<code>LightBasedDetection</code>). zzap only has lights off during ambush.</li>
+      <li><b>Footstep range by gait.</b> For a listener with a headset: quiet steps 5 m, walking 20 m, sprinting 30 m. Rain, walls, floors and gear shorten it.</li>
+    </ul>
+  </div>
+  <div class="block">
+    <h3>Weapons and magazines</h3>
+    <ul>
+      <li><b>Picking up a dropped magazine.</b> After an emergency reload, a bot within 15 m goes back for that magazine and its remaining rounds after the fight.</li>
+      <li><b>No losing swaps.</b> Stops a bot from pulling a 22-round mag to insert a 10-round one.</li>
+      <li><b>Ammo type check.</b> A mag that only looks compatible (.300 rounds in a STANAG for a 5.56 M4) is not used.</li>
+      <li><b>Opening shot on a distracted enemy.</b> If the target (bosses included) is looking away, the PMC aims 1 s at 10 m up to 2 s at 100 m and takes one shot. It reacts at once if the target turns or it gets shot.</li>
+    </ul>
+  </div>
+  <div class="block">
+    <h3>Decisions and cover</h3>
+    <ul>
+      <li><b>Recognizing bosses, guards and factions.</b> Seeing a boss, a guard or a RUAF, UNTAR, ISB or Black Division soldier means "there are more nearby", strongest early in the raid.</li>
+      <li><b>Seasonal cover.</b> Bare bushes in autumn and winter are not cover. Solid trunks and walls still are.</li>
+      <li><b>Leaving a spot that keeps getting hit.</b> If a bot keeps taking hits after its cover is spotted, it sprints to a point hidden from the shooter (answer to a Ground Zero billboard report).</li>
+      <li><b>Letting go of an unreachable enemy.</b> After 45 s of idle cover seeking with no new info and no path, the bot drops that contact (answer to a 9-minute stall on Shoreline).</li>
+      <li><b>Remembering repeated peeks (E03).</b> Keep peeking the same window and the bot gets ready for the next peek.</li>
+    </ul>
+  </div>
+  <div class="block">
+    <h3>Squad</h3>
+    <ul>
+      <li><b>Building siege (S11).</b> If the squad can cover every exit of the building the enemy went into, each member takes an exit and waits.</li>
+      <li><b>Grenade suppression (S10).</b> When the player fires on the squad, a member out of the player's sight throws a grenade while another holds the angle.</li>
+    </ul>
+  </div>
+  <div class="block">
+    <h3>Reliability and integrations</h3>
+    <ul>
+      <li><b>Fault isolation.</b> If one module errors, only that module is disabled for that bot and SAIN takes over. Other bots carry on.</li>
+      <li><b>Other mods.</b> Fika (host decides), ORBIT Ghost Mode, Questing Bots sleep, Raid Review and Satellite replay, HORIZON live action labels.</li>
+      <li><b>Web editor.</b> Toggle each tactic, save, import and share personal presets.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="modhead"><h2>Same tactic, deliberately different in COMET</h2></div>
+  <ul>
+    <li><b>Emergency reload trigger.</b> zzap treats any visible enemy as urgent and drops the mag. COMET drops it only when ammo is low and the bot is under immediate pressure (Reserve records: a mag with half its rounds dropped, and a drop with the enemy 81.6 m away).</li>
+    <li><b>Last survivor of a duo.</b> A lone survivor can still react to the teammate's death (S05). zzap needs at least two listed squad members.</li>
+    <li><b>Entering through another access (S02).</b> COMET measures the distance to the goal in 3D; zzap measures it flat. A COMET bot directly above or below the goal keeps moving.</li>
+    <li><b>Two cover changes.</b> "Leaving a spot that keeps getting hit" and "letting go of an unreachable enemy" above are marked by COMET as approved differences.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="modhead"><h2>Problems COMET found that zzap also has (fix candidates)</h2></div>
+  <p>COMET's notes list issues, confirmed from raid records, that are stated to be the same in official SAIN and zzap. They were not re-checked in zzap, so treat them as <b>candidates</b>.</p>
+  <ol>
+    <li><b>Sprinting is heard less than walking.</b> On Factory, the same PMC's sprint carried 5.85 m and its footsteps 10.47 m, because the sound volume (0.475 vs 0.85) multiplies the range.</li>
+    <li><b>Emergency mag drops fire too easily.</b> Mags with 10 of 20 rounds dropped, even with the enemy 81.6 m away.</li>
+    <li><b>Swapping a fuller mag for an emptier one.</b> 22 rounds out, 10 in (the game's pick is accepted as is).</li>
+    <li><b>Wrong ammo in a matching mag.</b> A mag of .300 rounds went into a 5.56 gun and the bot stopped firing.</li>
+    <li><b>Staying in spotted cover.</b> With no other cover found, the bot stays and gets hit until it dies.</li>
+    <li><b>Holding an unreachable enemy for a long time.</b> A case zzap's stall watch does not catch (cover occupied, partial path).</li>
+    <li><b>Bare bushes used as cover.</b> Season is ignored.</li>
+    <li><b>Flashlight detection math.</b> An unnormalized direction and a fixed 1 m range inherited from original SAIN.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Which one to pick</h2>
+  <div class="two">
+    <div>
+      <h3>SAIN zzap fits if</h3>
+      <ul>
+        <li>you want every bot changed, scavs and bosses included</li>
+        <li>you want bots that learn your style between raids</li>
+        <li>you want door ramming and the zzap presets</li>
+        <li>you like setting things in the in-game F6 window</li>
+      </ul>
+    </div>
+    <div>
+      <h3>COMET fits if</h3>
+      <ul>
+        <li>you want to keep official SAIN (compatibility with other SAIN add-ons)</li>
+        <li>you want smarter PMCs while scavs and bosses stay stock</li>
+        <li>you use Fika, Satellite or Raid Review, or HORIZON</li>
+        <li>you want the new light, footstep, siege and grenade suppression features</li>
+      </ul>
+    </div>
+  </div>
+  <p class="note">Do not install both. With zzap present COMET simply turns itself off without errors, but none of its features will run.</p>
+</section>
+
+<footer>
+  <p>Method: the COMET 1.2.0 source (Chazut/COMET) and the SAIN zzap source were compared directly: the settings catalog (<code>EditorCatalog.json</code>), the baseline document (<code>SOURCE_BASELINE.md</code>), the bot scope check (<code>BotEligibility.cs</code>) and the SAIN check (<code>IntegrationAdapter.cs</code>). Each "new" feature was searched for in zzap's code by name and behavior.</p>
+  <p>Limits: the two mods were not run side by side in game. Raid figures are the ones written in COMET's notes.</p>
+</footer>
+</div>
+
+</div>
+
+<script>
+(function () {
+  var views = document.querySelectorAll('[data-lang]');
+  function show(lang) {
+    if (lang !== 'en') lang = 'ko';
+    views.forEach(function (v) { v.hidden = v.getAttribute('data-lang') !== lang; });
+    document.querySelectorAll('[data-set]').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-set') === lang ? 'true' : 'false');
+    });
+    document.documentElement.lang = lang;
+  }
+  document.querySelectorAll('[data-set]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var l = b.getAttribute('data-set');
+      show(l);
+      try { history.replaceState(null, '', '#' + l); } catch (e) {}
+      try { window.scrollTo(0, 0); } catch (e) {}
+    });
+  });
+  window.addEventListener('hashchange', function () { show(location.hash.slice(1)); });
+  var start = '';
+  try { start = location.hash.slice(1); } catch (e) {}
+  show(start);
+})();
+</script>
+</body>
+</html>

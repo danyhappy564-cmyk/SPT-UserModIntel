@@ -13,6 +13,7 @@ Each review explains what a mod actually does, its pros and cons, and whether it
 
 | Date | Mods | Game build | Verdict |
 |---|---|---|---|
+| 2026-11-29 | [COMET 1.2.0](https://danyhappy564-cmyk.github.io/SPT-UserModIntel/reports/2026-11-29-COMET/#en) | SPT 4.1.6 (official SAIN 4.5.1) | zzap's tactics as a standalone mod for official SAIN, plus new features. PMCs and player scavs only; cannot run with SAIN zzap |
 | 2026-11-07 | [FuckThisCulling 0.4.1 · Fuck These Optics 0.3.2](https://danyhappy564-cmyk.github.io/SPT-UserModIntel/reports/2026-11-07-FuckThisCulling-FuckTheseOptics/#en) | SPT 4.1 (EFT 0.16.9.40743) | Both only change rendering. Fine with SAIN; do not combine Fuck These Optics with PiP-Disabler |
 
 ## zzap mods change log (original · variant · port)

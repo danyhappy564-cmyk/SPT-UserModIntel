@@ -13,6 +13,7 @@ SPT(Single Player Tarkov)용 **다른 사람이 만든 모드**를 직접 풀어
 
 | 날짜 | 모드 | 게임 빌드 | 한 줄 결론 |
 |---|---|---|---|
+| 2026-11-29 | [COMET 1.2.0](https://danyhappy564-cmyk.github.io/SPT-UserModIntel/reports/2026-11-29-COMET/#ko) | SPT 4.1.6 (공식 SAIN 4.5.1) | zzap 전술을 공식 SAIN용 별도 모드로 옮기고 기능을 더함. PMC·플레이어 스캐브만, SAIN zzap과 함께 사용 불가 |
 | 2026-11-07 | [FuckThisCulling 0.4.1 · Fuck These Optics 0.3.2](https://danyhappy564-cmyk.github.io/SPT-UserModIntel/reports/2026-11-07-FuckThisCulling-FuckTheseOptics/#ko) | SPT 4.1 (EFT 0.16.9.40743) | 둘 다 그리기만 바꾸는 모드. SAIN과 함께 사용 가능, Fuck These Optics는 PiP-Disabler와 함께 쓰지 말 것 |
 
 ## zzap 모드 변경 기록 (오리지널 · 변형 · 포팅)
