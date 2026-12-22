@@ -4,9 +4,9 @@
    docsEn 영어 설명서 있음 · lang 게임 안 글자(ko 한국어만/en 영어만/both 한·영/multi 여러 언어/none 글자 없음) · langNote 언어 보충 ·
    v 확인 상태(game/part/server/build/none) · repo 우리 저장소 · orig 원작 주소 · pre 원본 선설치(주소) · dlDiscord 디스코드에서만 배포 ·
    donate 후원 버튼(오리지널 중 남의 코드를 안 쓴 것만 — 나랏말싸미 제외, 사용자 2026-11-08) · note 덧붙임 · site 소개 페이지{main 다운로드판용, arca 아카판용} · what 하는 일 · plus 강화한 점 · tl 날짜별 변경 [날짜, 한국어, English] ·
-   v5 SPT 5.0판 {st: yes 있음/wip 준비 중/map 맵이 게임에 들어 있음/no 4.1만, ver 판, ko·en 한 줄} */
+   v5 SPT 5.0판 {st: yes 있음/wip 준비 중/map 맵이 게임에 들어 있음/no 4.1만, ver 판, ko·en 한 줄, items 바뀐 점{ko,en}, known 참고{ko,en}, date 공개일, dl 5.0 릴리즈 태그, dl4 4.1 릴리즈 태그} */
 
-window.MODS_UPDATED = "2026-12-22";
+window.MODS_UPDATED = "2026-12-23";
 window.MODS = [
 {
   "site": {
@@ -161,9 +161,9 @@ window.MODS = [
   "kind": "v",
   "lang": "both",
   "v5": {
-    "st": "wip",
-    "ko": "SPT 5.0판을 준비하고 있습니다.",
-    "en": "An SPT 5.0 build is in the works."
+    "st": "no",
+    "ko": "SPT 5.0판은 아직 없습니다.",
+    "en": "There is no SPT 5.0 build yet."
   }
 },
 {
@@ -284,6 +284,11 @@ window.MODS = [
       "2026-09-15",
       "혈흔 오류 수정",
       "Blood decal error fixed"
+    ],
+    [
+      "2026-12-23",
+      "4.0.0 — SPT 5.0에서 쓰는 판 공개. 효과 파일을 5.0에 맞춤, 겹친 폭발 지워짐 고침",
+      "4.0.0 — SPT 5.0 build released. Effect files converted for 5.0, overlapping explosions fixed"
     ]
   ],
   "kind": "p",
@@ -293,7 +298,32 @@ window.MODS = [
     "st": "yes",
     "ver": "4.0.0",
     "ko": "효과 파일을 5.0에 맞춤, 겹친 폭발 지워짐 고침",
-    "en": "Effect files converted for 5.0, overlapping explosions fixed"
+    "en": "Effect files converted for 5.0, overlapping explosions fixed",
+    "items": {
+      "ko": [
+        "효과 파일을 5.0에 맞춤. 옛 파일은 5.0에서 효과가 보이지 않습니다.",
+        "화면 흐림을 5.0의 새 초점 흐림으로 다시 만듦",
+        "폭발이 겹칠 때 앞의 폭발이 지워지던 것 고침",
+        "동작하지 않던 \"Ambient Effect Particle Lifetime\"과 \"Fireball Density\" 설정이 이제 적용됨",
+        "이전 판의 설정 파일은 처음 한 번 기본값으로 되돌아갑니다."
+      ],
+      "en": [
+        "Effect files converted for SPT 5.0. The old files show nothing there.",
+        "Screen blur rebuilt on the new depth of field in SPT 5.0.",
+        "Fixed one explosion wiping out the previous one when they overlap.",
+        "\"Ambient Effect Particle Lifetime\" and \"Fireball Density\" now work; before, they did nothing.",
+        "A settings file from an older version is reset to defaults once."
+      ]
+    },
+    "date": "2026-12-23",
+    "known": {
+      "ko": [
+        "폭발·불꽃·피의 양 설정은 다음 레이드부터 적용됩니다."
+      ],
+      "en": [
+        "Explosion, spark and blood amount settings apply from the next raid."
+      ]
+    }
   }
 },
 {
@@ -336,6 +366,11 @@ window.MODS = [
       "2026-09-15",
       "커스텀 맵에서 모드가 꺼지던 문제 수정",
       "Fixed the mod dying on custom maps"
+    ],
+    [
+      "2026-12-23",
+      "4.0.0 — SPT 5.0에서 쓰는 판 공개. 5.0 그래픽 방식으로 다시 만듦, 맵별 값이 레이드 중에도 바로 적용",
+      "4.0.0 — SPT 5.0 build released. Rebuilt for 5.0 rendering, per-map values apply mid-raid"
     ]
   ],
   "kind": "p",
@@ -345,7 +380,24 @@ window.MODS = [
     "st": "yes",
     "ver": "4.0.0",
     "ko": "5.0 그래픽 방식으로 다시 만듦, 맵별 값이 레이드 중에도 바로 적용",
-    "en": "Rebuilt for 5.0 rendering, per-map values apply mid-raid"
+    "en": "Rebuilt for 5.0 rendering, per-map values apply mid-raid",
+    "items": {
+      "ko": [
+        "5.0의 새 그래픽 방식에 맞게 빛 번짐, 그늘, 모션 블러, 풀 거리, 등불 번짐을 다시 만듦",
+        "쇄빙선과 블랙아웃 랩 맵 설정 추가",
+        "맵별 값을 레이드 중에 바꿔도 바로 적용됨",
+        "5.0에 없는 별 모양 플레어와 모션 블러 품질 설정은 뺌",
+        "이전 판의 설정 파일은 처음 한 번 기본값으로 되돌아갑니다."
+      ],
+      "en": [
+        "Bloom, ambient occlusion, motion blur, grass distance and lamp glow rebuilt for the new rendering in SPT 5.0.",
+        "Added map settings for the Icebreaker and the blackout Lab.",
+        "Per-map values now apply right away, even during a raid.",
+        "Removed the star flare and motion blur quality settings, which SPT 5.0 no longer has.",
+        "A settings file from an older version is reset to defaults once."
+      ]
+    },
+    "date": "2026-12-23"
   }
 },
 {
@@ -390,6 +442,11 @@ window.MODS = [
       "2026-09-07",
       "SPT 4.1 포팅, 서버 모드가 설치 안 되던 문제 수정",
       "SPT 4.1 port, server mod now installs on build"
+    ],
+    [
+      "2026-12-23",
+      "3.0.0 — SPT 5.0에서 쓰는 판 공개. 가격 툴팁, 기능 그대로(Quick Sell도 3.0.0으로)",
+      "3.0.0 — SPT 5.0 build released. Price tooltips, same features (update Quick Sell too)"
     ]
   ],
   "kind": "v",
@@ -398,7 +455,22 @@ window.MODS = [
     "st": "yes",
     "ver": "3.0.0",
     "ko": "가격 툴팁, 기능 그대로(Quick Sell도 3.0.0으로)",
-    "en": "Price tooltips, same features (update Quick Sell too)"
+    "en": "Price tooltips, same features (update Quick Sell too)",
+    "items": {
+      "ko": [
+        "기능과 설정은 이전 판과 같습니다.",
+        "클라와 서버를 zip 하나로 합침",
+        "Quick Sell을 같이 쓰면 Quick Sell도 3.0.0으로 바꾸십시오."
+      ],
+      "en": [
+        "Features and settings are the same as before.",
+        "Client and server now come in one zip.",
+        "If you use Quick Sell, update it to 3.0.0 as well."
+      ]
+    },
+    "date": "2026-12-23",
+    "dl": "3.0.0",
+    "dl4": "4.1%28fix1%29"
   }
 },
 {
@@ -429,6 +501,11 @@ window.MODS = [
       "2026-08-31",
       "빌드 정리, 버전 표기 수정",
       "Build cleanup, version fixed"
+    ],
+    [
+      "2026-12-23",
+      "3.0.0 — SPT 5.0에서 쓰는 판 공개. Q+클릭 바로 팔기, 기능 그대로",
+      "3.0.0 — SPT 5.0 build released. Hold Q and click to sell, same features"
     ]
   ],
   "kind": "p",
@@ -437,7 +514,28 @@ window.MODS = [
     "st": "yes",
     "ver": "3.0.0",
     "ko": "Q+클릭 바로 팔기, 기능 그대로",
-    "en": "Hold Q and click to sell, same features"
+    "en": "Hold Q and click to sell, same features",
+    "items": {
+      "ko": [
+        "기능과 설정은 이전 판과 같습니다.",
+        "Show Me The Money 3.0.0이 필요합니다."
+      ],
+      "en": [
+        "Features and settings are the same as before.",
+        "Requires Show Me The Money 3.0.0."
+      ]
+    },
+    "date": "2026-12-23",
+    "known": {
+      "ko": [
+        "확인 창 없이 바로 팔립니다."
+      ],
+      "en": [
+        "Items sell without a confirmation window."
+      ]
+    },
+    "dl": "3.0.0",
+    "dl4": "fix1"
   }
 },
 {
@@ -466,6 +564,11 @@ window.MODS = [
       "2026-09-07",
       "SPT 4.1 포팅",
       "SPT 4.1 port"
+    ],
+    [
+      "2026-12-23",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개. 바꾼 거리가 레이드 중에도 바로 적용",
+      "2.0.0 — SPT 5.0 build released. Distance changes apply mid-raid"
     ]
   ],
   "kind": "p",
@@ -474,7 +577,20 @@ window.MODS = [
     "st": "yes",
     "ver": "2.0.0",
     "ko": "바꾼 거리가 레이드 중에도 바로 적용",
-    "en": "Distance changes apply mid-raid"
+    "en": "Distance changes apply mid-raid",
+    "items": {
+      "ko": [
+        "레이드 중에 F12에서 바꾼 거리가 바로 적용됨",
+        "기능과 설정은 이전 판과 같습니다."
+      ],
+      "en": [
+        "Distances changed in F12 now apply during the raid.",
+        "Features and settings are the same as before."
+      ]
+    },
+    "date": "2026-12-23",
+    "dl": "2.0.0",
+    "dl4": "4.1"
   }
 },
 {
@@ -507,6 +623,11 @@ window.MODS = [
       "2026-09-07",
       "SPT 4.1 포팅, 유료 스킵, 한국어",
       "SPT 4.1 port, paid skip, Korean"
+    ],
+    [
+      "2026-12-23",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개. 이미 끝난 목표에 돈을 받지 않음, 버튼 겹침 고침",
+      "2.0.0 — SPT 5.0 build released. No charge for finished objectives, buttons no longer pile up"
     ]
   ],
   "kind": "v",
@@ -515,7 +636,28 @@ window.MODS = [
     "st": "yes",
     "ver": "2.0.0",
     "ko": "이미 끝난 목표에 돈을 받지 않음, 버튼 겹침 고침",
-    "en": "No charge for finished objectives, buttons no longer pile up"
+    "en": "No charge for finished objectives, buttons no longer pile up",
+    "items": {
+      "ko": [
+        "확인창을 띄워 둔 사이 목표가 이미 끝났으면 돈을 받지 않음",
+        "퀘스트를 바꿔 볼 때 SKIP 버튼이 겹쳐 쌓이지 않음"
+      ],
+      "en": [
+        "You are not charged if the objective finishes while the confirm box is open.",
+        "SKIP buttons no longer pile up when you switch between quests."
+      ]
+    },
+    "date": "2026-12-23",
+    "known": {
+      "ko": [
+        "게임에서 SKIP 버튼을 직접 눌러 끝까지 진행하는 것은 아직 확인하지 못했습니다."
+      ],
+      "en": [
+        "Clicking SKIP all the way through in game has not been checked yet."
+      ]
+    },
+    "dl": "2.0.0",
+    "dl4": "1.0.0"
   }
 },
 {
@@ -546,6 +688,11 @@ window.MODS = [
       "2026-09-07",
       "SPT 4.1 포팅",
       "SPT 4.1 port"
+    ],
+    [
+      "2026-12-23",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개. 부품 비교 툴팁, 기능 그대로",
+      "2.0.0 — SPT 5.0 build released. Part comparison tooltip, same features"
     ]
   ],
   "kind": "p",
@@ -554,7 +701,18 @@ window.MODS = [
     "st": "yes",
     "ver": "2.0.0",
     "ko": "부품 비교 툴팁, 기능 그대로",
-    "en": "Part comparison tooltip, same features"
+    "en": "Part comparison tooltip, same features",
+    "items": {
+      "ko": [
+        "기능은 이전 판과 같습니다. 부품에 마우스를 올리면 비교, 왼쪽 Ctrl을 누르면 능력치가 나옵니다."
+      ],
+      "en": [
+        "Same features as before. Hover a part to compare it, hold left Ctrl to see its own stats."
+      ]
+    },
+    "date": "2026-12-23",
+    "dl": "2.0.0",
+    "dl4": "4.1"
   }
 },
 {
@@ -634,6 +792,11 @@ window.MODS = [
       "2026-09-08",
       "SPT 4.1 포팅 + 플리 탄약 표시",
       "SPT 4.1 port + flea ammo stats"
+    ],
+    [
+      "2026-12-23",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개. 탄약 정보·관통 등급 색 등 6개, 기능 그대로",
+      "2.0.0 — SPT 5.0 build released. Ammo info, penetration colors and five more, same features"
     ]
   ],
   "kind": "v",
@@ -642,7 +805,28 @@ window.MODS = [
     "st": "yes",
     "ver": "2.0.0",
     "ko": "탄약 정보·관통 등급 색 등 6개, 기능 그대로",
-    "en": "Ammo info, penetration colors and five more, same features"
+    "en": "Ammo info, penetration colors and five more, same features",
+    "items": {
+      "ko": [
+        "모드 6개의 기능은 이전 판과 같습니다. zip이 따로라서 원하는 것만 설치하면 됩니다.",
+        "ItemContextMenuExt는 CustomInteractions가 함께 있어야 합니다."
+      ],
+      "en": [
+        "All six mods keep the same features. Each has its own zip, so install only what you want.",
+        "ItemContextMenuExt needs CustomInteractions."
+      ]
+    },
+    "date": "2026-12-23",
+    "known": {
+      "ko": [
+        "MunitionsExpert를 뺀 나머지 5개는 기능마다 따로 눌러 보지는 않았습니다."
+      ],
+      "en": [
+        "The five other mods load fine, but their features have not been checked one by one."
+      ]
+    },
+    "dl": "2.0.0",
+    "dl4": "4.1"
   }
 },
 {
@@ -678,6 +862,11 @@ window.MODS = [
       "2026-09-09",
       "마지막에 실행되도록 순서 조정",
       "Load order: runs last"
+    ],
+    [
+      "2026-12-23",
+      "4.0.0 — SPT 5.0에서 쓰는 판 공개. 바뀐 5.0 퀘스트에 맞춘 기본 설정, 근접 무기·수류탄 조건 고침",
+      "4.0.0 — SPT 5.0 build released. Defaults match the changed 5.0 quests, melee and grenade conditions fixed"
     ]
   ],
   "kind": "p",
@@ -686,7 +875,24 @@ window.MODS = [
     "st": "yes",
     "ver": "4.0.0",
     "ko": "바뀐 5.0 퀘스트에 맞춘 기본 설정, 근접 무기·수류탄 조건 고침",
-    "en": "Defaults match the changed 5.0 quests, melee and grenade conditions fixed"
+    "en": "Defaults match the changed 5.0 quests, melee and grenade conditions fixed",
+    "items": {
+      "ko": [
+        "퀘스트 목표가 바뀐 5.0에 맞춰 기본 설정을 고침(The Punisher - Part 4, One-Way Ticket, Peacekeeping Mission 등). 옛 설정을 그대로 쓰면 엉뚱한 무기가 들어갔습니다.",
+        "\"근접 무기로 사살\"·\"수류탄으로 사살\" 조건에서 모드 무기가 빠지지 않게 함",
+        "다른 모드가 퀘스트나 무기를 다 추가한 뒤에 돌도록 순서를 뒤로 옮김",
+        "실시간 검사 화면의 퀘스트 탭이 비어 보이던 것 고침"
+      ],
+      "en": [
+        "Default settings updated for the quests SPT 5.0 changed (The Punisher - Part 4, One-Way Ticket, Peacekeeping Mission and more). The old settings added the wrong weapons.",
+        "Modded melee weapons and grenades are no longer missed in \"kill with a melee weapon\" and \"kill with a grenade\" conditions.",
+        "Runs later, after other mods have added their quests and weapons.",
+        "Fixed the empty quest tab in the live inspection page."
+      ]
+    },
+    "date": "2026-12-23",
+    "dl": "4.0.0",
+    "dl4": "4.1"
   }
 },
 {
@@ -715,6 +921,11 @@ window.MODS = [
       "2026-09-08",
       "SPT 4.1 포팅",
       "SPT 4.1 port"
+    ],
+    [
+      "2026-12-23",
+      "3.0.0 — SPT 5.0에서 쓰는 판 공개. 차량·승강기 안내 물체가 쌓이던 것 고침",
+      "3.0.0 — SPT 5.0 build released. Prompt objects no longer pile up at car and elevator exits"
     ]
   ],
   "kind": "p",
@@ -723,7 +934,26 @@ window.MODS = [
     "st": "yes",
     "ver": "3.0.0",
     "ko": "차량·승강기 안내 물체가 쌓이던 것 고침",
-    "en": "Prompt objects no longer pile up at car and elevator exits"
+    "en": "Prompt objects no longer pile up at car and elevator exits",
+    "items": {
+      "ko": [
+        "차량·승강기 탈출구를 쳐다볼 때마다 안내 물체가 쌓이던 것 고침"
+      ],
+      "en": [
+        "Fixed prompt objects piling up each time you looked at a car or elevator exit."
+      ]
+    },
+    "date": "2026-12-23",
+    "known": {
+      "ko": [
+        "기차 탈출에는 안내가 뜨지 않습니다."
+      ],
+      "en": [
+        "The train exit shows no prompt."
+      ]
+    },
+    "dl": "3.0.0",
+    "dl4": "4.1"
   }
 },
 {
@@ -754,6 +984,11 @@ window.MODS = [
       "2026-09-08",
       "SPT 4.1 포팅",
       "SPT 4.1 port"
+    ],
+    [
+      "2026-12-23",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개. 5.0 렌즈 방식에 맞춤, 배율 겹침 고침",
+      "2.0.0 — SPT 5.0 build released. Works with 5.0 lenses, multiplier no longer stacks"
     ]
   ],
   "kind": "p",
@@ -762,7 +997,20 @@ window.MODS = [
     "st": "yes",
     "ver": "2.0.0",
     "ko": "5.0 렌즈 방식에 맞춤, 배율 겹침 고침",
-    "en": "Works with 5.0 lenses, multiplier no longer stacks"
+    "en": "Works with 5.0 lenses, multiplier no longer stacks",
+    "items": {
+      "ko": [
+        "5.0은 스코프 렌즈를 그리는 방식이 달라, 실제로 그릴 때 쓰는 값을 바꾸도록 고침",
+        "같은 스코프가 여러 개여도 배율이 겹쳐 곱해지지 않음"
+      ],
+      "en": [
+        "SPT 5.0 draws scope lenses differently, so the mod now changes the value the game actually draws with.",
+        "The multiplier no longer stacks when you have several of the same scope."
+      ]
+    },
+    "date": "2026-12-23",
+    "dl": "2.0.0",
+    "dl4": "4.1"
   }
 },
 {
@@ -797,6 +1045,11 @@ window.MODS = [
       "2026-09-08",
       "SPT 4.1.5 포팅 + F12 실시간 조절",
       "SPT 4.1.5 port + live F12 tuning"
+    ],
+    [
+      "2026-12-23",
+      "4.0.0 — SPT 5.0에서 쓰는 판 공개. 빠져 있던 제퇴기 164개 포함",
+      "4.0.0 — SPT 5.0 build released. Now includes 164 missing muzzle brakes"
     ]
   ],
   "kind": "v",
@@ -805,7 +1058,28 @@ window.MODS = [
     "st": "yes",
     "ver": "4.0.0",
     "ko": "빠져 있던 제퇴기 164개 포함",
-    "en": "Now includes 164 missing muzzle brakes"
+    "en": "Now includes 164 missing muzzle brakes",
+    "items": {
+      "ko": [
+        "게임이 따로 분류한 제퇴기 164개가 총구 장치 조절에서 빠지던 것 고침",
+        "끄면 원래 값으로 돌아옴"
+      ],
+      "en": [
+        "Fixed 164 muzzle brakes being left out of the muzzle device settings.",
+        "Turning it off restores the original values."
+      ]
+    },
+    "date": "2026-12-23",
+    "known": {
+      "ko": [
+        "배수가 모두 1.0이라 설치만 하면 아무것도 바뀌지 않습니다."
+      ],
+      "en": [
+        "All multipliers start at 1.0, so nothing changes until you set them."
+      ]
+    },
+    "dl": "4.0.0",
+    "dl4": "4.1"
   }
 },
 {
@@ -852,6 +1126,11 @@ window.MODS = [
       "2026-10-10",
       "1.4.0~1.9.0 — 봇은 영향 없음, 이동 규칙, F12 한국어, 작업 모션, 디버그 로그 스위치, 한 줄 진행도·완료 효과음",
       "1.4.0–1.9.0 — bots unaffected, movement rules, Korean F12, work animation, debug switch, one-line progress and sound"
+    ],
+    [
+      "2026-12-23",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개. 야전 수리 키트 이름과 플리마켓 판매 고침",
+      "2.0.0 — SPT 5.0 build released. Field repair kit name and flea listing fixed"
     ]
   ],
   "kind": "v",
@@ -860,7 +1139,22 @@ window.MODS = [
     "st": "yes",
     "ver": "2.0.0",
     "ko": "야전 수리 키트 이름과 플리마켓 판매 고침",
-    "en": "Field repair kit name and flea listing fixed"
+    "en": "Field repair kit name and flea listing fixed",
+    "items": {
+      "ko": [
+        "야전 수리 키트의 한국어 이름이 영어로 나오던 것 고침",
+        "야전 수리 키트가 플리마켓에 나오지 않아 구할 수 없던 것 고침",
+        "클라와 서버를 zip 하나로 합침"
+      ],
+      "en": [
+        "The field repair kit now shows its Korean name.",
+        "The field repair kit is now sold on the flea market; before, there was no way to get one.",
+        "Client and server now come in one zip."
+      ]
+    },
+    "date": "2026-12-23",
+    "dl": "2.0.0",
+    "dl4": "1.9.0"
   }
 },
 {
@@ -893,6 +1187,11 @@ window.MODS = [
       "2026-09-08",
       "SPT 4.1 서버용으로 새로 씀",
       "Rewritten for SPT 4.1 server"
+    ],
+    [
+      "2026-12-23",
+      "4.0.0 — SPT 5.0에서 쓰는 판 공개. 새 무기 조립 퀘스트 부품도 자동으로 포함",
+      "4.0.0 — SPT 5.0 build released. Covers new gunsmith quests automatically"
     ]
   ],
   "kind": "p",
@@ -901,7 +1200,20 @@ window.MODS = [
     "st": "yes",
     "ver": "4.0.0",
     "ko": "새 무기 조립 퀘스트 부품도 자동으로 포함",
-    "en": "Covers new gunsmith quests automatically"
+    "en": "Covers new gunsmith quests automatically",
+    "items": {
+      "ko": [
+        "새로 생긴 무기 조립 퀘스트도 빠지지 않음. 요구 부품을 퀘스트에서 직접 읽습니다.",
+        "계산 방식과 설정 파일은 그대로입니다."
+      ],
+      "en": [
+        "New gunsmith quests are covered too, because the needed parts are read from the quests themselves.",
+        "The calculation and settings file are unchanged."
+      ]
+    },
+    "date": "2026-12-23",
+    "dl": "4.0.0",
+    "dl4": "4.1"
   }
 },
 {
@@ -932,6 +1244,11 @@ window.MODS = [
       "2026-09-09",
       "SPT 4.1.5 포팅",
       "SPT 4.1.5 port"
+    ],
+    [
+      "2026-12-23",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개. 패널을 닫아도 바닥 아이템 자리가 그대로",
+      "2.0.0 — SPT 5.0 build released. Items on the ground stay in place"
     ]
   ],
   "kind": "p",
@@ -940,7 +1257,18 @@ window.MODS = [
     "st": "yes",
     "ver": "2.0.0",
     "ko": "패널을 닫아도 바닥 아이템 자리가 그대로",
-    "en": "Items on the ground stay in place"
+    "en": "Items on the ground stay in place",
+    "items": {
+      "ko": [
+        "주변 아이템 패널을 다시 만듦. 패널에 담기거나 닫아도 바닥 아이템의 자리가 바뀌지 않습니다."
+      ],
+      "en": [
+        "The nearby items panel was rebuilt. Items on the ground keep their place when the panel opens or closes."
+      ]
+    },
+    "date": "2026-12-23",
+    "dl": "2.0.0",
+    "dl4": "4.1"
   }
 },
 {
@@ -980,6 +1308,11 @@ window.MODS = [
       "2026-09-25",
       "v1.2.0~1.2.2 — 봇 인지 규칙 보강, 손전등·레이저 구분 방식 변경, 야간 실전 확인",
       "v1.2.0–1.2.2 — better bot awareness rules, new light/laser detection, checked in night raids"
+    ],
+    [
+      "2026-12-23",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개. 5.0 하늘·날씨에서 밝기를 읽음, 새 맵 포함",
+      "2.0.0 — SPT 5.0 build released. Reads brightness from the 5.0 sky and weather, new maps included"
     ]
   ],
   "kind": "v",
@@ -988,7 +1321,20 @@ window.MODS = [
     "st": "yes",
     "ver": "2.0.0",
     "ko": "5.0 하늘·날씨에서 밝기를 읽음, 새 맵 포함",
-    "en": "Reads brightness from the 5.0 sky and weather, new maps included"
+    "en": "Reads brightness from the 5.0 sky and weather, new maps included",
+    "items": {
+      "ko": [
+        "5.0은 하늘과 날씨를 새 방식으로 그리므로, 햇빛·하늘빛·구름을 새 자리에서 읽도록 고침",
+        "쇄빙선과 블랙아웃 랩에서도 밝기를 잼"
+      ],
+      "en": [
+        "SPT 5.0 draws sky and weather in a new way, so sunlight, sky light and clouds are read from the new source.",
+        "Brightness is measured on the Icebreaker and in the blackout Lab too."
+      ]
+    },
+    "date": "2026-12-23",
+    "dl": "2.0.0",
+    "dl4": "VeilSight-zzap-Bootlegv2"
   }
 },
 {
@@ -1038,6 +1384,11 @@ window.MODS = [
       "2026-10-20",
       "v4 — QuestTracker 표시 크기 문제 수정",
       "v4 — QuestTracker tag size fix"
+    ],
+    [
+      "2026-12-23",
+      "5.0.0 — SPT 5.0에서 쓰는 판 공개. 5.0 퀘스트 문구에 완화 표시, 이야기 퀘스트는 그대로",
+      "5.0.0 — SPT 5.0 build released. Labels work with 5.0 quest text, story quests untouched"
     ]
   ],
   "kind": "v",
@@ -1050,7 +1401,30 @@ window.MODS = [
     "st": "yes",
     "ver": "5.0.0",
     "ko": "5.0 퀘스트 문구에 완화 표시, 이야기 퀘스트는 그대로",
-    "en": "Labels work with 5.0 quest text, story quests untouched"
+    "en": "Labels work with 5.0 quest text, story quests untouched",
+    "items": {
+      "ko": [
+        "완화 표시를 5.0 퀘스트의 문구에 맞춤",
+        "5.0의 이야기 퀘스트는 건드리지 않음",
+        "F12에서 바꾸면 서버를 다시 켜지 않아도 바로 적용되는 것은 그대로입니다."
+      ],
+      "en": [
+        "Relaxed-condition labels work with the quest text in SPT 5.0.",
+        "Story quests in SPT 5.0 are left as they are.",
+        "F12 changes still apply without a server restart."
+      ]
+    },
+    "date": "2026-12-23",
+    "known": {
+      "ko": [
+        "기본 설정은 모두 꺼져 있습니다. 원하는 완화를 켜야 바뀝니다."
+      ],
+      "en": [
+        "Everything is off by default. Turn on the relaxations you want."
+      ]
+    },
+    "dl": "5.0.0",
+    "dl4": "v4"
   }
 },
 {
@@ -1081,6 +1455,11 @@ window.MODS = [
       "2026-09-26",
       "v1.2.0 — SPT 4.1 포팅 + 좋은 부착물 표시",
       "v1.2.0 — SPT 4.1 port + better-attachment highlight"
+    ],
+    [
+      "2026-12-23",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개. 5.0 개조 화면에 맞게 다시 만듦",
+      "2.0.0 — SPT 5.0 build released. Rebuilt for the 5.0 modding screen"
     ]
   ],
   "kind": "v",
@@ -1089,7 +1468,18 @@ window.MODS = [
     "st": "yes",
     "ver": "2.0.0",
     "ko": "5.0 개조 화면에 맞게 다시 만듦",
-    "en": "Rebuilt for the 5.0 modding screen"
+    "en": "Rebuilt for the 5.0 modding screen",
+    "items": {
+      "ko": [
+        "스크롤 창과 노란 테두리를 5.0의 부품 목록에 맞게 다시 만듦. 기능과 설정은 그대로입니다."
+      ],
+      "en": [
+        "The scroll window and yellow borders were rebuilt for the SPT 5.0 part list. Features and settings are unchanged."
+      ]
+    },
+    "date": "2026-12-23",
+    "dl": "2.0.0",
+    "dl4": "v1"
   }
 },
 {
@@ -1166,6 +1556,11 @@ window.MODS = [
       "2026-11-26",
       "v3.8~3.8.1 — Vudu 스코프 테두리 조절, 렌즈 안에 손이 남던 문제와 조준선이 끊겨 보이던 문제 고침",
       "v3.8–3.8.1 — Vudu vignette can be adjusted, leftover hand in the lens and broken reticle lines fixed"
+    ],
+    [
+      "2026-12-23",
+      "4.0.0 — SPT 5.0에서 쓰는 판 공개. 5.0 조준경에 맞춤, 걸 곳이 없어진 기능 2개는 뺌",
+      "4.0.0 — SPT 5.0 build released. Scope handling moved to 5.0, two features removed"
     ]
   ],
   "kind": "v",
@@ -1174,7 +1569,28 @@ window.MODS = [
     "st": "yes",
     "ver": "4.0.0",
     "ko": "5.0 조준경에 맞춤, 걸 곳이 없어진 기능 2개는 뺌",
-    "en": "Scope handling moved to 5.0, two features removed"
+    "en": "Scope handling moved to 5.0, two features removed",
+    "items": {
+      "ko": [
+        "조준경을 잡는 방식과 렌즈 처리를 5.0에 맞게 옮김. 3.8.1의 나머지 기능과 설정은 그대로입니다.",
+        "5.0에서 걸 곳이 없어진 두 기능은 뺌: 조준 중 머리 흔들림 줄이기, BetterSpring 흔들림의 속도 줄이기"
+      ],
+      "en": [
+        "Scope handling and lens effects moved to SPT 5.0. Other features and settings are the same as 3.8.1.",
+        "Two features are gone because SPT 5.0 leaves nothing to hook: less head bob while aiming, and the speed part of BetterSpring sway."
+      ]
+    },
+    "date": "2026-12-23",
+    "known": {
+      "ko": [
+        "모든 스코프를 하나씩 확인한 것은 아닙니다. 이상하면 그 스코프를 F12 블랙리스트에 넣으십시오."
+      ],
+      "en": [
+        "Not every scope has been checked. If one looks wrong, add it to the blacklist in F12."
+      ]
+    },
+    "dl": "4.0.0",
+    "dl4": "v3.8.1"
   }
 },
 {
@@ -1207,6 +1623,11 @@ window.MODS = [
       "2026-10-12",
       "SPT 4.1 서버용으로 첫 포팅, 실제 4.1.6 서버에서 기동 확인",
       "First port to SPT 4.1 server, booted on a real 4.1.6 server"
+    ],
+    [
+      "2026-12-23",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개. 5.0 아이템 목록으로 새로 맞춤",
+      "2.0.0 — SPT 5.0 build released. Item list rebuilt for 5.0"
     ]
   ],
   "kind": "p",
@@ -1219,7 +1640,17 @@ window.MODS = [
     "st": "yes",
     "ver": "2.0.0",
     "ko": "5.0 아이템 목록으로 새로 맞춤",
-    "en": "Item list rebuilt for 5.0"
+    "en": "Item list rebuilt for 5.0",
+    "items": {
+      "ko": [
+        "기본 아이템 목록을 5.0 자료로 다시 뽑음. 5.0의 새 무기·부품·탄약이 모드 아이템으로 잘못 잡히지 않습니다."
+      ],
+      "en": [
+        "The vanilla item list was rebuilt from SPT 5.0 data, so new 5.0 weapons, parts and ammo are no longer mistaken for modded items."
+      ]
+    },
+    "date": "2026-12-23",
+    "dl": "2.0.0"
   }
 },
 {
@@ -1250,6 +1681,11 @@ window.MODS = [
       "2026-10-12",
       "SPT 4.1 첫 포팅, 사용자 PC에서 동작 확인",
       "First SPT 4.1 port, confirmed on the user's PC"
+    ],
+    [
+      "2026-12-23",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개. 레이드에서 겉모습 일부가 빠지지 않게 함",
+      "2.0.0 — SPT 5.0 build released. No missing parts of the look in raids"
     ]
   ],
   "kind": "p",
@@ -1258,7 +1694,22 @@ window.MODS = [
     "st": "yes",
     "ver": "2.0.0",
     "ko": "레이드에서 겉모습 일부가 빠지지 않게 함",
-    "en": "No missing parts of the look in raids"
+    "en": "No missing parts of the look in raids",
+    "items": {
+      "ko": [
+        "바꾼 모습의 부속 그림까지 미리 불러와, 레이드에서 빠지는 부분이 없게 함",
+        "옷 가게 미리보기에는 적용하지 않음",
+        "예전 \"Transmog.dll\"이 다른 자리에 있으면 지우십시오."
+      ],
+      "en": [
+        "Every part of the chosen look is loaded ahead, so nothing is missing in the raid.",
+        "The clothing preview at the tailor is left alone.",
+        "Delete any old \"Transmog.dll\" in another folder."
+      ]
+    },
+    "date": "2026-12-23",
+    "dl": "2.0.0",
+    "dl4": "v1"
   }
 },
 {
@@ -1291,6 +1742,11 @@ window.MODS = [
       "2026-10-12",
       "SPT 4.1.5용으로 정리하고 위 문제들 수정",
       "Cleaned up for SPT 4.1.5 with the fixes above"
+    ],
+    [
+      "2026-12-23",
+      "3.0.0 — SPT 5.0에서 쓰는 판 공개. 모양 파일과 퀘스트를 5.0에 맞춤",
+      "3.0.0 — SPT 5.0 build released. Models and quests converted for 5.0"
     ]
   ],
   "kind": "p",
@@ -1304,7 +1760,28 @@ window.MODS = [
     "st": "yes",
     "ver": "3.0.0",
     "ko": "모양 파일과 퀘스트를 5.0에 맞춤",
-    "en": "Models and quests converted for 5.0"
+    "en": "Models and quests converted for 5.0",
+    "items": {
+      "ko": [
+        "모양 파일을 5.0에 맞춤",
+        "전용 퀘스트에 5.0이 새로 요구하는 값을 채움",
+        "WTT-CommonLib(서버와 클라 모두)이 필요합니다."
+      ],
+      "en": [
+        "Model files converted for SPT 5.0.",
+        "The quests carry the fields SPT 5.0 now requires.",
+        "Requires WTT-CommonLib, both server and client."
+      ]
+    },
+    "date": "2026-12-23",
+    "known": {
+      "ko": [
+        "전용 퀘스트 12개를 처음부터 끝까지 진행해 보지는 않았습니다."
+      ],
+      "en": [
+        "The 12 quests have not been played from start to finish."
+      ]
+    }
   }
 },
 {
@@ -1394,6 +1871,11 @@ window.MODS = [
       "2026-11-01",
       "1.2.0 — SPT 4.1.6 포팅, 실제 서버에서 시험 32개 통과",
       "1.2.0 — SPT 4.1.6 port, 32 tests passed on a real server"
+    ],
+    [
+      "2026-12-23",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개. 프리셋 총 상인, 기능 그대로",
+      "2.0.0 — SPT 5.0 build released. Preset gun trader, same features"
     ]
   ],
   "kind": "v",
@@ -1402,7 +1884,18 @@ window.MODS = [
     "st": "yes",
     "ver": "2.0.0",
     "ko": "프리셋 총 상인, 기능 그대로",
-    "en": "Preset gun trader, same features"
+    "en": "Preset gun trader, same features",
+    "items": {
+      "ko": [
+        "기능과 설정은 1.2.0과 같습니다."
+      ],
+      "en": [
+        "Features and settings are the same as 1.2.0."
+      ]
+    },
+    "date": "2026-12-23",
+    "dl": "2.0.0",
+    "dl4": "v1.2.0"
   }
 },
 {
@@ -1521,6 +2014,11 @@ window.MODS = [
       "2026-11-04",
       "v2 — 세력별 봇 마커 색",
       "v2 — per-faction bot marker colours"
+    ],
+    [
+      "2026-12-23",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개. 5.0 지형 지도 13장(쇄빙선 추가), 지도 첫 열기 멈춤 없음",
+      "2.0.0 — SPT 5.0 build released. 13 maps for the 5.0 terrain incl. the Icebreaker, no freeze on first open"
     ]
   ],
   "kind": "v",
@@ -1529,7 +2027,34 @@ window.MODS = [
     "st": "yes",
     "ver": "2.0.0",
     "ko": "5.0 지형 지도 13장(쇄빙선 추가), 지도 첫 열기 멈춤 없음",
-    "en": "13 maps for the 5.0 terrain incl. the Icebreaker, no freeze on first open"
+    "en": "13 maps for the 5.0 terrain incl. the Icebreaker, no freeze on first open",
+    "items": {
+      "ko": [
+        "지도 13장을 5.0 지형에 맞춤. 인터체인지·등대·랩 (연구소)은 새 지형 그림이고, 쇄빙선이 추가됐고, 블랙아웃 랩에서도 랩 지도가 뜹니다.",
+        "지도 그림을 메뉴에서 미리 준비해, 지도를 처음 열 때 멈추지 않음",
+        "테라피스트가 파는 지도 아이템 6종의 칸 크기와 묶음 수가 0이 되던 것 고침",
+        "원본/리워크 지도 자동 선택은 필요 없어져 뺌"
+      ],
+      "en": [
+        "13 maps match the SPT 5.0 terrain. Interchange, Lighthouse and the Lab use new drawings, the Icebreaker is added, and the Lab map also opens in the blackout Lab.",
+        "Map images are prepared in the menu, so the first time you open the map no longer freezes the game.",
+        "Fixed six map items sold by Therapist getting a size and stack count of zero.",
+        "The automatic original/rework map choice is gone, as it is no longer needed."
+      ]
+    },
+    "date": "2026-12-23",
+    "known": {
+      "ko": [
+        "랩 (연구소) 지도 그림에 아직 없는 구역이 있습니다. 내 위치 표시는 그 구역에서도 맞습니다.",
+        "DynamicMaps-Extended와 같이 설치하지 마십시오."
+      ],
+      "en": [
+        "The Lab drawing still misses a few areas. Your position marker is correct there too.",
+        "Do not install it together with DynamicMaps-Extended."
+      ]
+    },
+    "dl": "2.0.0",
+    "dl4": "v2"
   }
 },
 {
@@ -1639,6 +2164,11 @@ window.MODS = [
       "2026-09-18",
       "부정 효과 제거, 출혈 제거 지속시간 추가",
       "Negative-effect removal, bleed removal duration"
+    ],
+    [
+      "2026-12-23",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개. 주사기 조정이 음식·가스 효과까지 바꾸던 것, 플리 가격 무시 고침",
+      "2.0.0 — SPT 5.0 build released. Injector tuning no longer touches food or gas effects, flea price setting works"
     ]
   ],
   "donate": true,
@@ -1646,7 +2176,22 @@ window.MODS = [
     "st": "yes",
     "ver": "2.0.0",
     "ko": "주사기 조정이 음식·가스 효과까지 바꾸던 것, 플리 가격 무시 고침",
-    "en": "Injector tuning no longer touches food or gas effects, flea price setting works"
+    "en": "Injector tuning no longer touches food or gas effects, flea price setting works",
+    "items": {
+      "ko": [
+        "한국어로 게임할 때 녹턴 설명이 영어로 나오던 것 고침",
+        "\"기존 주사기 조정\"이 음식·음료·최루 가스·동상 같은 다른 효과까지 바꾸던 것 고침",
+        "서버 설정의 플리 가격이 무시되던 것 고침"
+      ],
+      "en": [
+        "Nocturne's description now shows in Korean when the game is set to Korean.",
+        "\"Adjust existing injectors\" no longer changes food, drink, tear gas or frostbite effects.",
+        "The flea price in the server config is no longer ignored."
+      ]
+    },
+    "date": "2026-12-23",
+    "dl": "2.0.0",
+    "dl4": "1.2.0"
   }
 },
 {
@@ -1682,6 +2227,11 @@ window.MODS = [
       "2026-10-10",
       "1.0.0~1.5.0 — 키카드·열쇠 → 마크방 열쇠 → 연구소·래버린스 출입증 → 디버그 → 맵 등장 방식 변경, 첫 공개(제작자 게임 확인)",
       "1.0.0–1.5.0 — keycard/key → marked key → Labs/Labyrinth passes → debug → new spawn method, first public release (tested in game)"
+    ],
+    [
+      "2026-12-23",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개. 플리 가격이 설정보다 비싸던 것, 가격을 내려도 그대로이던 것 고침",
+      "2.0.0 — SPT 5.0 build released. Flea prices follow your setting and update right away"
     ]
   ],
   "donate": true,
@@ -1689,7 +2239,32 @@ window.MODS = [
     "st": "yes",
     "ver": "2.0.0",
     "ko": "플리 가격이 설정보다 비싸던 것, 가격을 내려도 그대로이던 것 고침",
-    "en": "Flea prices follow your setting and update right away"
+    "en": "Flea prices follow your setting and update right away",
+    "items": {
+      "ko": [
+        "플리마켓 가격이 설정보다 1.5~2.5배 비싸게 나오던 것 고침",
+        "F12에서 가격을 내려도 서버를 다시 켜기 전까지 매물 가격이 그대로이던 것 고침",
+        "5.0에 새로 생긴 맵과 키카드 문에도 같은 규칙으로 동작",
+        "클라와 서버를 zip 하나로 합침"
+      ],
+      "en": [
+        "Fixed flea prices coming out 1.5 to 2.5 times higher than your setting.",
+        "Lowering a price in F12 now updates the listings right away instead of after a server restart.",
+        "Works on the maps and keycard doors SPT 5.0 added.",
+        "Client and server now come in one zip."
+      ]
+    },
+    "date": "2026-12-23",
+    "known": {
+      "ko": [
+        "출입증으로 랩 (연구소)·미궁에 실제로 들어가는 것과, 열쇠를 요구하는 탈출구는 아직 게임에서 확인하지 못했습니다."
+      ],
+      "en": [
+        "Entering the Lab or the Labyrinth with a pass, and exits that ask for a key, have not been checked in game yet."
+      ]
+    },
+    "dl": "2.0.0",
+    "dl4": "1.5.0"
   }
 },
 {
@@ -1728,13 +2303,31 @@ window.MODS = [
       "2026-10-12",
       "1.1.5 — 태그 글자가 굵었다 얇았다 하던 문제 수정",
       "1.1.5 — tag text weight flicker fixed"
+    ],
+    [
+      "2026-12-23",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개. 한글 태그 입력, 기능 그대로",
+      "2.0.0 — SPT 5.0 build released. Korean item tags, same features"
     ]
   ],
   "v5": {
     "st": "yes",
     "ver": "2.0.0",
     "ko": "한글 태그 입력, 기능 그대로",
-    "en": "Korean item tags, same features"
+    "en": "Korean item tags, same features",
+    "items": {
+      "ko": [
+        "기능과 F12 설정은 1.1.5와 같습니다.",
+        "\"한글 태그 입력 허용\"을 꺼도 5.0에서는 한글이 써집니다. 5.0은 게임이 원래 한글을 허용하기 때문이며, 이때는 특수 문자만 걸러집니다."
+      ],
+      "en": [
+        "Features and F12 settings are the same as 1.1.5.",
+        "Korean can be typed even with the Korean input option turned off, because SPT 5.0 allows it by default. Only special characters are filtered then."
+      ]
+    },
+    "date": "2026-12-23",
+    "dl": "2.0.0",
+    "dl4": "1.1.5"
   }
 },
 {
@@ -1767,13 +2360,33 @@ window.MODS = [
       "2026-10-18",
       "v1.0.0 첫 정식 릴리즈",
       "v1.0.0 first release"
+    ],
+    [
+      "2026-12-23",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개. 모양 파일을 5.0에 맞춤, 성능은 그대로",
+      "2.0.0 — SPT 5.0 build released. Models converted for 5.0, stats unchanged"
     ]
   ],
   "v5": {
     "st": "yes",
     "ver": "2.0.0",
     "ko": "모양 파일을 5.0에 맞춤, 성능은 그대로",
-    "en": "Models converted for 5.0, stats unchanged"
+    "en": "Models converted for 5.0, stats unchanged",
+    "items": {
+      "ko": [
+        "총과 부품의 모양 파일 17개를 5.0에 맞춤. 옛 파일은 5.0에서 총이 보이지 않고 쏠 수 없습니다.",
+        "성능과 동작은 1.0.0과 같습니다.",
+        "설치하기 전에 옛 \"SPT_Runtime/user/mods/K2-Project-Original\" 폴더를 지우십시오."
+      ],
+      "en": [
+        "All 17 model files converted for SPT 5.0. With the old files the gun is invisible and cannot fire.",
+        "Stats and animations are the same as 1.0.0.",
+        "Delete the old \"SPT_Runtime/user/mods/K2-Project-Original\" folder before installing."
+      ]
+    },
+    "date": "2026-12-23",
+    "dl": "2.0.0",
+    "dl4": "1.0.0"
   }
 },
 {
@@ -1838,13 +2451,39 @@ window.MODS = [
       "2026-10-31",
       "1.4.3 — EquipmentIsEternal 호환",
       "1.4.3 — EquipmentIsEternal compatibility"
+    ],
+    [
+      "2026-12-23",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개. 1.4.3 기능 그대로, 강화 기록도 이어짐(클라·서버 같이 교체)",
+      "2.0.0 — SPT 5.0 build released. Same features as 1.4.3, records carry over (update client and server together)"
     ]
   ],
   "v5": {
     "st": "yes",
     "ver": "2.0.0",
     "ko": "1.4.3 기능 그대로, 강화 기록도 이어짐(클라·서버 같이 교체)",
-    "en": "Same features as 1.4.3, records carry over (update client and server together)"
+    "en": "Same features as 1.4.3, records carry over (update client and server together)",
+    "items": {
+      "ko": [
+        "기능과 설정은 1.4.3과 같습니다. 쓰던 강화 기록(강화 단계·스타·초월·신화)도 그대로 이어집니다.",
+        "클라와 서버를 둘 다 2.0.0으로 바꿔야 합니다. 한쪽만 바꾸면 강화 창이 업데이트 안내를 띄웁니다."
+      ],
+      "en": [
+        "Features and settings are the same as 1.4.3. Your enhancement records (levels, stars, transcendence, mythic) carry over.",
+        "Update both client and server to 2.0.0. If only one is updated, the window asks you to update the other."
+      ]
+    },
+    "date": "2026-12-23",
+    "known": {
+      "ko": [
+        "강화·보험·프레스티지 화면을 SPT 5.0에서 하나하나 다시 눌러 보지는 않았습니다."
+      ],
+      "en": [
+        "The enhance, insurance and prestige screens have not been clicked through one by one on SPT 5.0."
+      ]
+    },
+    "dl": "2.0.0",
+    "dl4": "1.4.3"
   }
 },
 {
@@ -1960,13 +2599,37 @@ window.MODS = [
       "2026-12-19",
       "1.3.0 — AppleTree 장비 세트, 맞지 않는 부품 막기, 보스 호위 수(SPT 4.1 마지막 배포)",
       "1.3.0 — AppleTree gear sets, blocks parts that don't fit, boss guard counts (last SPT 4.1 release)"
+    ],
+    [
+      "2026-12-22",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개. 1.3.0 기능 전부에 불 꺼진 연구소, 게임 기본 팩션, 스커지, 할로윈 좀비판 추가",
+      "2.0.0 — SPT 5.0 build released. Everything in 1.3.0, plus the blackout Lab, game factions, Scourge and Halloween zombie raids"
     ]
   ],
   "v5": {
     "st": "yes",
     "ver": "2.0.0",
     "ko": "1.3.0 기능 전부에 불 꺼진 연구소, 게임 기본 팩션, 스커지, 할로윈 좀비판 추가",
-    "en": "Everything in 1.3.0, plus the blackout Lab, game factions, Scourge and Halloween zombie raids"
+    "en": "Everything in 1.3.0, plus the blackout Lab, game factions, Scourge and Halloween zombie raids",
+    "items": {
+      "ko": [
+        "블랙아웃 랩 (연구소): 정한 확률로 불 꺼진 연구소가 열림",
+        "러시아군·블랙 디비전·UN 평화유지군 같은 게임 기본 팩션을 고른 맵에 넣기",
+        "스커지와 할로윈 좀비판의 무리와 확률을 직접 정함",
+        "타임라인에서 이벤트 봇까지 한 장으로 보고 고침",
+        "1.3.0의 기능은 모두 들어 있고, 쓰던 설정도 그대로 옮겨 쓸 수 있음"
+      ],
+      "en": [
+        "Blackout Lab: the dark version of the Lab opens at the chance you set",
+        "Put the game's own factions (Russian military, Black Division, UN peacekeepers) on the maps you pick",
+        "Set the squads and chances for Scourge and the Halloween zombie raids",
+        "See and edit event bots on the same timeline",
+        "Everything in 1.3.0 is included, and your old config carries over"
+      ]
+    },
+    "date": "2026-12-22",
+    "dl": "v2.0.0",
+    "dl4": "v1.3.0"
   }
 }
 ];

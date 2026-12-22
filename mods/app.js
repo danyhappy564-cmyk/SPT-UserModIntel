@@ -30,7 +30,7 @@
       v: { game: "게임에서 확인됨", part: "일부 게임 확인", server: "서버에서 확인(게임 화면 미확인)", build: "빌드만 확인(게임 미확인)", none: "확인 기록 없음" },
       author: "원작자", period: "작업 기간", plus: "강화한 점", plusO: "주요 기능", tl: "날짜별 변경",
       pre: "원본 모드를 먼저 설치한 뒤 이 판을 덮어써야 작동합니다.", preLink: "원본 모드 받기",
-      dl: "다운로드 (릴리즈)", orig: "원작 보기", repo: "저장소",
+      dl: "다운로드 (릴리즈)", dl5: "SPT 5.0판 받기", dl4: "SPT 4.1판 받기", known: "참고", orig: "원작 보기", repo: "저장소",
       empty: "이 조건에 맞는 모드가 없습니다.",
       foot1: "비공개 저장소, 배포를 멈추거나 내린 모드는 이 목록에서 뺐습니다.",
       foot2: "이 페이지는 요청이 있을 때만 갱신합니다. 위 기준일 이후 바뀐 것은 반영돼 있지 않을 수 있습니다.",
@@ -61,7 +61,7 @@
       v: { game: "Confirmed in game", part: "Partly confirmed in game", server: "Confirmed on server (game screen unchecked)", build: "Build only (not checked in game)", none: "No check recorded" },
       author: "Original author", period: "Work period", plus: "What we improved", plusO: "Main features", tl: "Changes by date",
       pre: "Install the original mod first, then extract this build over it.", preLink: "Get the original mod",
-      dl: "Download (releases)", orig: "Original", repo: "Repository",
+      dl: "Download (releases)", dl5: "Get the SPT 5.0 build", dl4: "Get the SPT 4.1 build", known: "Notes", orig: "Original", repo: "Repository",
       empty: "No mods match this filter.",
       foot1: "Private repositories and mods that were taken down are left out.",
       foot2: "This page is updated only on request. Changes after the date above may be missing.",
@@ -119,7 +119,11 @@
       el("h4", { text: m.kind === "o" ? t.plusO : t.plus }),
       el("ul", {}, m.plus[L].map(function (x) { return el("li", { text: x }); }))
     ]);
-    var five = v5.st === "yes" ? el("p", { cls: "five" }, [el("b", { text: t.v5Head + " " + v5.ver }), el("span", { text: v5[L] })]) : el("p", { cls: "small", text: v5[L] });
+    var five = v5.st === "yes" ? el("div", { cls: "five" }, [
+      el("h4", { text: t.v5Head + " " + v5.ver }),
+      el("ul", {}, v5.items[L].map(function (x) { return el("li", { text: x }); })),
+      v5.known ? el("p", { cls: "small", text: t.known + ": " + v5.known[L].join(" ") }) : null
+    ]) : el("p", { cls: "small", text: v5[L] });
     var pre = null;
     if (m.pre) {
       pre = el("p", { cls: "pre" }, [document.createTextNode(t.pre)]);
@@ -136,7 +140,9 @@
     if (SHOW_DL) {
       links = el("div", { cls: "links" }, [
         m.site ? el("a", { cls: "btn", href: m.site.main + (L === "en" ? "?lang=en" : "?lang=ko"), rel: "noopener", target: "_blank", text: t.site }) : null,
-        m.dlDiscord ? null : el("a", { cls: "btn primary", href: OWNER + m.repo + "/releases", rel: "noopener", target: "_blank", text: t.dl }),
+        v5.dl ? el("a", { cls: "btn primary", href: OWNER + m.repo + "/releases/tag/" + v5.dl, rel: "noopener", target: "_blank", text: t.dl5 }) : null,
+        v5.dl4 ? el("a", { cls: "btn", href: OWNER + m.repo + "/releases/tag/" + v5.dl4, rel: "noopener", target: "_blank", text: t.dl4 }) : null,
+        m.dlDiscord || v5.dl ? null : el("a", { cls: "btn primary", href: OWNER + m.repo + "/releases", rel: "noopener", target: "_blank", text: t.dl }),
         m.orig ? el("a", { cls: "btn", href: m.orig, rel: "noopener", target: "_blank", text: t.orig }) : null,
         m.donate ? el("a", { cls: "btn", href: "https://buymeacoffee.com/real_feels", rel: "noopener", target: "_blank", text: t.donate }) : null
       ]);
