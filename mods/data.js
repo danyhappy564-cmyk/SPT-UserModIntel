@@ -156,14 +156,49 @@ window.MODS = [
       "2026-12-04",
       "Remake8.2 — 불리하면 후퇴, 교전 피하기, 멀리서 맞으면 엄폐 먼저, 실내에선 볼트액션 대신 돌격소총",
       "Remake8.2 — bots fall back when losing, avoid some fights, take cover when hit from afar, swap bolt-actions for rifles indoors"
+    ],
+    [
+      "2026-12-23",
+      "Rebuild 1.0.0 — SPT 5.0에서 쓰는 판 공개. 게임 기본 팩션 지원과 안 먹던 설정·시야·치료·문 고침",
+      "Rebuild 1.0.0 — SPT 5.0 build released. support for the game's own factions, and fixes for dead settings, vision, healing and doors"
     ]
   ],
   "kind": "v",
   "lang": "both",
   "v5": {
-    "st": "no",
-    "ko": "SPT 5.0판은 아직 없습니다.",
-    "en": "There is no SPT 5.0 build yet."
+    "st": "yes",
+    "ver": "Rebuild 1.0.0",
+    "ko": "게임 기본 팩션 지원과 안 먹던 설정·시야·치료·문 고침",
+    "en": "support for the game's own factions, and fixes for dead settings, vision, healing and doors",
+    "items": {
+      "ko": [
+        "블랙 디비전·러시아군·평화유지군·쇄빙선 레샬라 무리·등대의 새 로그가 SAIN으로 싸움 (따로 모드 필요 없음)",
+        "블랙 디비전·러시아군은 SAIN이 전투만 맡을지 전부 맡을지 고름",
+        "저장해도 안 먹던 설정 19개(시야 거리·조준 시간·탄 퍼짐·소리 반응 등)가 이제 적용됨",
+        "적을 알아보는 시간과 조준·몸 돌리는 속도가 프레임에 따라 달라지지 않음",
+        "열린 문짝에 막힌 봇이 문짝을 돌아서 지나감",
+        "새 기능: 자기를 못 본 봇에게 쏘는 PMC의 침착한 첫 발"
+      ],
+      "en": [
+        "Black Division, the Russian army, the peacekeepers, Reshala's Icebreaker crew and the new Lighthouse rogues fight with SAIN, no extra mod needed",
+        "For Black Division and the Russian army, choose whether SAIN handles combat only or everything",
+        "19 settings that did nothing (vision distance, aim time, spread, hearing and more) now work",
+        "Spotting time, aiming and turning speed no longer depend on the frame rate",
+        "Bots blocked by an open door leaf walk around it",
+        "New: PMCs take a calm first shot at bots that have not seen them"
+      ]
+    },
+    "date": "2026-12-23",
+    "known": {
+      "ko": [
+        "같이 든 BigBrain·Waypoints는 Rebuild 1.0.0에만 넣은 맛보기용 비공식판입니다. 원작자의 5.0판이 나오면 바꿔 주세요."
+      ],
+      "en": [
+        "The included BigBrain and Waypoints are unofficial taster builds that ship with Rebuild 1.0.0 only. Switch to the author's 5.0 versions once they are out."
+      ]
+    },
+    "dl": "rebuild1.0.0",
+    "dl4": "remake8.2"
   }
 },
 {
