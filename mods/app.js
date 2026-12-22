@@ -8,7 +8,7 @@
     ko: {
       kicker: "오리지널 · 변형 · 포팅",
       title: "zzap 모드 변경 기록",
-      lede: "제가 만든 오리지널 모드와, 다른 분의 SPT 모드를 SPT 4.1용으로 옮기거나(포팅) 바꾼(변형) 모드입니다. 모드마다 무엇이 바뀌고 무엇을 강화했는지, 설명서와 게임 안 글자가 한국어·영어 중 무엇인지 날짜 순서대로 정리했습니다.",
+      lede: "제가 만든 오리지널 모드와, 다른 분의 SPT 모드를 SPT 4.1·5.0용으로 옮기거나(포팅) 바꾼(변형) 모드입니다. 모드마다 무엇이 바뀌고 무엇을 강화했는지, 설명서와 게임 안 글자가 한국어·영어 중 무엇인지 날짜 순서대로 정리했습니다.",
       asof: "기준일",
       notice1: "포팅·변형은 비공식판입니다. 문제가 생겨도 원작자분께 문의하지 말아 주세요.",
       notice2: "원작자분이 내려 달라고 하시면 바로 지웁니다. 좋았다면 원작자분 모드 페이지에 응원을 남겨 주세요.",
@@ -16,9 +16,12 @@
       legend: "표시 읽는 법",
       lgDocs2: "설명서(README)가 한국어·영어 둘 다 있음", lgDocs1: "한국어 설명서 + 원작 영어 설명 그대로(영어판 따로 없음)",
             lgV: "확인 상태 — 설명서에 적힌 기준. 빌드만 확인된 것은 게임에서 이상할 수 있습니다",
+      verLbl: "SPT", verAll: "전체", ver5: "5.0판 있음", ver4: "4.1만",
+      v5: { yes: "SPT 5.0판", wip: "5.0판 준비 중", map: "5.0 게임에 포함", no: "SPT 4.1만" }, v5Head: "SPT 5.0판",
+      lgV5: "SPT 4.1판과 5.0판은 서로 바꿔 쓸 수 없습니다. 쓰는 SPT에 맞는 판을 받아 주세요.",
       sortLbl: "정렬", sortStart: "작업 시작 순", sortLast: "최근 변경 순",
       tabs: { o: "오리지널", v: "변형", p: "포팅" },
-      tabDesc: { o: "제가 처음부터 만든 모드입니다(아이디어나 일부 기능을 참고한 경우 원작자를 적었습니다).", v: "다른 분의 모드를 바탕으로 원작에 없던 기능을 넣거나 동작을 크게 바꾼 것입니다.", p: "다른 분의 모드를 SPT 4.1에서 돌아가게 옮긴 것입니다. 기능은 원작과 거의 같고 버그만 고쳤습니다." },
+      tabDesc: { o: "제가 처음부터 만든 모드입니다(아이디어나 일부 기능을 참고한 경우 원작자를 적었습니다).", v: "다른 분의 모드를 바탕으로 원작에 없던 기능을 넣거나 동작을 크게 바꾼 것입니다.", p: "다른 분의 모드를 SPT 4.1과 5.0에서 돌아가게 옮긴 것입니다. 기능은 원작과 거의 같고 버그만 고쳤습니다." },
       side: { c: "게임(클라이언트)", s: "서버", cs: "게임 + 서버", t: "별도 프로그램" },
       docs2: "설명서 한·영", docs1: "설명서 한국어 + 원작 영어",
       lang: { ko: "게임 안: 한국어만", en: "게임 안: 영어만", both: "게임 안: 한국어·영어", multi: "게임 안: 여러 언어", none: "게임 안 글자 없음" },
@@ -36,7 +39,7 @@
     en: {
       kicker: "Original · Variant · Port",
       title: "zzap Mods — Change Log",
-      lede: "My original mods, plus other people's SPT mods that I moved to SPT 4.1 (ports) or changed (variants). For each: what changed and what was improved, in date order, and which languages its guide and in-game text use.",
+      lede: "My original mods, plus other people's SPT mods that I moved to SPT 4.1 and 5.0 (ports) or changed (variants). For each: what changed and what was improved, in date order, and which languages its guide and in-game text use.",
       asof: "As of",
       notice1: "Ports and variants are unofficial builds. Please do not contact the original authors about problems.",
       notice2: "Anything is taken down at once if its author asks. If you like a mod, leave kind words on the author's own page.",
@@ -44,9 +47,12 @@
       legend: "How to read the tags",
       lgDocs2: "Guide (README) in both Korean and English", lgDocs1: "Korean guide + the original English text (no separate English guide)",
             lgV: "Check status — as written in each guide. Build-only means it may still misbehave in game",
+      verLbl: "SPT", verAll: "All", ver5: "Has a 5.0 build", ver4: "4.1 only",
+      v5: { yes: "SPT 5.0 build", wip: "5.0 in progress", map: "Part of the 5.0 game", no: "SPT 4.1 only" }, v5Head: "SPT 5.0 build",
+      lgV5: "SPT 4.1 and 5.0 builds are not interchangeable. Get the one that matches your SPT.",
       sortLbl: "Sort", sortStart: "By start date", sortLast: "Recently changed",
       tabs: { o: "Original", v: "Variant", p: "Port" },
-      tabDesc: { o: "Mods I made from scratch (authors are credited where an idea or a feature came from someone else).", v: "Based on someone else's mod, with features the original doesn't have or with clearly changed behaviour.", p: "Someone else's mod moved to run on SPT 4.1. Features match the original; only bugs were fixed." },
+      tabDesc: { o: "Mods I made from scratch (authors are credited where an idea or a feature came from someone else).", v: "Based on someone else's mod, with features the original doesn't have or with clearly changed behaviour.", p: "Someone else's mod moved to run on SPT 4.1 and 5.0. Features match the original; only bugs were fixed." },
       side: { c: "Game (client)", s: "Server", cs: "Game + server", t: "Standalone app" },
       docs2: "Guide KO · EN", docs1: "Guide KO + original EN",
       lang: { ko: "In game: Korean only", en: "In game: English only", both: "In game: Korean · English", multi: "In game: several languages", none: "No in-game text" },
@@ -69,11 +75,15 @@
     m.last = m.tl.reduce(function (a, t) { return t[0] > a ? t[0] : a; }, m.s);
   });
 
-  var state = { lang: "ko", sort: "start", tab: "o" };
+  var V5CLS = { yes: "ok", wip: "inf", map: "neu", no: "neu" };
+  function has5(m) { return m.v5 && m.v5.st === "yes"; }
+
+  var state = { lang: "ko", sort: "start", tab: "o", ver: "all" };
   try {
     var saved = JSON.parse(localStorage.getItem("modlog-view") || "{}");
     if (saved.sort) state.sort = saved.sort;
     if (saved.tab) state.tab = saved.tab;
+    if (saved.ver) state.ver = saved.ver;
   } catch (e) {}
   if (location.hash === "#en") state.lang = "en";
   else if (location.hash !== "#ko") { try { if (localStorage.getItem("modlog-lang") === "en") state.lang = "en"; } catch (e) {} }
@@ -91,7 +101,9 @@
   function pill(cls, text) { return el("span", { cls: "pill " + cls, text: text }); }
 
   function card(m, t, L) {
+    var v5 = m.v5;
     var tags = el("div", { cls: "tags" }, [
+      pill(V5CLS[v5.st], t.v5[v5.st] + (v5.ver ? " " + v5.ver : "")),
       pill("neu", t.side[m.side]),
       m.docsEn ? pill("ok", t.docs2) : pill("mid", t.docs1),
       pill(LCLS[m.lang], t.lang[m.lang]),
@@ -107,6 +119,7 @@
       el("h4", { text: m.kind === "o" ? t.plusO : t.plus }),
       el("ul", {}, m.plus[L].map(function (x) { return el("li", { text: x }); }))
     ]);
+    var five = v5.st === "yes" ? el("p", { cls: "five" }, [el("b", { text: t.v5Head + " " + v5.ver }), el("span", { text: v5[L] })]) : el("p", { cls: "small", text: v5[L] });
     var pre = null;
     if (m.pre) {
       pre = el("p", { cls: "pre" }, [document.createTextNode(t.pre)]);
@@ -133,7 +146,7 @@
     }
     return el("article", { cls: "card" }, [
       el("h3", { text: m.n }), meta, tags, langNote,
-      el("p", { cls: "what", text: m.what[L] }), note, plus, pre, links, tl
+      el("p", { cls: "what", text: m.what[L] }), note, five, plus, pre, links, tl
     ]);
   }
 
@@ -151,6 +164,7 @@
     });
     setPressed(".lang button", L);
     setPressed("[data-sort]", state.sort);
+    setPressed("[data-ver]", state.ver);
     setPressed("[data-tab]", state.tab);
     document.querySelectorAll("[data-tab]").forEach(function (b) { var k = b.dataset.v; b.textContent = t.tabs[k] + " " + mods.filter(function (m) { return m.kind === k; }).length; });
     document.getElementById("tabdesc").textContent = t.tabDesc[state.tab];
@@ -160,7 +174,7 @@
     document.getElementById("st-ko").textContent = mods.filter(function (m) { return m.lang === "ko" || m.lang === "both" || m.lang === "multi"; }).length;
     document.getElementById("st-game").textContent = mods.filter(function (m) { return m.v === "game"; }).length;
 
-    var list = mods.filter(function (m) { return m.kind === state.tab; }).sort(function (a, b) {
+    var list = mods.filter(function (m) { return m.kind === state.tab && (state.ver === "all" || has5(m) === (state.ver === "5")); }).sort(function (a, b) {
       var ka = state.sort === "last" ? b.last : a.s, kb = state.sort === "last" ? a.last : b.s;
       if (ka !== kb) return ka < kb ? -1 : 1;
       return a.n.localeCompare(b.n);
@@ -171,7 +185,7 @@
     list.forEach(function (m) { box.appendChild(card(m, t, L)); });
   }
 
-  function save() { try { localStorage.setItem("modlog-view", JSON.stringify({ sort: state.sort, tab: state.tab })); } catch (e) {} }
+  function save() { try { localStorage.setItem("modlog-view", JSON.stringify({ sort: state.sort, tab: state.tab, ver: state.ver })); } catch (e) {} }
 
   document.addEventListener("click", function (e) {
     var b = e.target.closest("button");
@@ -181,6 +195,7 @@
       try { localStorage.setItem("modlog-lang", state.lang); } catch (err) {}
       if (history.replaceState) history.replaceState(null, "", "#" + state.lang);
     } else if (b.hasAttribute("data-sort")) { state.sort = b.dataset.v; save(); }
+    else if (b.hasAttribute("data-ver")) { state.ver = b.dataset.v; save(); }
     else if (b.hasAttribute("data-tab")) { state.tab = b.dataset.v; save(); }
     else return;
     render();

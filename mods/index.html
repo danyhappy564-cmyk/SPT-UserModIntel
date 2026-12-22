@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>zzap 모드 변경 기록</title>
-<meta name="description" content="SPT 4.1 오리지널·변형·포팅 모드의 날짜별 변경점, 강화한 점, 한국어·영어 설명서 여부 정리">
+<meta name="description" content="SPT 4.1·5.0 오리지널·변형·포팅 모드의 날짜별 변경점, 강화한 점, 한국어·영어 설명서 여부 정리">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="style.css?v=20261108-6">
+<link rel="stylesheet" href="style.css?v=20261222-1">
 </head>
 <body>
 <div class="wrap">
@@ -36,6 +36,7 @@
   <ul>
     <li><span class="pill ok" data-t="docs2"></span><span data-t="lgDocs2"></span></li>
     <li><span class="pill mid" data-t="docs1"></span><span data-t="lgDocs1"></span></li>
+    <li><span data-t="lgV5"></span></li>
     <li><span data-t="lgLang"></span></li>
     <li><span data-t="lgV"></span></li>
   </ul>
@@ -49,6 +50,11 @@
 <p class="tabdesc" id="tabdesc"></p>
 
 <div class="controls">
+  <div class="seg" role="group" aria-label="SPT"><span class="lbl" data-t="verLbl"></span>
+    <button type="button" data-ver data-v="all" data-t="verAll"></button>
+    <button type="button" data-ver data-v="5" data-t="ver5"></button>
+    <button type="button" data-ver data-v="4" data-t="ver4"></button>
+  </div>
   <div class="seg" role="group"><span class="lbl" data-t="sortLbl"></span>
     <button type="button" data-sort data-v="start" data-t="sortStart"></button>
     <button type="button" data-sort data-v="last" data-t="sortLast"></button>

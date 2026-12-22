@@ -99,3 +99,6 @@ footer a { color: var(--accent); }
 .tabdesc { font-size: 14px; color: var(--muted); margin-top: -14px; }
 .small { font-size: 13px; color: var(--muted); margin-top: -4px; }
 .btn.static { background: var(--info-bg); color: var(--info); border-color: transparent; cursor: default; }
+/* SPT 5.0판 한 줄 */
+.five { font-size: 15px; background: var(--good-bg); border-radius: 6px; padding: 8px 12px; display: flex; flex-direction: column; }
+.five b { font-size: 14px; }

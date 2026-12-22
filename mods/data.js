@@ -3,12 +3,16 @@
    필드: n 이름 · a 원작자 · kind o=오리지널 v=변형 p=포팅 · side c=게임(클라이언트) s=서버 cs=둘 다 t=별도 프로그램 · s 시작일 ·
    docsEn 영어 설명서 있음 · lang 게임 안 글자(ko 한국어만/en 영어만/both 한·영/multi 여러 언어/none 글자 없음) · langNote 언어 보충 ·
    v 확인 상태(game/part/server/build/none) · repo 우리 저장소 · orig 원작 주소 · pre 원본 선설치(주소) · dlDiscord 디스코드에서만 배포 ·
-   donate 후원 버튼(오리지널 중 남의 코드를 안 쓴 것만 — 나랏말싸미 제외, 사용자 2026-11-08) · note 덧붙임 · site 소개 페이지{main 다운로드판용, arca 아카판용} · what 하는 일 · plus 강화한 점 · tl 날짜별 변경 [날짜, 한국어, English] */
+   donate 후원 버튼(오리지널 중 남의 코드를 안 쓴 것만 — 나랏말싸미 제외, 사용자 2026-11-08) · note 덧붙임 · site 소개 페이지{main 다운로드판용, arca 아카판용} · what 하는 일 · plus 강화한 점 · tl 날짜별 변경 [날짜, 한국어, English] ·
+   v5 SPT 5.0판 {st: yes 있음/wip 준비 중/map 맵이 게임에 들어 있음/no 4.1만, ver 판, ko·en 한 줄} */
 
-window.MODS_UPDATED = "2026-11-08";
+window.MODS_UPDATED = "2026-12-22";
 window.MODS = [
 {
-  "site": {"main": "https://danyhappy564-cmyk.github.io/SAIN-zzap--Bootleg-/", "arca": "https://danyhappy564-cmyk.github.io/SAIN-zzap--Bootleg-/arca/"},
+  "site": {
+    "main": "https://danyhappy564-cmyk.github.io/SAIN-zzap--Bootleg-/",
+    "arca": "https://danyhappy564-cmyk.github.io/SAIN-zzap--Bootleg-/arca/"
+  },
   "n": "SAIN (zzap)",
   "a": "Solarint · ArchangelWTF",
   "side": "cs",
@@ -137,10 +141,30 @@ window.MODS = [
       "2026-11-07",
       "Remix7.6 — 대사 설정이 실제로 적용되게, 분대 대사 기본 끔, 봇 종류별 수류탄 설정, 내 설정 슬롯 표시 정리",
       "Remix7.6 — voice-line settings actually apply, squad callouts off by default, per-bot grenade settings, clearer custom slots"
+    ],
+    [
+      "2026-11-30",
+      "Remake8 — 분대가 건물 출구를 지키는 포위, 같은 자리 반복 피킹 노리기, 보스 호위 경계, 재장전 판단 고침, SAIN 결함 13개 고침",
+      "Remake8 — squads guard building exits, wait on repeat peekers, wary of boss guards, smarter reloads, 13 SAIN defects fixed"
+    ],
+    [
+      "2026-12-02",
+      "Remake8.1 — Advanced Movement가 있으면 봇도 슬라이딩·다이빙",
+      "Remake8.1 — bots slide and dive if Advanced Movement is installed"
+    ],
+    [
+      "2026-12-04",
+      "Remake8.2 — 불리하면 후퇴, 교전 피하기, 멀리서 맞으면 엄폐 먼저, 실내에선 볼트액션 대신 돌격소총",
+      "Remake8.2 — bots fall back when losing, avoid some fights, take cover when hit from afar, swap bolt-actions for rifles indoors"
     ]
   ],
   "kind": "v",
-  "lang": "both"
+  "lang": "both",
+  "v5": {
+    "st": "wip",
+    "ko": "SPT 5.0판을 준비하고 있습니다.",
+    "en": "An SPT 5.0 build is in the works."
+  }
 },
 {
   "n": "Manimal Icebreaker",
@@ -205,10 +229,20 @@ window.MODS = [
       "2026-11-04",
       "zzap v2 — 엔진룸 매복조가 저절로 풀리는 시간 15분 → 30분",
       "zzap v2 — engine room ambush auto-release 15 → 30 min"
+    ],
+    [
+      "2026-11-12",
+      "zzap v3 — 원작 1.2.4 반영",
+      "zzap v3 — updated to the original's 1.2.4"
     ]
   ],
   "kind": "v",
-  "lang": "both"
+  "lang": "both",
+  "v5": {
+    "st": "map",
+    "ko": "쇄빙선 맵은 SPT 5.0 게임에 이미 들어 있어 5.0판이 필요 없습니다.",
+    "en": "The Icebreaker map is already part of the game in SPT 5.0, so no 5.0 build is needed."
+  }
 },
 {
   "n": "HollywoodFX",
@@ -254,7 +288,13 @@ window.MODS = [
   ],
   "kind": "p",
   "lang": "en",
-  "dlDiscord": true
+  "dlDiscord": true,
+  "v5": {
+    "st": "yes",
+    "ver": "4.0.0",
+    "ko": "효과 파일을 5.0에 맞춤, 겹친 폭발 지워짐 고침",
+    "en": "Effect files converted for 5.0, overlapping explosions fixed"
+  }
 },
 {
   "n": "HollywoodGraphics",
@@ -300,7 +340,13 @@ window.MODS = [
   ],
   "kind": "p",
   "lang": "en",
-  "dlDiscord": true
+  "dlDiscord": true,
+  "v5": {
+    "st": "yes",
+    "ver": "4.0.0",
+    "ko": "5.0 그래픽 방식으로 다시 만듦, 맵별 값이 레이드 중에도 바로 적용",
+    "en": "Rebuilt for 5.0 rendering, per-map values apply mid-raid"
+  }
 },
 {
   "n": "Show Me The Money",
@@ -347,7 +393,13 @@ window.MODS = [
     ]
   ],
   "kind": "v",
-  "lang": "en"
+  "lang": "en",
+  "v5": {
+    "st": "yes",
+    "ver": "3.0.0",
+    "ko": "가격 툴팁, 기능 그대로(Quick Sell도 3.0.0으로)",
+    "en": "Price tooltips, same features (update Quick Sell too)"
+  }
 },
 {
   "n": "Show Me The Money: Quick Sell",
@@ -380,7 +432,13 @@ window.MODS = [
     ]
   ],
   "kind": "p",
-  "lang": "en"
+  "lang": "en",
+  "v5": {
+    "st": "yes",
+    "ver": "3.0.0",
+    "ko": "Q+클릭 바로 팔기, 기능 그대로",
+    "en": "Hold Q and click to sell, same features"
+  }
 },
 {
   "n": "Reach Extender",
@@ -411,7 +469,13 @@ window.MODS = [
     ]
   ],
   "kind": "p",
-  "lang": "en"
+  "lang": "en",
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "ko": "바꾼 거리가 레이드 중에도 바로 적용",
+    "en": "Distance changes apply mid-raid"
+  }
 },
 {
   "n": "Skipper",
@@ -446,7 +510,13 @@ window.MODS = [
     ]
   ],
   "kind": "v",
-  "lang": "ko"
+  "lang": "ko",
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "ko": "이미 끝난 목표에 돈을 받지 않음, 버튼 겹침 고침",
+    "en": "No charge for finished objectives, buttons no longer pile up"
+  }
 },
 {
   "n": "Modding Stats Helper",
@@ -479,7 +549,13 @@ window.MODS = [
     ]
   ],
   "kind": "p",
-  "lang": "en"
+  "lang": "en",
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "ko": "부품 비교 툴팁, 기능 그대로",
+    "en": "Part comparison tooltip, same features"
+  }
 },
 {
   "n": "Geko's Better Progression",
@@ -521,7 +597,12 @@ window.MODS = [
     ]
   ],
   "kind": "p",
-  "lang": "en"
+  "lang": "en",
+  "v5": {
+    "st": "no",
+    "ko": "SPT 5.0판은 없습니다.",
+    "en": "There is no SPT 5.0 build."
+  }
 },
 {
   "n": "Munitions Expert",
@@ -556,7 +637,13 @@ window.MODS = [
     ]
   ],
   "kind": "v",
-  "lang": "both"
+  "lang": "both",
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "ko": "탄약 정보·관통 등급 색 등 6개, 기능 그대로",
+    "en": "Ammo info, penetration colors and five more, same features"
+  }
 },
 {
   "n": "Add Missing Quest Weapon Requirements",
@@ -594,7 +681,13 @@ window.MODS = [
     ]
   ],
   "kind": "p",
-  "lang": "none"
+  "lang": "none",
+  "v5": {
+    "st": "yes",
+    "ver": "4.0.0",
+    "ko": "바뀐 5.0 퀘스트에 맞춘 기본 설정, 근접 무기·수류탄 조건 고침",
+    "en": "Defaults match the changed 5.0 quests, melee and grenade conditions fixed"
+  }
 },
 {
   "n": "Interactable Exfils API",
@@ -625,7 +718,13 @@ window.MODS = [
     ]
   ],
   "kind": "p",
-  "lang": "en"
+  "lang": "en",
+  "v5": {
+    "st": "yes",
+    "ver": "3.0.0",
+    "ko": "차량·승강기 안내 물체가 쌓이던 것 고침",
+    "en": "Prompt objects no longer pile up at car and elevator exits"
+  }
 },
 {
   "n": "SPT Scope Tweaks",
@@ -658,7 +757,13 @@ window.MODS = [
     ]
   ],
   "kind": "p",
-  "lang": "en"
+  "lang": "en",
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "ko": "5.0 렌즈 방식에 맞춤, 배율 겹침 고침",
+    "en": "Works with 5.0 lenses, multiplier no longer stacks"
+  }
 },
 {
   "n": "Weapon Attachment Modifier",
@@ -695,7 +800,13 @@ window.MODS = [
     ]
   ],
   "kind": "v",
-  "lang": "en"
+  "lang": "en",
+  "v5": {
+    "st": "yes",
+    "ver": "4.0.0",
+    "ko": "빠져 있던 제퇴기 164개 포함",
+    "en": "Now includes 164 missing muzzle brakes"
+  }
 },
 {
   "n": "Raid Armor Repair",
@@ -744,7 +855,13 @@ window.MODS = [
     ]
   ],
   "kind": "v",
-  "lang": "ko"
+  "lang": "ko",
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "ko": "야전 수리 키트 이름과 플리마켓 판매 고침",
+    "en": "Field repair kit name and flea listing fixed"
+  }
 },
 {
   "n": "Pity Loot",
@@ -779,7 +896,13 @@ window.MODS = [
     ]
   ],
   "kind": "p",
-  "lang": "none"
+  "lang": "none",
+  "v5": {
+    "st": "yes",
+    "ver": "4.0.0",
+    "ko": "새 무기 조립 퀘스트 부품도 자동으로 포함",
+    "en": "Covers new gunsmith quests automatically"
+  }
 },
 {
   "n": "Loot Radius",
@@ -812,7 +935,13 @@ window.MODS = [
     ]
   ],
   "kind": "p",
-  "lang": "en"
+  "lang": "en",
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "ko": "패널을 닫아도 바닥 아이템 자리가 그대로",
+    "en": "Items on the ground stay in place"
+  }
 },
 {
   "n": "VeilSight",
@@ -854,7 +983,13 @@ window.MODS = [
     ]
   ],
   "kind": "v",
-  "lang": "en"
+  "lang": "en",
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "ko": "5.0 하늘·날씨에서 밝기를 읽음, 새 맵 포함",
+    "en": "Reads brightness from the 5.0 sky and weather, new maps included"
+  }
 },
 {
   "n": "Quest Tweaks",
@@ -910,6 +1045,12 @@ window.MODS = [
   "langNote": {
     "ko": "새로 넣은 표시·F12 설정이 한국어 전용(원작 기능은 글자 없음)",
     "en": "Our added tags and F12 settings are Korean-only"
+  },
+  "v5": {
+    "st": "yes",
+    "ver": "5.0.0",
+    "ko": "5.0 퀘스트 문구에 완화 표시, 이야기 퀘스트는 그대로",
+    "en": "Labels work with 5.0 quest text, story quests untouched"
   }
 },
 {
@@ -943,7 +1084,13 @@ window.MODS = [
     ]
   ],
   "kind": "v",
-  "lang": "ko"
+  "lang": "ko",
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "ko": "5.0 개조 화면에 맞게 다시 만듦",
+    "en": "Rebuilt for the 5.0 modding screen"
+  }
 },
 {
   "n": "PiP-Disabler",
@@ -1004,10 +1151,31 @@ window.MODS = [
       "2026-10-23",
       "v3.4 — COTI 3.4.2와 같이 넣으면 모드가 하나도 안 불러와지던 문제 긴급 수정",
       "v3.4 — hotfix: with COTI 3.4.2 no mods loaded at all"
+    ],
+    [
+      "2026-11-13",
+      "v3.5 — 스코프가 준비되기 전에 오류가 반복되던 문제 막음",
+      "v3.5 — stopped repeating errors when a scope was not ready"
+    ],
+    [
+      "2026-11-21",
+      "v3.6~3.7 — 같은 스코프는 어느 총에서나 같은 크기, DLSS·FSR에서 조준선 떨림 고침, 렌즈를 가리는 손 지우기",
+      "v3.6–3.7 — same scope looks the same size on any gun, reticle shake with DLSS/FSR fixed, hides your hand in front of the lens"
+    ],
+    [
+      "2026-11-26",
+      "v3.8~3.8.1 — Vudu 스코프 테두리 조절, 렌즈 안에 손이 남던 문제와 조준선이 끊겨 보이던 문제 고침",
+      "v3.8–3.8.1 — Vudu vignette can be adjusted, leftover hand in the lens and broken reticle lines fixed"
     ]
   ],
   "kind": "v",
-  "lang": "both"
+  "lang": "both",
+  "v5": {
+    "st": "yes",
+    "ver": "4.0.0",
+    "ko": "5.0 조준경에 맞춤, 걸 곳이 없어진 기능 2개는 뺌",
+    "en": "Scope handling moved to 5.0, two features removed"
+  }
 },
 {
   "n": "AutoCompat Framework",
@@ -1046,6 +1214,12 @@ window.MODS = [
   "note": {
     "ko": "나비팩 전용입니다.",
     "en": "For the Navi pack only."
+  },
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "ko": "5.0 아이템 목록으로 새로 맞춤",
+    "en": "Item list rebuilt for 5.0"
   }
 },
 {
@@ -1079,7 +1253,13 @@ window.MODS = [
     ]
   ],
   "kind": "p",
-  "lang": "en"
+  "lang": "en",
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "ko": "레이드에서 겉모습 일부가 빠지지 않게 함",
+    "en": "No missing parts of the look in raids"
+  }
 },
 {
   "n": "Painter",
@@ -1119,6 +1299,12 @@ window.MODS = [
   "langNote": {
     "ko": "퀘스트 문구는 영어·러시아어·중국어·독일어(한국어 없음)",
     "en": "Quest text in English, Russian, Chinese, German (no Korean)"
+  },
+  "v5": {
+    "st": "yes",
+    "ver": "3.0.0",
+    "ko": "모양 파일과 퀘스트를 5.0에 맞춤",
+    "en": "Models and quests converted for 5.0"
   }
 },
 {
@@ -1167,7 +1353,12 @@ window.MODS = [
     ]
   ],
   "kind": "v",
-  "lang": "both"
+  "lang": "both",
+  "v5": {
+    "st": "map",
+    "ko": "터미널 맵은 SPT 5.0 게임에 이미 들어 있어 5.0판이 필요 없습니다.",
+    "en": "Terminal map is already part of the game in SPT 5.0, so no 5.0 build is needed."
+  }
 },
 {
   "n": "Hephaestus",
@@ -1206,7 +1397,13 @@ window.MODS = [
     ]
   ],
   "kind": "v",
-  "lang": "both"
+  "lang": "both",
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "ko": "프리셋 총 상인, 기능 그대로",
+    "en": "Preset gun trader, same features"
+  }
 },
 {
   "n": "Manimal Interchange",
@@ -1238,14 +1435,19 @@ window.MODS = [
     ]
   ],
   "kind": "v",
-  "lang": "en"
+  "lang": "en",
+  "v5": {
+    "st": "map",
+    "ko": "새 인터체인지 맵은 SPT 5.0 게임에 이미 들어 있어 5.0판이 필요 없습니다.",
+    "en": "The new Interchange map is already part of the game in SPT 5.0, so no 5.0 build is needed."
+  }
 },
 {
   "n": "Manimal Lighthouse",
   "a": "Manimal (danauraborealis)",
   "side": "cs",
   "s": "2026-11-02",
-  "docsEn": false,
+  "docsEn": true,
   "v": "game",
   "repo": "ManimalLighthouse-zzap--Bootleg-",
   "orig": "https://github.com/danauraborealis/ManimalLighthouse",
@@ -1267,10 +1469,20 @@ window.MODS = [
       "2026-11-02",
       "zzap v1 — 메모리 쓰레기 문제 수정",
       "zzap v1 — garbage memory fix"
+    ],
+    [
+      "2026-11-23",
+      "zzap v2 — 원작 1.0.8 반영, 조명이 메모리를 계속 쓰던 것 고침",
+      "zzap v2 — updated to the original's 1.0.8, lights no longer waste memory"
     ]
   ],
   "kind": "v",
-  "lang": "en"
+  "lang": "en",
+  "v5": {
+    "st": "map",
+    "ko": "새 등대 맵은 SPT 5.0 게임에 이미 들어 있어 5.0판이 필요 없습니다.",
+    "en": "The new Lighthouse map is already part of the game in SPT 5.0, so no 5.0 build is needed."
+  }
 },
 {
   "n": "Dynamic Maps",
@@ -1312,10 +1524,19 @@ window.MODS = [
     ]
   ],
   "kind": "v",
-  "lang": "both"
+  "lang": "both",
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "ko": "5.0 지형 지도 13장(쇄빙선 추가), 지도 첫 열기 멈춤 없음",
+    "en": "13 maps for the 5.0 terrain incl. the Icebreaker, no freeze on first open"
+  }
 },
 {
-  "site": {"main": "https://danyhappy564-cmyk.github.io/Tushonka-Cleaner/", "arca": "https://danyhappy564-cmyk.github.io/Tushonka-Cleaner/arca/"},
+  "site": {
+    "main": "https://danyhappy564-cmyk.github.io/Tushonka-Cleaner/",
+    "arca": "https://danyhappy564-cmyk.github.io/Tushonka-Cleaner/arca/"
+  },
   "n": "Tushonka Cleaner",
   "a": "CactusPie · matsix · EchoStarz (+ Tyrian 착상 · idea)",
   "side": "cs",
@@ -1359,8 +1580,28 @@ window.MODS = [
       "2026-11-07",
       "1.1.0 — 효과 없는 기능 정리, 맵별 비교 페이지",
       "1.1.0 — cleanup of ineffective features, per-map comparison page"
+    ],
+    [
+      "2026-11-29",
+      "1.2.0 — 물리·로딩 개선 기능 통합(원작자 허락)",
+      "1.2.0 — physics and loading improvements added with the author's permission"
+    ],
+    [
+      "2026-11-30",
+      "1.2.1 — PiP-Disabler와 같이 쓸 때 조준 화면이 돌아가던 문제 고침",
+      "1.2.1 — fixed the aim view turning the wrong way with PiP-Disabler"
+    ],
+    [
+      "2026-12-08",
+      "1.3.0~1.3.2 — EngineFixes 통합(엔진·그림자·텍스처·메모리·메뉴)",
+      "1.3.0–1.3.2 — EngineFixes added (engine, shadows, textures, memory, menus)"
     ]
-  ]
+  ],
+  "v5": {
+    "st": "no",
+    "ko": "4.1 게임 엔진에 맞춘 모드라 SPT 5.0에서는 동작하지 않습니다.",
+    "en": "Built around the SPT 4.1 game engine, so it does not work on SPT 5.0."
+  }
 },
 {
   "n": "SJ-0 «Nocturne» (Custom Injector Mods)",
@@ -1400,7 +1641,13 @@ window.MODS = [
       "Negative-effect removal, bleed removal duration"
     ]
   ],
-  "donate": true
+  "donate": true,
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "ko": "주사기 조정이 음식·가스 효과까지 바꾸던 것, 플리 가격 무시 고침",
+    "en": "Injector tuning no longer touches food or gas effects, flea price setting works"
+  }
 },
 {
   "n": "Ali Baba's Treasure",
@@ -1437,7 +1684,13 @@ window.MODS = [
       "1.0.0–1.5.0 — keycard/key → marked key → Labs/Labyrinth passes → debug → new spawn method, first public release (tested in game)"
     ]
   ],
-  "donate": true
+  "donate": true,
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "ko": "플리 가격이 설정보다 비싸던 것, 가격을 내려도 그대로이던 것 고침",
+    "en": "Flea prices follow your setting and update right away"
+  }
 },
 {
   "n": "나랏말싸미 (Nalasmalssami)",
@@ -1476,7 +1729,13 @@ window.MODS = [
       "1.1.5 — 태그 글자가 굵었다 얇았다 하던 문제 수정",
       "1.1.5 — tag text weight flicker fixed"
     ]
-  ]
+  ],
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "ko": "한글 태그 입력, 기능 그대로",
+    "en": "Korean item tags, same features"
+  }
 },
 {
   "n": "K2-Project-Original",
@@ -1509,7 +1768,13 @@ window.MODS = [
       "v1.0.0 첫 정식 릴리즈",
       "v1.0.0 first release"
     ]
-  ]
+  ],
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "ko": "모양 파일을 5.0에 맞춤, 성능은 그대로",
+    "en": "Models converted for 5.0, stats unchanged"
+  }
 },
 {
   "n": "장비 강화 (Gear Enhance)",
@@ -1574,7 +1839,13 @@ window.MODS = [
       "1.4.3 — EquipmentIsEternal 호환",
       "1.4.3 — EquipmentIsEternal compatibility"
     ]
-  ]
+  ],
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "ko": "1.4.3 기능 그대로, 강화 기록도 이어짐(클라·서버 같이 교체)",
+    "en": "Same features as 1.4.3, records carry over (update client and server together)"
+  }
 },
 {
   "n": "SPT-ToolPackage",
@@ -1609,6 +1880,93 @@ window.MODS = [
       "v1.0 first release"
     ]
   ],
-  "donate": true
+  "donate": true,
+  "v5": {
+    "st": "no",
+    "ko": "지금 배포판은 SPT 4.1용입니다.",
+    "en": "The current release is for SPT 4.1."
+  }
+},
+{
+  "site": {
+    "main": "https://danyhappy564-cmyk.github.io/Gravity/",
+    "arca": "https://danyhappy564-cmyk.github.io/Gravity/arca/"
+  },
+  "n": "Gravity",
+  "a": "R_F",
+  "side": "cs",
+  "s": "2026-11-11",
+  "docsEn": true,
+  "lang": "both",
+  "v": "game",
+  "kind": "o",
+  "repo": "Gravity",
+  "donate": true,
+  "what": {
+    "ko": "레이드에 어떤 봇이 언제, 어디서, 무엇을 들고 나오는지 웹 화면에서 정하는 모드입니다.",
+    "en": "Decide in a web page which bots appear in your raids, when, where, and what they carry."
+  },
+  "plus": {
+    "ko": [
+      "맵마다 PMC·스캐브·보스의 인원, 확률, 나오는 시각을 정함",
+      "봇 장비를 레벨과 티어에 맞춰 조립하고, 모드 아이템도 섞을 수 있음",
+      "AppleTree: 봇이 입을 장비 세트를 직접 만들어 입힘",
+      "프리셋 저장·나눔, 레이드 미리보기 타임라인, 한국어·영어 화면"
+    ],
+    "en": [
+      "Set counts, chances and timing of PMCs, scavs and bosses per map",
+      "Bot gear is built to match level and tier, with modded items if you want them",
+      "AppleTree: build your own gear sets and have bots wear them",
+      "Save and share presets, preview a raid on a timeline, Korean and English pages"
+    ]
+  },
+  "tl": [
+    [
+      "2026-11-11",
+      "1.0.0 첫 공개",
+      "1.0.0 first release"
+    ],
+    [
+      "2026-11-14",
+      "1.0.5 — 보스 맵별 확률, 의상 탭",
+      "1.0.5 — boss chance per map, clothing tab"
+    ],
+    [
+      "2026-11-21",
+      "1.1.0 — 고티어 봇 총에 조준경이 빠지던 것 고침, 낱개 탄약",
+      "1.1.0 — missing sights on high-tier bot guns fixed, loose ammo"
+    ],
+    [
+      "2026-11-25",
+      "1.1.3 — UNTAR 관리, 맵별 상한 표",
+      "1.1.3 — UNTAR control, per-map cap table"
+    ],
+    [
+      "2026-12-04",
+      "1.1.9 — 자동 티어 개편, 방탄 등급 거르기, 총에 맞는 부착물만 보기",
+      "1.1.9 — new automatic tiers, armor class filter, show only parts that fit a gun"
+    ],
+    [
+      "2026-12-06",
+      "1.2.0 — 쉬움 메뉴와 첫 방문 안내, 티어별 블랙리스트",
+      "1.2.0 — easy menu and first-visit guide, blacklist per tier"
+    ],
+    [
+      "2026-12-08",
+      "1.2.1 — 기다리는 PMC가 스캐브 보충을 막던 문제 고침",
+      "1.2.1 — waiting PMCs no longer block scav refills"
+    ],
+    [
+      "2026-12-19",
+      "1.3.0 — AppleTree 장비 세트, 맞지 않는 부품 막기, 보스 호위 수(SPT 4.1 마지막 배포)",
+      "1.3.0 — AppleTree gear sets, blocks parts that don't fit, boss guard counts (last SPT 4.1 release)"
+    ]
+  ],
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "ko": "1.3.0 기능 전부에 불 꺼진 연구소, 게임 기본 팩션, 스커지, 할로윈 좀비판 추가",
+    "en": "Everything in 1.3.0, plus the blackout Lab, game factions, Scourge and Halloween zombie raids"
+  }
 }
 ];
