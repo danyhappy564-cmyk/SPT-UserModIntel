@@ -6,7 +6,7 @@
    donate 후원 버튼(오리지널 중 남의 코드를 안 쓴 것만 — 나랏말싸미 제외, 사용자 2026-11-08) · note 덧붙임 · site 소개 페이지{main 다운로드판용, arca 아카판용} · what 하는 일 · plus 강화한 점 · tl 날짜별 변경 [날짜, 한국어, English] ·
    v5 SPT 5.0판 {st: yes 있음/wip 준비 중/map 맵이 게임에 들어 있음/no 4.1만, ver 판, ko·en 한 줄, items 바뀐 점{ko,en}, known 참고{ko,en}, date 공개일, dl 5.0 릴리즈 태그, dl4 4.1 릴리즈 태그} */
 
-window.MODS_UPDATED = "2026-12-23";
+window.MODS_UPDATED = "2026-12-24";
 window.MODS = [
 {
   "site": {
@@ -161,43 +161,48 @@ window.MODS = [
       "2026-12-23",
       "Rebuild 1.0.0 — SPT 5.0에서 쓰는 판 공개. 게임 기본 팩션 지원과 안 먹던 설정·시야·치료·문 고침",
       "Rebuild 1.0.0 — SPT 5.0 build released. support for the game's own factions, and fixes for dead settings, vision, healing and doors"
+    ],
+    [
+      "2026-12-24",
+      "Rebuild 1.0.1 — USEC와 BEAR가 다시 싸움, 건물 포위·장전·단발 사격 고침",
+      "Rebuild 1.0.1 — USEC and BEAR fight again; sieges, reloading and single shots fixed"
     ]
   ],
   "kind": "v",
   "lang": "both",
   "v5": {
     "st": "yes",
-    "ver": "Rebuild 1.0.0",
-    "ko": "게임 기본 팩션 지원과 안 먹던 설정·시야·치료·문 고침",
-    "en": "support for the game's own factions, and fixes for dead settings, vision, healing and doors",
+    "ver": "Rebuild 1.0.1",
+    "ko": "USEC와 BEAR가 다시 싸움, 건물 포위·장전·단발 사격 고침",
+    "en": "USEC and BEAR fight again; sieges, reloading and single shots fixed",
     "items": {
       "ko": [
-        "블랙 디비전·러시아군·평화유지군·쇄빙선 레샬라 무리·등대의 새 로그가 SAIN으로 싸움 (따로 모드 필요 없음)",
-        "블랙 디비전·러시아군은 SAIN이 전투만 맡을지 전부 맡을지 고름",
-        "저장해도 안 먹던 설정 19개(시야 거리·조준 시간·탄 퍼짐·소리 반응 등)가 이제 적용됨",
-        "적을 알아보는 시간과 조준·몸 돌리는 속도가 프레임에 따라 달라지지 않음",
-        "열린 문짝에 막힌 봇이 문짝을 돌아서 지나감",
-        "새 기능: 자기를 못 본 봇에게 쏘는 PMC의 침착한 첫 발"
+        "USEC와 BEAR 분대가 서로 못 본 척하던 것 고침. SPT 서버가 정한 적대 확률대로 싸움",
+        "못 지나가는 창 하나 때문에 건물 포위를 포기하던 것 고침. 세관에서 포위할 수 있는 건물이 8곳에서 19곳으로 늘어남",
+        "한 발씩 넣는 총(SKS·펌프 산탄총)은 적이 앞에 보이면 장전을 멈추고 쏨",
+        "단발로 쏜 뒤 총이 멈추던 것, 수술을 그만둔 뒤 손이 묶이던 것 고침",
+        "오류로 꺼져 있던 플레이어 적응이 켜짐. 봇이 전보다 까다로울 수 있음(F6에서 끌 수 있음)",
+        "Waypoints가 필요 없어져 뺌. 받는 파일이 47MB에서 2MB로 줄어듦"
       ],
       "en": [
-        "Black Division, the Russian army, the peacekeepers, Reshala's Icebreaker crew and the new Lighthouse rogues fight with SAIN, no extra mod needed",
-        "For Black Division and the Russian army, choose whether SAIN handles combat only or everything",
-        "19 settings that did nothing (vision distance, aim time, spread, hearing and more) now work",
-        "Spotting time, aiming and turning speed no longer depend on the frame rate",
-        "Bots blocked by an open door leaf walk around it",
-        "New: PMCs take a calm first shot at bots that have not seen them"
+        "USEC and BEAR squads no longer ignore each other. They follow the chances set by the SPT server",
+        "One window nobody can walk through no longer rules out sieges on the whole building. On Customs, buildings a squad can surround went from 8 to 19",
+        "Guns loaded round by round (SKS, pump shotguns) stop loading and shoot when an enemy is in front of them",
+        "Fixed the gun locking up after a single shot and hands staying busy after a cancelled surgery",
+        "Player adaptation, off until now because of an error, works. Bots may feel tougher (you can turn it off in F6)",
+        "Waypoints is no longer needed and is gone. The download went from 47 MB to 2 MB"
       ]
     },
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "known": {
       "ko": [
-        "같이 든 BigBrain·Waypoints는 Rebuild 1.0.0에만 넣은 맛보기용 비공식판입니다. 원작자의 5.0판이 나오면 바꿔 주세요."
+        "공식 BigBrain 2.0.0을 따로 설치해야 합니다(이제 같이 넣지 않음). 1.0.0에 들어 있던 DrakiaXYZ-BigBrain·DrakiaXYZ-Waypoints 폴더는 지워 주세요."
       ],
       "en": [
-        "The included BigBrain and Waypoints are unofficial taster builds that ship with Rebuild 1.0.0 only. Switch to the author's 5.0 versions once they are out."
+        "Install the official BigBrain 2.0.0 yourself (no longer included). Delete the DrakiaXYZ-BigBrain and DrakiaXYZ-Waypoints folders that came with 1.0.0."
       ]
     },
-    "dl": "rebuild1.0.0",
+    "dl": "rebuild1.0.1",
     "dl4": "remake8.2"
   }
 },
@@ -931,67 +936,6 @@ window.MODS = [
   }
 },
 {
-  "n": "Interactable Exfils API",
-  "a": "Jehree",
-  "side": "c",
-  "s": "2026-09-08",
-  "docsEn": true,
-  "v": "game",
-  "repo": "SPT-InteractableExfilsAPI-zzap--Bootleg-",
-  "orig": "https://github.com/Jehree/SPT-InteractableExfilsAPI",
-  "what": {
-    "ko": "탈출구에서 상호작용 메뉴를 쓰게 해 주는, 다른 모드가 기대는 기반 모드입니다.",
-    "en": "A base mod other mods use to add interaction menus at extracts."
-  },
-  "plus": {
-    "ko": [
-      "SPT 4.1용 이름 5개 바꿈(실제 게임 로그로 교차 확인)"
-    ],
-    "en": [
-      "5 renames for SPT 4.1, cross-checked with real game logs"
-    ]
-  },
-  "tl": [
-    [
-      "2026-09-08",
-      "SPT 4.1 포팅",
-      "SPT 4.1 port"
-    ],
-    [
-      "2026-12-23",
-      "3.0.0 — SPT 5.0에서 쓰는 판 공개. 차량·승강기 안내 물체가 쌓이던 것 고침",
-      "3.0.0 — SPT 5.0 build released. Prompt objects no longer pile up at car and elevator exits"
-    ]
-  ],
-  "kind": "p",
-  "lang": "en",
-  "v5": {
-    "st": "yes",
-    "ver": "3.0.0",
-    "ko": "차량·승강기 안내 물체가 쌓이던 것 고침",
-    "en": "Prompt objects no longer pile up at car and elevator exits",
-    "items": {
-      "ko": [
-        "차량·승강기 탈출구를 쳐다볼 때마다 안내 물체가 쌓이던 것 고침"
-      ],
-      "en": [
-        "Fixed prompt objects piling up each time you looked at a car or elevator exit."
-      ]
-    },
-    "date": "2026-12-23",
-    "known": {
-      "ko": [
-        "기차 탈출에는 안내가 뜨지 않습니다."
-      ],
-      "en": [
-        "The train exit shows no prompt."
-      ]
-    },
-    "dl": "3.0.0",
-    "dl4": "4.1"
-  }
-},
-{
   "n": "SPT Scope Tweaks",
   "a": "pein (peinwastaken)",
   "side": "c",
@@ -1596,35 +1540,40 @@ window.MODS = [
       "2026-12-23",
       "4.0.0 — SPT 5.0에서 쓰는 판 공개. 5.0 조준경에 맞춤, 걸 곳이 없어진 기능 2개는 뺌",
       "4.0.0 — SPT 5.0 build released. Scope handling moved to 5.0, two features removed"
+    ],
+    [
+      "2026-12-24",
+      "4.0.1 — 안 나오던 레티클, 고배율 크기, 조준 중 떨림·끊김 고침",
+      "4.0.1 — Missing reticles, high-power scope size, trembling and stutter while aiming fixed"
     ]
   ],
   "kind": "v",
   "lang": "both",
   "v5": {
     "st": "yes",
-    "ver": "4.0.0",
-    "ko": "5.0 조준경에 맞춤, 걸 곳이 없어진 기능 2개는 뺌",
-    "en": "Scope handling moved to 5.0, two features removed",
+    "ver": "4.0.1",
+    "ko": "안 나오던 레티클, 고배율 크기, 조준 중 떨림·끊김 고침",
+    "en": "Missing reticles, high-power scope size, trembling and stutter while aiming fixed",
     "items": {
       "ko": [
-        "조준경을 잡는 방식과 렌즈 처리를 5.0에 맞게 옮김. 3.8.1의 나머지 기능과 설정은 그대로입니다.",
-        "5.0에서 걸 곳이 없어진 두 기능은 뺌: 조준 중 머리 흔들림 줄이기, BetterSpring 흔들림의 속도 줄이기"
+        "고배율 스코프 여러 개에서 레티클이 안 나오던 것, 확대가 덜 되고 화면에 꽉 차던 것 고침",
+        "조준 중 스코프 떨림과 주기적인 끊김을 고침",
+        "배율을 돌려도 스코프 크기가 그대로. 크기는 F12의 \"스코프 크기\"에서 바꿈",
+        "영점을 바꿔도 조준선이 화면 가운데에 있음",
+        "야간투시·열상 스코프는 게임 원래 방식으로 둠",
+        "F12 설정을 7묶음으로 나누고 쉬운 말로 다시 적음"
       ],
       "en": [
-        "Scope handling and lens effects moved to SPT 5.0. Other features and settings are the same as 3.8.1.",
-        "Two features are gone because SPT 5.0 leaves nothing to hook: less head bob while aiming, and the speed part of BetterSpring sway."
+        "High-power scopes that showed no reticle, or zoomed too little and filled the screen, are fixed",
+        "No more trembling scope and fewer regular stutters while aiming",
+        "The scope keeps one size while you change magnification. Set it in F12 under \"Scope size\"",
+        "The reticle stays in the middle when you change zeroing",
+        "Night vision and thermal scopes are left to the game",
+        "F12 settings are sorted into 7 groups in plain words"
       ]
     },
-    "date": "2026-12-23",
-    "known": {
-      "ko": [
-        "모든 스코프를 하나씩 확인한 것은 아닙니다. 이상하면 그 스코프를 F12 블랙리스트에 넣으십시오."
-      ],
-      "en": [
-        "Not every scope has been checked. If one looks wrong, add it to the blacklist in F12."
-      ]
-    },
-    "dl": "4.0.0",
+    "date": "2026-12-24",
+    "dl": "4.0.1",
     "dl4": "v3.8.1"
   }
 },
@@ -2054,30 +2003,35 @@ window.MODS = [
       "2026-12-23",
       "2.0.0 — SPT 5.0에서 쓰는 판 공개. 5.0 지형 지도 13장(쇄빙선 추가), 지도 첫 열기 멈춤 없음",
       "2.0.0 — SPT 5.0 build released. 13 maps for the 5.0 terrain incl. the Icebreaker, no freeze on first open"
+    ],
+    [
+      "2026-12-24",
+      "2.0.1 — 퀘스트 이름 표시, 넓은 화면 여백, 핀 바로 갱신",
+      "2.0.1 — Quest names, wide-screen maps, pins that update at once"
     ]
   ],
   "kind": "v",
   "lang": "both",
   "v5": {
     "st": "yes",
-    "ver": "2.0.0",
-    "ko": "5.0 지형 지도 13장(쇄빙선 추가), 지도 첫 열기 멈춤 없음",
-    "en": "13 maps for the 5.0 terrain incl. the Icebreaker, no freeze on first open",
+    "ver": "2.0.1",
+    "ko": "퀘스트 이름 표시, 넓은 화면 여백, 핀 바로 갱신",
+    "en": "Quest names, wide-screen maps, pins that update at once",
     "items": {
       "ko": [
-        "지도 13장을 5.0 지형에 맞춤. 인터체인지·등대·랩 (연구소)은 새 지형 그림이고, 쇄빙선이 추가됐고, 블랙아웃 랩에서도 랩 지도가 뜹니다.",
-        "지도 그림을 메뉴에서 미리 준비해, 지도를 처음 열 때 멈추지 않음",
-        "테라피스트가 파는 지도 아이템 6종의 칸 크기와 묶음 수가 0이 되던 것 고침",
-        "원본/리워크 지도 자동 선택은 필요 없어져 뺌"
+        "스토리 퀘스트 핀 밑에 이름이 나옴",
+        "16:9보다 넓은 화면에서도 지도가 화면을 가득 채움",
+        "퀘스트 목표를 끝내면 핀이 바로 사라지고, 열쇠를 줍거나 버리면 문 표시가 바로 바뀜",
+        "해안선·인터체인지·등대에 이동 지점, 문, 금고, 레버, 땅굴, 비밀 통로 표시 추가"
       ],
       "en": [
-        "13 maps match the SPT 5.0 terrain. Interchange, Lighthouse and the Lab use new drawings, the Icebreaker is added, and the Lab map also opens in the blackout Lab.",
-        "Map images are prepared in the menu, so the first time you open the map no longer freezes the game.",
-        "Fixed six map items sold by Therapist getting a size and stack count of zero.",
-        "The automatic original/rework map choice is gone, as it is no longer needed."
+        "Story quest pins show the quest name",
+        "The map fills screens wider than 16:9",
+        "Quest pins disappear as soon as the objective is done, and door markers react to keys at once",
+        "New markers on Shoreline, Interchange and Lighthouse: transits, doors, safes, a lever, a tunnel, a secret passage"
       ]
     },
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "known": {
       "ko": [
         "랩 (연구소) 지도 그림에 아직 없는 구역이 있습니다. 내 위치 표시는 그 구역에서도 맞습니다.",
@@ -2088,7 +2042,7 @@ window.MODS = [
         "Do not install it together with DynamicMaps-Extended."
       ]
     },
-    "dl": "2.0.0",
+    "dl": "2.0.1",
     "dl4": "v2"
   }
 },
@@ -2155,12 +2109,45 @@ window.MODS = [
       "2026-12-08",
       "1.3.0~1.3.2 — EngineFixes 통합(엔진·그림자·텍스처·메모리·메뉴)",
       "1.3.0–1.3.2 — EngineFixes added (engine, shadows, textures, memory, menus)"
+    ],
+    [
+      "2026-12-24",
+      "2.0.0 — 끊긴 이유와 무거운 모드를 찾아 주는 관리 페이지로 다시 만듦",
+      "2.0.0 — Rebuilt around a page that finds what caused a stutter and which mods are heavy"
     ]
   ],
   "v5": {
-    "st": "no",
-    "ko": "4.1 게임 엔진에 맞춘 모드라 SPT 5.0에서는 동작하지 않습니다.",
-    "en": "Built around the SPT 4.1 game engine, so it does not work on SPT 5.0."
+    "st": "yes",
+    "ver": "2.0.0",
+    "ko": "끊긴 이유와 무거운 모드를 찾아 주는 관리 페이지로 다시 만듦",
+    "en": "Rebuilt around a page that finds what caused a stutter and which mods are heavy",
+    "items": {
+      "ko": [
+        "관리 페이지가 현황·원인 찾기·기록·설정으로 나뉘고, 끊긴 이유와 무거운 모드를 순위로 보여 줌",
+        "레이드를 거듭할수록 쌓이는 메모리를 메뉴에서 놓아줌",
+        "EngineFixes·FuckTheseFX·FuckTheseOptics를 설치하면 그 설정이 관리 페이지에 뜸. 넣어 두었던 코드는 모두 뺌",
+        "그래픽 기능은 풀 끄기만 남김(기본 꺼짐)",
+        "메모리 자동 정리는 기본 꺼짐. 5.0은 게임이 레이드 중에도 스스로 청소함"
+      ],
+      "en": [
+        "The page has Overview, Find the cause, History and Settings, and ranks stutter causes and heavy mods",
+        "Memory that piles up raid after raid is let go in the menu",
+        "Install EngineFixes, FuckTheseFX or FuckTheseOptics and their settings show up on the page. The bundled code is gone",
+        "Only the grass switch remains from the graphics options (off by default)",
+        "Automatic memory cleanup is off by default: on 5.0 the game cleans memory during raids"
+      ]
+    },
+    "date": "2026-12-24",
+    "known": {
+      "ko": [
+        "다른 최적화 모드의 5.0용이 아직 없어, 그 탭은 시험용 모드로 확인했습니다."
+      ],
+      "en": [
+        "The other optimisation mods have no 5.0 build yet, so their tabs were checked with a stand-in mod."
+      ]
+    },
+    "dl": "v2.0.0",
+    "dl4": "v1.3.2"
   }
 },
 {
@@ -2491,33 +2478,38 @@ window.MODS = [
       "2026-12-23",
       "2.0.0 — SPT 5.0에서 쓰는 판 공개. 1.4.3 기능 그대로, 강화 기록도 이어짐(클라·서버 같이 교체)",
       "2.0.0 — SPT 5.0 build released. Same features as 1.4.3, records carry over (update client and server together)"
+    ],
+    [
+      "2026-12-24",
+      "2.0.1 — 바라클라바 초월 멈춤, 발사 속도 초월, 신화 추가 보호 부위 고침",
+      "2.0.1 — Balaclava slowdown, fire rate transcendence and mythic protection fixed"
     ]
   ],
   "v5": {
     "st": "yes",
-    "ver": "2.0.0",
-    "ko": "1.4.3 기능 그대로, 강화 기록도 이어짐(클라·서버 같이 교체)",
-    "en": "Same features as 1.4.3, records carry over (update client and server together)",
+    "ver": "2.0.1",
+    "ko": "바라클라바 초월 멈춤, 발사 속도 초월, 신화 추가 보호 부위 고침",
+    "en": "Balaclava slowdown, fire rate transcendence and mythic protection fixed",
     "items": {
       "ko": [
-        "기능과 설정은 1.4.3과 같습니다. 쓰던 강화 기록(강화 단계·스타·초월·신화)도 그대로 이어집니다.",
-        "클라와 서버를 둘 다 2.0.0으로 바꿔야 합니다. 한쪽만 바꾸면 강화 창이 업데이트 안내를 띄웁니다."
+        "방어 등급이 없는 장비를 초월하면 깜빡이고 게임이 느려지던 것 고침",
+        "게임을 켠 직후부터 강화 효과가 적용됨",
+        "총기 3성 초월의 발사 속도 증가가 실제로 적용됨(이미 초월한 총 포함)",
+        "신화 추가 보호 부위가 방탄재가 붙박이인 방탄복·헬멧에도 적용됨",
+        "레이드를 거듭할수록 메모리가 쌓이던 것 고침",
+        "클라와 서버를 둘 다 2.0.1로 바꿔야 합니다."
       ],
       "en": [
-        "Features and settings are the same as 1.4.3. Your enhancement records (levels, stars, transcendence, mythic) carry over.",
-        "Update both client and server to 2.0.0. If only one is updated, the window asks you to update the other."
+        "Transcending gear without an armor class no longer makes it flicker and slow the game down",
+        "Enhancement effects apply right after starting the game",
+        "The fire rate bonus of weapon 3-star transcendence works, including weapons you already transcended",
+        "Extra protected areas of mythic gear work on armor and helmets with built-in protection",
+        "Memory no longer piles up raid after raid",
+        "Update both client and server to 2.0.1."
       ]
     },
-    "date": "2026-12-23",
-    "known": {
-      "ko": [
-        "강화·보험·프레스티지 화면을 SPT 5.0에서 하나하나 다시 눌러 보지는 않았습니다."
-      ],
-      "en": [
-        "The enhance, insurance and prestige screens have not been clicked through one by one on SPT 5.0."
-      ]
-    },
-    "dl": "2.0.0",
+    "date": "2026-12-24",
+    "dl": "2.0.1",
     "dl4": "1.4.3"
   }
 },
@@ -2552,13 +2544,34 @@ window.MODS = [
       "2026-11-05",
       "v1.0 첫 공개",
       "v1.0 first release"
+    ],
+    [
+      "2026-12-24",
+      "1.2 — 도구 8개를 SPT 5.0과 4.x 양쪽에서 씀",
+      "1.2 — All 8 tools run on both SPT 5.0 and 4.x"
     ]
   ],
   "donate": true,
   "v5": {
-    "st": "no",
-    "ko": "지금 배포판은 SPT 4.1용입니다.",
-    "en": "The current release is for SPT 4.1."
+    "st": "yes",
+    "ver": "1.2",
+    "ko": "도구 8개를 SPT 5.0과 4.x 양쪽에서 씀",
+    "en": "All 8 tools run on both SPT 5.0 and 4.x",
+    "items": {
+      "ko": [
+        "오류 진단이 SPT 판이 다른 모드, 서버 쪽을 빠뜨린 모드, 5.0에서 효과가 없는 패치를 찾아 줌",
+        "백업에 모드가 저장한 자료와 게임 설정도 들어감",
+        "찌꺼기 청소가 아이템 아이콘 캐시와 5.0 게임 기록도 정리함"
+      ],
+      "en": [
+        "Doctor finds mods made for another SPT version, client mods missing their server half, and patches that have no effect on 5.0",
+        "Backup includes data saved by mods and your game settings",
+        "Junk Cleaner also clears the item icon cache and 5.0 game logs"
+      ]
+    },
+    "date": "2026-12-24",
+    "dl": "v1.2",
+    "dl4": "v1.2"
   }
 },
 {
@@ -2639,31 +2652,32 @@ window.MODS = [
       "2026-12-22",
       "2.0.0 — SPT 5.0에서 쓰는 판 공개. 1.3.0 기능 전부에 불 꺼진 연구소, 게임 기본 팩션, 스커지, 할로윈 좀비판 추가",
       "2.0.0 — SPT 5.0 build released. Everything in 1.3.0, plus the blackout Lab, game factions, Scourge and Halloween zombie raids"
+    ],
+    [
+      "2026-12-24",
+      "2.0.1 — USEC와 BEAR가 다시 싸움, 블랙아웃 랩 소리 고침",
+      "2.0.1 — USEC and BEAR fight again, Blackout Lab sound fixed"
     ]
   ],
   "v5": {
     "st": "yes",
-    "ver": "2.0.0",
-    "ko": "1.3.0 기능 전부에 불 꺼진 연구소, 게임 기본 팩션, 스커지, 할로윈 좀비판 추가",
-    "en": "Everything in 1.3.0, plus the blackout Lab, game factions, Scourge and Halloween zombie raids",
+    "ver": "2.0.1",
+    "ko": "USEC와 BEAR가 다시 싸움, 블랙아웃 랩 소리 고침",
+    "en": "USEC and BEAR fight again, Blackout Lab sound fixed",
     "items": {
       "ko": [
-        "블랙아웃 랩 (연구소): 정한 확률로 불 꺼진 연구소가 열림",
-        "러시아군·블랙 디비전·UN 평화유지군 같은 게임 기본 팩션을 고른 맵에 넣기",
-        "스커지와 할로윈 좀비판의 무리와 확률을 직접 정함",
-        "타임라인에서 이벤트 봇까지 한 장으로 보고 고침",
-        "1.3.0의 기능은 모두 들어 있고, 쓰던 설정도 그대로 옮겨 쓸 수 있음"
+        "USEC와 BEAR가 서로 못 본 척하던 것 고침. 서버가 정한 적대 확률대로 싸움",
+        "블랙아웃 랩에서 벽과 문 너머 소리가 맵에 맞게 들림",
+        "레이드를 거듭할수록 메모리가 쌓이던 것 고침"
       ],
       "en": [
-        "Blackout Lab: the dark version of the Lab opens at the chance you set",
-        "Put the game's own factions (Russian military, Black Division, UN peacekeepers) on the maps you pick",
-        "Set the squads and chances for Scourge and the Halloween zombie raids",
-        "See and edit event bots on the same timeline",
-        "Everything in 1.3.0 is included, and your old config carries over"
+        "USEC and BEAR no longer ignore each other. They follow the hostility chances set by the server",
+        "Sounds behind walls and doors match the map in the Blackout Lab",
+        "Memory no longer piles up raid after raid"
       ]
     },
-    "date": "2026-12-22",
-    "dl": "v2.0.0",
+    "date": "2026-12-24",
+    "dl": "v2.0.1",
     "dl4": "v1.3.0"
   }
 }
