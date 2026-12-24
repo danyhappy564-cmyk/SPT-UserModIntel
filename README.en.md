@@ -11,6 +11,8 @@ Each review explains what a mod actually does, its pros and cons, and whether it
 
 ## Reviews
 
+Both reviews below were written for SPT 4.1. Behaviour and conclusions may differ on SPT 5.0.
+
 | Date | Mods | Game build | Verdict |
 |---|---|---|---|
 | 2026-11-29 | [COMET 1.2.0](https://danyhappy564-cmyk.github.io/SPT-UserModIntel/reports/2026-11-29-COMET/#en) | SPT 4.1.6 (official SAIN 4.5.1) | zzap's tactics as a standalone mod for official SAIN, plus new features. PMCs and player scavs only; cannot run with SAIN zzap |
@@ -18,7 +20,7 @@ Each review explains what a mod actually does, its pros and cons, and whether it
 
 ## zzap mods change log (original · variant · port)
 
-7 original, 17 variant and 14 ported mods (38 total) in tabs, with date-ordered changes, improvements, and guide / in-game languages (Korean only, English only, or both), and whether an SPT 5.0 build exists. Korean/English switch, phone-friendly.
+9 original, 17 variant and 28 ported mods (54 total) in tabs, with date-ordered changes, improvements, and guide / in-game languages (Korean only, English only, or both), and whether an SPT 5.0 build exists. Korean/English switch, phone-friendly.
 Updated only on request — the as-of date is at the top of the page.
 
 | Page | Use |

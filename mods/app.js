@@ -14,7 +14,7 @@
       notice2: "원작자분이 내려 달라고 하시면 바로 지웁니다. 좋았다면 원작자분 모드 페이지에 응원을 남겨 주세요.",
       sMods: "전체", sEn: "영어 설명서 있음", sKo: "게임 안 한국어 지원", sGame: "게임에서 확인됨",
       legend: "표시 읽는 법",
-      lgDocs2: "설명서(README)가 한국어·영어 둘 다 있음", lgDocs1: "한국어 설명서 + 원작 영어 설명 그대로(영어판 따로 없음)",
+      lgDocs2: "설명서(README, 디스코드로만 나누는 모드는 디스코드 글)가 한국어·영어 둘 다 있음", lgDocs1: "한국어 설명서 + 원작 영어 설명 그대로(영어판 따로 없음)",
             lgV: "확인 상태 — 설명서에 적힌 기준. 빌드만 확인된 것은 게임에서 이상할 수 있습니다",
       verLbl: "SPT", verAll: "전체", ver5: "5.0판 있음", ver4: "4.1만",
       v5: { yes: "SPT 5.0판", wip: "5.0판 준비 중", map: "5.0 게임에 포함", no: "SPT 4.1만" }, v5Head: "SPT 5.0판",
@@ -32,7 +32,7 @@
       pre: "원본 모드를 먼저 설치한 뒤 이 판을 덮어써야 작동합니다.", preLink: "원본 모드 받기",
       dl: "다운로드 (릴리즈)", dl5: "SPT 5.0판 받기", dl4: "SPT 4.1판 받기", known: "참고", orig: "원작 보기", repo: "저장소",
       empty: "이 조건에 맞는 모드가 없습니다.",
-      foot1: "비공개 저장소, 배포를 멈추거나 내린 모드는 이 목록에서 뺐습니다.",
+      foot1: "배포하지 않거나 내린 모드는 이 목록에서 뺐습니다.",
       foot2: "이 페이지는 요청이 있을 때만 갱신합니다. 위 기준일 이후 바뀐 것은 반영돼 있지 않을 수 있습니다.",
       src: "소스"
     },
@@ -45,7 +45,7 @@
       notice2: "Anything is taken down at once if its author asks. If you like a mod, leave kind words on the author's own page.",
       sMods: "in total", sEn: "with an English guide", sKo: "with Korean in game", sGame: "confirmed in game",
       legend: "How to read the tags",
-      lgDocs2: "Guide (README) in both Korean and English", lgDocs1: "Korean guide + the original English text (no separate English guide)",
+      lgDocs2: "Guide in both Korean and English (README, or the Discord post for Discord-only mods)", lgDocs1: "Korean guide + the original English text (no separate English guide)",
             lgV: "Check status — as written in each guide. Build-only means it may still misbehave in game",
       verLbl: "SPT", verAll: "All", ver5: "Has a 5.0 build", ver4: "4.1 only",
       v5: { yes: "SPT 5.0 build", wip: "5.0 in progress", map: "Part of the 5.0 game", no: "SPT 4.1 only" }, v5Head: "SPT 5.0 build",
@@ -63,7 +63,7 @@
       pre: "Install the original mod first, then extract this build over it.", preLink: "Get the original mod",
       dl: "Download (releases)", dl5: "Get the SPT 5.0 build", dl4: "Get the SPT 4.1 build", known: "Notes", orig: "Original", repo: "Repository",
       empty: "No mods match this filter.",
-      foot1: "Private repositories and mods that were taken down are left out.",
+      foot1: "Mods that are not released or were taken down are left out.",
       foot2: "This page is updated only on request. Changes after the date above may be missing.",
       src: "Source"
     }
@@ -115,13 +115,13 @@
       el("span", { text: (m.kind === "o" ? t.maker : t.author) + ": " + m.a }),
       el("span", {}, [document.createTextNode(t.period + ": "), el("span", { cls: "d", text: m.s + (m.last !== m.s ? " → " + m.last : "") })])
     ]);
-    var plus = el("div", { cls: "plus" }, [
+    var plus = !m.plus ? null : el("div", { cls: "plus" }, [
       el("h4", { text: m.kind === "o" ? t.plusO : t.plus }),
       el("ul", {}, m.plus[L].map(function (x) { return el("li", { text: x }); }))
     ]);
-    var five = v5.st === "yes" ? el("div", { cls: "five" }, [
+    var five = v5.st === "yes" ? (v5.items || v5.known) && el("div", { cls: "five" }, [
       el("h4", { text: t.v5Head + " " + v5.ver }),
-      el("ul", {}, v5.items[L].map(function (x) { return el("li", { text: x }); })),
+      v5.items ? el("ul", {}, v5.items[L].map(function (x) { return el("li", { text: x }); })) : null,
       v5.known ? el("p", { cls: "small", text: t.known + ": " + v5.known[L].join(" ") }) : null
     ]) : el("p", { cls: "small", text: v5[L] });
     var pre = null;

@@ -2682,5 +2682,731 @@ window.MODS = [
     "dl": "v2.0.1",
     "dl4": "v1.3.0"
   }
+},
+{
+  "n": "Keep Healing",
+  "a": "R_F",
+  "side": "c",
+  "s": "2026-12-23",
+  "docsEn": true,
+  "v": "game",
+  "what": {
+    "ko": "구급상자를 한 번 쓰면 다친 부위를 모두 나을 때까지 이어서 치료하는 모드입니다.",
+    "en": "Use a med kit once and it keeps going until every injured part is healed."
+  },
+  "plus": {
+    "ko": [
+      "수술 도구도 파괴된 부위가 더 있으면 이어서 씁니다. F12에서 끌 수 있습니다.",
+      "부위와 부위 사이에 쉬는 시간을 F12에서 정합니다. 처음 값은 0초입니다.",
+      "치료 중에 무기 키를 누르면 지금 부위까지만 치료하고 멈춥니다."
+    ],
+    "en": [
+      "Surgery kits also move on to the next destroyed limb. You can turn this off in F12.",
+      "Set the pause between body parts in F12. The default is 0 seconds.",
+      "Press a weapon key while healing to stop after the current part."
+    ]
+  },
+  "tl": [
+    [
+      "2026-12-25",
+      "1.0.0 — SPT 5.0에서 쓰는 판 공개(디스코드)",
+      "1.0.0 — SPT 5.0 build released (Discord)"
+    ]
+  ],
+  "kind": "o",
+  "lang": "ko",
+  "dlDiscord": true,
+  "donate": true,
+  "v5": {
+    "st": "yes",
+    "ver": "1.0.0",
+    "date": "2026-12-25"
+  }
+},
+{
+  "n": "Bot Grenade Spread",
+  "a": "R_F",
+  "side": "c",
+  "s": "2026-12-24",
+  "docsEn": true,
+  "v": "game",
+  "what": {
+    "ko": "봇이 던지는 수류탄을 더 많이 빗나가게 하는 모드입니다.",
+    "en": "Makes grenades thrown by bots land further off target."
+  },
+  "plus": {
+    "ko": [
+      "빗나가는 정도를 F12에서 0~10배로 정합니다. 처음 값은 2배입니다.",
+      "0이면 게임 그대로입니다. 1보다 작은 값은 봇이 더 정확하게 던집니다."
+    ],
+    "en": [
+      "Set the miss multiplier from 0 to 10 in F12. The default is 2.",
+      "0 leaves the game as is. Values below 1 make bots more accurate."
+    ]
+  },
+  "tl": [
+    [
+      "2026-12-25",
+      "1.0.0 — SPT 5.0에서 쓰는 판 공개(디스코드)",
+      "1.0.0 — SPT 5.0 build released (Discord)"
+    ]
+  ],
+  "kind": "o",
+  "lang": "ko",
+  "dlDiscord": true,
+  "donate": true,
+  "v5": {
+    "st": "yes",
+    "ver": "1.0.0",
+    "date": "2026-12-25"
+  }
+},
+{
+  "n": "Healing Auto Cancel",
+  "a": "DeltaTwozero",
+  "side": "c",
+  "s": "2026-12-23",
+  "docsEn": true,
+  "v": "game",
+  "orig": "https://github.com/DeltaTwozero/HealingAutoCancel_SPT",
+  "what": {
+    "ko": "부위가 다 나으면 남은 치료 동작을 바로 끝내는 모드입니다.",
+    "en": "Ends the healing animation as soon as the body part is full."
+  },
+  "tl": [
+    [
+      "2026-12-25",
+      "1.1.0 — SPT 5.0에서 쓰는 판 공개(디스코드)",
+      "1.1.0 — SPT 5.0 build released (Discord)"
+    ]
+  ],
+  "kind": "p",
+  "lang": "en",
+  "dlDiscord": true,
+  "v5": {
+    "st": "yes",
+    "ver": "1.1.0",
+    "date": "2026-12-25",
+    "items": {
+      "ko": [
+        "체력이 가득 찼는데도 치료 동작이 끝날 때까지 기다리지 않아도 됩니다.",
+        "F12에서 켜고 끕니다."
+      ],
+      "en": [
+        "No more waiting for the animation to finish when the part is already at full health.",
+        "Turn it on or off in F12."
+      ]
+    }
+  }
+},
+{
+  "n": "Medical Attention",
+  "a": "jbs4bmx",
+  "side": "cs",
+  "s": "2026-12-23",
+  "docsEn": true,
+  "v": "game",
+  "orig": "https://github.com/jbs4bmx/MedicalAttention",
+  "what": {
+    "ko": "구급상자·수술 도구·붕대·진통제·주사기의 용량과 효과를 키우는 모드입니다.",
+    "en": "Makes med kits, surgery kits, bandages, painkillers and injectors last longer and do more."
+  },
+  "tl": [
+    [
+      "2026-12-25",
+      "5.0.0 — SPT 5.0에서 쓰는 판 공개(디스코드)",
+      "5.0.0 — SPT 5.0 build released (Discord)"
+    ]
+  ],
+  "kind": "p",
+  "lang": "ko",
+  "dlDiscord": true,
+  "v5": {
+    "st": "yes",
+    "ver": "5.0.0",
+    "date": "2026-12-25",
+    "items": {
+      "ko": [
+        "약품마다 용량, 한 번에 낫는 양, 지혈·골절 치료 여부를 설정 파일에서 정합니다.",
+        "치료하면서 달리기와 수술하면서 걷기를 F12에서 켜고 끕니다.",
+        "설정 파일은 SPT_Runtime/user/mods/MedicalAttention/config.jsonc 입니다. 고친 뒤 서버를 다시 켭니다."
+      ],
+      "en": [
+        "Set the capacity, healing rate, and bleeding or fracture treatment of each item in the config file.",
+        "Running while healing and walking during surgery can be toggled in F12.",
+        "The config file is SPT_Runtime/user/mods/MedicalAttention/config.jsonc. Restart the server after editing it."
+      ]
+    },
+    "known": {
+      "ko": [
+        "약품 값을 바꾸는 다른 모드와 함께 쓰면 값이 서로 덮일 수 있습니다."
+      ],
+      "en": [
+        "Other mods that change medical items may overwrite these values."
+      ]
+    }
+  }
+},
+{
+  "n": "Headshot Damage Redirect",
+  "a": "Solarint · AntiGravPilot",
+  "side": "c",
+  "s": "2026-12-24",
+  "docsEn": true,
+  "v": "game",
+  "orig": "https://github.com/AntiGravPilot/Solarint-HeadshotDamageRedirect",
+  "what": {
+    "ko": "머리나 가슴에 맞은 피해를 다른 부위로 나눠 한 방에 죽는 일을 줄이는 모드입니다.",
+    "en": "Spreads head and chest damage to other body parts so you are not killed in one hit."
+  },
+  "tl": [
+    [
+      "2026-12-25",
+      "1.8.0 — SPT 5.0에서 쓰는 판 공개(디스코드)",
+      "1.8.0 — SPT 5.0 build released (Discord)"
+    ]
+  ],
+  "kind": "p",
+  "lang": "ko",
+  "dlDiscord": true,
+  "v5": {
+    "st": "yes",
+    "ver": "1.8.0",
+    "date": "2026-12-25",
+    "items": {
+      "ko": [
+        "나누는 비율, 나누기 시작하는 피해, 확률, 받을 부위를 F12에서 정합니다.",
+        "내가 받는 모든 피해를 줄이는 값도 있습니다."
+      ],
+      "en": [
+        "Set the share, the minimum damage, the chance and the receiving parts in F12.",
+        "There is also a value that lowers all damage you take."
+      ]
+    }
+  }
+},
+{
+  "n": "Continuous Load Ammo",
+  "a": "ozen-m",
+  "side": "c",
+  "s": "2026-12-24",
+  "docsEn": true,
+  "v": "game",
+  "orig": "https://github.com/ozen-m/SPT-ContinuousLoadAmmo",
+  "what": {
+    "ko": "인벤토리를 닫고 걸으면서 탄창에 탄을 넣는 모드입니다.",
+    "en": "Load magazines while walking, with the inventory closed."
+  },
+  "tl": [
+    [
+      "2026-12-25",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개(디스코드)",
+      "2.0.0 — SPT 5.0 build released (Discord)"
+    ]
+  ],
+  "kind": "p",
+  "lang": "ko",
+  "dlDiscord": true,
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "date": "2026-12-25",
+    "items": {
+      "ko": [
+        "K 키를 누르면 인벤토리를 열지 않고 바로 탄을 넣습니다. 누른 채 휠을 굴리면 탄을 고릅니다.",
+        "마우스를 누르거나 무기를 꺼내면 멈춥니다.",
+        "탄과 탄창은 조끼·주머니·보안 컨테이너에 있어야 합니다."
+      ],
+      "en": [
+        "Press K to load ammo without opening the inventory. Hold it and scroll to pick the ammo.",
+        "Click or pull out your weapon to stop.",
+        "The ammo and magazine must be in your rig, pockets or secure container."
+      ]
+    },
+    "known": {
+      "ko": [
+        "원작자가 5.0용으로 고치고 있는 코드를 빌드한 것입니다. 정식 5.0판이 나오면 그것으로 바꾸십시오."
+      ],
+      "en": [
+        "Built from the author's own SPT 5.0 work in progress. Switch to the official release when it comes out."
+      ]
+    }
+  }
+},
+{
+  "n": "Magazine Check Interrupt",
+  "a": "ozen-m",
+  "side": "c",
+  "s": "2026-12-24",
+  "docsEn": true,
+  "v": "game",
+  "orig": "https://github.com/ozen-m/SPT-MagCheckInterrupt",
+  "what": {
+    "ko": "탄창을 확인하는 도중에 바로 재장전으로 넘어가는 모드입니다.",
+    "en": "Go straight from a magazine check into a reload."
+  },
+  "tl": [
+    [
+      "2026-12-25",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개(디스코드)",
+      "2.0.0 — SPT 5.0 build released (Discord)"
+    ]
+  ],
+  "kind": "p",
+  "lang": "ko",
+  "dlDiscord": true,
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "date": "2026-12-25",
+    "items": {
+      "ko": [
+        "탄창 확인 동작이 끝날 때까지 기다리지 않아도 됩니다.",
+        "재장전을 고를 틈이 있도록 확인 동작이 잠깐 느려집니다. F12에서 끌 수 있습니다."
+      ],
+      "en": [
+        "You don't have to wait for the magazine check animation to end.",
+        "The check slows down for a moment so you have time to decide. You can turn this off in F12."
+      ]
+    },
+    "known": {
+      "ko": [
+        "원작자가 5.0용으로 고치고 있는 코드를 빌드한 것입니다. 정식 5.0판이 나오면 그것으로 바꾸십시오.",
+        "멀티플레이(Fika) 맞춤 부분은 뺐습니다."
+      ],
+      "en": [
+        "Built from the author's own SPT 5.0 work in progress. Switch to the official release when it comes out.",
+        "The Fika sync part was removed."
+      ]
+    }
+  }
+},
+{
+  "n": "Mag Retention Reload",
+  "a": "Tosox",
+  "side": "c",
+  "s": "2026-12-24",
+  "docsEn": true,
+  "v": "game",
+  "orig": "https://github.com/Tosox/SPT-MagRetentionReload",
+  "what": {
+    "ko": "재장전할 때 빼낸 탄창을 바닥에 버리지 않고 조끼에 다시 넣는 모드입니다.",
+    "en": "Puts the old magazine back in your rig on reload instead of dropping it."
+  },
+  "tl": [
+    [
+      "2026-12-25",
+      "1.3.1 — SPT 5.0에서 쓰는 판 공개(디스코드)",
+      "1.3.1 — SPT 5.0 build released (Discord)"
+    ]
+  ],
+  "kind": "p",
+  "lang": "ko",
+  "dlDiscord": true,
+  "v5": {
+    "st": "yes",
+    "ver": "1.3.1",
+    "date": "2026-12-25",
+    "items": {
+      "ko": [
+        "새 탄창이 있던 자리에 빼낸 탄창을 넣습니다.",
+        "넣을 자리가 없어 탄창을 잃으면 알려 줍니다."
+      ],
+      "en": [
+        "The old magazine goes into the slot the new one came from.",
+        "Tells you when a magazine is lost because there was no room."
+      ]
+    },
+    "known": {
+      "ko": [
+        "멀티플레이(Fika) 맞춤 부분은 뺐습니다."
+      ],
+      "en": [
+        "The Fika sync part was removed."
+      ]
+    }
+  }
+},
+{
+  "n": "Container Quick Loot",
+  "a": "CactusPie · hayk4700",
+  "side": "c",
+  "s": "2026-12-24",
+  "docsEn": true,
+  "v": "game",
+  "orig": "https://github.com/hayk4700/CactusPie.ContainerQuickLoot",
+  "what": {
+    "ko": "주운 물건을 꼬리표를 단 상자로 바로 보내는 모드입니다.",
+    "en": "Sends looted items straight into containers you tagged."
+  },
+  "tl": [
+    [
+      "2026-12-25",
+      "2.9.1 — SPT 5.0에서 쓰는 판 공개(디스코드)",
+      "2.9.1 — SPT 5.0 build released (Discord)"
+    ]
+  ],
+  "kind": "p",
+  "lang": "ko",
+  "dlDiscord": true,
+  "v5": {
+    "st": "yes",
+    "ver": "2.9.1",
+    "date": "2026-12-25",
+    "items": {
+      "ko": [
+        "상자를 우클릭해 태그를 @loot로 정하면, 레이드에서 줍거나 Ctrl+클릭한 물건이 그 상자로 들어갑니다.",
+        "@loot1, @loot2처럼 숫자를 붙이면 작은 숫자부터 채웁니다.",
+        "돈과 탄은 상자 안의 같은 묶음에 합칩니다."
+      ],
+      "en": [
+        "Right-click a container and set its tag to @loot. Items you pick up or Ctrl+click in a raid go into it.",
+        "Add a number (@loot1, @loot2) to set the order. Lower numbers fill first.",
+        "Money and ammo merge into stacks already in the container."
+      ]
+    }
+  }
+},
+{
+  "n": "Quick Move To Container",
+  "a": "DrakiaXYZ",
+  "side": "c",
+  "s": "2026-12-24",
+  "docsEn": true,
+  "v": "game",
+  "orig": "https://github.com/DrakiaXYZ/SPT-QuickMoveToContainer",
+  "what": {
+    "ko": "Ctrl+클릭한 물건을 열어 둔 상자 창으로 바로 옮기는 모드입니다.",
+    "en": "Ctrl+click moves items into the container window you have open."
+  },
+  "tl": [
+    [
+      "2026-12-25",
+      "1.5.0 — SPT 5.0에서 쓰는 판 공개(디스코드)",
+      "1.5.0 — SPT 5.0 build released (Discord)"
+    ]
+  ],
+  "kind": "p",
+  "lang": "ko",
+  "dlDiscord": true,
+  "v5": {
+    "st": "yes",
+    "ver": "1.5.0",
+    "date": "2026-12-25",
+    "items": {
+      "ko": [
+        "열어 둔 상자가 여러 개면 맨 위 창부터 자리를 찾습니다.",
+        "맨 위 창 하나만 보게 F12에서 바꿀 수 있습니다."
+      ],
+      "en": [
+        "With several containers open, it looks for room starting from the top window.",
+        "You can limit it to the top window in F12."
+      ]
+    }
+  }
+},
+{
+  "n": "Search Open Containers",
+  "a": "DrakiaXYZ",
+  "side": "c",
+  "s": "2026-12-24",
+  "docsEn": true,
+  "v": "game",
+  "orig": "https://github.com/DrakiaXYZ/SPT-SearchOpenContainers",
+  "what": {
+    "ko": "이미 열려 있는 상자에 \"수색\" 메뉴를 넣는 모드입니다.",
+    "en": "Adds a Search option to containers that are already open."
+  },
+  "tl": [
+    [
+      "2026-12-25",
+      "1.5.0 — SPT 5.0에서 쓰는 판 공개(디스코드)",
+      "1.5.0 — SPT 5.0 build released (Discord)"
+    ]
+  ],
+  "kind": "p",
+  "lang": "none",
+  "dlDiscord": true,
+  "v5": {
+    "st": "yes",
+    "ver": "1.5.0",
+    "date": "2026-12-25",
+    "items": {
+      "ko": [
+        "열린 상자를 닫았다가 다시 열지 않아도 안을 볼 수 있습니다.",
+        "설정은 없습니다. 넣으면 바로 동작합니다."
+      ],
+      "en": [
+        "You no longer have to close and reopen a container to look inside.",
+        "No settings. It works as soon as it is installed."
+      ]
+    }
+  }
+},
+{
+  "n": "Classic Movement",
+  "a": "TheBoogle",
+  "side": "cs",
+  "s": "2026-12-23",
+  "docsEn": true,
+  "v": "game",
+  "orig": "https://github.com/TheBoogle/OldTarkovMovement",
+  "what": {
+    "ko": "관성이 없던 예전 타르코프 움직임으로 되돌리는 모드입니다.",
+    "en": "Brings back the old Tarkov movement without inertia."
+  },
+  "tl": [
+    [
+      "2026-12-25",
+      "2.0.0 — SPT 5.0에서 쓰는 판 공개(디스코드)",
+      "2.0.0 — SPT 5.0 build released (Discord)"
+    ]
+  ],
+  "kind": "p",
+  "lang": "none",
+  "dlDiscord": true,
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.0",
+    "date": "2026-12-25",
+    "items": {
+      "ko": [
+        "멈출 때 덜 미끄러지고 방향을 바로 바꿉니다.",
+        "기울이기가 빨라지고, 덤불에서 느려지지 않습니다.",
+        "항목마다 서버 설정 파일에서 켜고 끕니다. 파일은 SPT_Runtime/user/mods/ClassicMovementServer/Config/settings.jsonc 입니다."
+      ],
+      "en": [
+        "You slide less when stopping and change direction right away.",
+        "Leaning is faster and bushes don't slow you down.",
+        "Each part can be switched in SPT_Runtime/user/mods/ClassicMovementServer/Config/settings.jsonc."
+      ]
+    },
+    "known": {
+      "ko": [
+        "5.0에 맞게 코드를 새로 썼습니다. 봇은 게임 원래 움직임을 씁니다."
+      ],
+      "en": [
+        "The code was rewritten for SPT 5.0. Bots keep the normal movement."
+      ]
+    }
+  }
+},
+{
+  "n": "Better Night & Thermal Vision",
+  "a": "Klamist",
+  "side": "c",
+  "s": "2026-12-24",
+  "docsEn": true,
+  "v": "game",
+  "orig": "https://github.com/Klamist/BetterNightThermalVision",
+  "what": {
+    "ko": "야간투시경과 열상 장비의 화면을 깨끗하게 바꾸는 모드입니다.",
+    "en": "Cleans up the picture of night vision and thermal gear."
+  },
+  "tl": [
+    [
+      "2026-12-25",
+      "3.1.1 — SPT 5.0에서 쓰는 판 공개(디스코드)",
+      "3.1.1 — SPT 5.0 build released (Discord)"
+    ]
+  ],
+  "kind": "p",
+  "lang": "ko",
+  "dlDiscord": true,
+  "v5": {
+    "st": "yes",
+    "ver": "3.1.1",
+    "date": "2026-12-25",
+    "items": {
+      "ko": [
+        "흐림, 지직거림, 끊기는 화면, 검은 테두리를 끄고 켭니다.",
+        "T-7 열상의 색을 고릅니다. 붉은색과 보라~노랑도 있습니다.",
+        "열상 조준경으로 보이는 거리와, 야간투시경을 쓰고 배율경을 볼 때의 밝기를 정합니다."
+      ],
+      "en": [
+        "Turn blur, noise, the low frame rate effect and the black mask on or off.",
+        "Pick the T-7 thermal palette, including red-hot and ironbow.",
+        "Set the thermal scope range and how bright magnified scopes look under night vision."
+      ]
+    }
+  }
+},
+{
+  "n": "Skill Distribution",
+  "a": "danx91",
+  "side": "cs",
+  "s": "2026-12-23",
+  "docsEn": true,
+  "v": "part",
+  "orig": "https://github.com/danx91/SkillDistribution",
+  "what": {
+    "ko": "만렙이 된 스킬에서 얻는 경험치를 다른 스킬에 나눠 주는 모드입니다.",
+    "en": "Shares the XP of maxed skills with your other skills."
+  },
+  "tl": [
+    [
+      "2026-12-25",
+      "2.0.2 — SPT 5.0에서 쓰는 판 공개(디스코드)",
+      "2.0.2 — SPT 5.0 build released (Discord)"
+    ]
+  ],
+  "kind": "p",
+  "lang": "en",
+  "dlDiscord": true,
+  "v5": {
+    "st": "yes",
+    "ver": "2.0.2",
+    "date": "2026-12-25",
+    "items": {
+      "ko": [
+        "나누는 방식, 받을 스킬 수, 배수를 정합니다.",
+        "설정은 서버를 켠 뒤 https://127.0.0.1:6969/skilldistribution 에서 바꿉니다."
+      ],
+      "en": [
+        "Choose how XP is shared, how many skills get it, and the multipliers.",
+        "Change the settings at https://127.0.0.1:6969/skilldistribution while the server is running."
+      ]
+    },
+    "known": {
+      "ko": [
+        "경험치가 실제로 나뉘는 것은 5.0 게임에서 아직 확인하지 못했습니다."
+      ],
+      "en": [
+        "Actual XP sharing has not been checked in SPT 5.0 yet."
+      ]
+    }
+  }
+},
+{
+  "n": "Kaeno Trader Scrolling",
+  "a": "Kaeno · CWX · DrakiaXYZ",
+  "side": "c",
+  "s": "2026-12-24",
+  "docsEn": true,
+  "v": "game",
+  "orig": "https://github.com/DrakiaXYZ/SPT-Kaeno-TraderScrolling",
+  "what": {
+    "ko": "상인이 많을 때 상인 목록을 휠로 굴려 보는 모드입니다.",
+    "en": "Lets you scroll the trader list when you have many traders."
+  },
+  "tl": [
+    [
+      "2026-12-25",
+      "4.0.0 — SPT 5.0에서 쓰는 판 공개(디스코드)",
+      "4.0.0 — SPT 5.0 build released (Discord)"
+    ]
+  ],
+  "kind": "p",
+  "lang": "ko",
+  "dlDiscord": true,
+  "v5": {
+    "st": "yes",
+    "ver": "4.0.0",
+    "date": "2026-12-25",
+    "items": {
+      "ko": [
+        "상인 추가 모드를 여러 개 써도 화면 밖으로 밀린 상인을 고를 수 있습니다.",
+        "휠 빠르기는 F12에서 정합니다."
+      ],
+      "en": [
+        "Reach traders that are pushed off the screen when you use several trader mods.",
+        "Set the scroll speed in F12."
+      ]
+    }
+  }
+},
+{
+  "n": "Hideout Shootout",
+  "a": "emilanderss0n",
+  "side": "c",
+  "s": "2026-12-24",
+  "docsEn": true,
+  "v": "game",
+  "orig": "https://github.com/emilanderss0n/spt-hideout-shootout",
+  "what": {
+    "ko": "은신처 사격장에서 스캐브 표적을 세워 놓고 쏘는 모드입니다.",
+    "en": "Spawns scav targets to shoot at in the hideout shooting range."
+  },
+  "tl": [
+    [
+      "2026-12-25",
+      "1.8.0 — SPT 5.0에서 쓰는 판 공개(디스코드)",
+      "1.8.0 — SPT 5.0 build released (Discord)"
+    ]
+  ],
+  "kind": "p",
+  "lang": "ko",
+  "dlDiscord": true,
+  "v5": {
+    "st": "yes",
+    "ver": "1.8.0",
+    "date": "2026-12-25",
+    "items": {
+      "ko": [
+        "사격장에 들어가 F11을 누르면 보고 있는 쪽에 표적이 섭니다. 다시 누르면 새 표적으로 바뀝니다.",
+        "사격장 밖으로 걸어 나가도 총을 내리지 않습니다. ESC를 누르면 끝납니다.",
+        "키, 거리, 표적이 보는 방향을 F12에서 바꿉니다."
+      ],
+      "en": [
+        "Enter the shooting range and press F11 to place a target where you look. Press it again to replace it.",
+        "Your weapon stays up when you walk out of the range. Press ESC to finish.",
+        "Change the key, distance and facing in F12."
+      ]
+    },
+    "known": {
+      "ko": [
+        "5.0판은 서버 모드가 필요 없습니다."
+      ],
+      "en": [
+        "The SPT 5.0 build needs no server mod."
+      ]
+    }
+  }
+},
+{
+  "n": "Plant Time Modifier",
+  "a": "CrocodileJonesy",
+  "side": "c",
+  "s": "2026-12-24",
+  "docsEn": true,
+  "v": "part",
+  "orig": "https://github.com/CrocodileJonesy/PlantTimeModifier",
+  "what": {
+    "ko": "퀘스트 물건을 숨기거나 표식을 다는 시간을 바꾸는 모드입니다.",
+    "en": "Changes how long it takes to hide quest items and place markers."
+  },
+  "tl": [
+    [
+      "2026-12-25",
+      "1.5.0 — SPT 5.0에서 쓰는 판 공개(디스코드)",
+      "1.5.0 — SPT 5.0 build released (Discord)"
+    ]
+  ],
+  "kind": "p",
+  "lang": "ko",
+  "dlDiscord": true,
+  "v5": {
+    "st": "yes",
+    "ver": "1.5.0",
+    "date": "2026-12-25",
+    "items": {
+      "ko": [
+        "숨기기, 표식 설치, 수리, 인계철선 해제 시간을 따로 정합니다.",
+        "0.5면 절반, 2면 두 배, 0이면 바로 끝납니다."
+      ],
+      "en": [
+        "Set the time for hiding, markers, repairs and tripwires separately.",
+        "0.5 is half, 2 is double, 0 is instant."
+      ]
+    },
+    "known": {
+      "ko": [
+        "수리와 인계철선 해제는 5.0 게임에서 아직 확인하지 못했습니다."
+      ],
+      "en": [
+        "Repairs and tripwires have not been checked in SPT 5.0 yet."
+      ]
+    }
+  }
 }
 ];

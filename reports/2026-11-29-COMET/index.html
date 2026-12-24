@@ -90,6 +90,7 @@ td:first-child { font-weight: 500; white-space: nowrap; }
 .two > div { min-width: 0; display: flex; flex-direction: column; gap: 8px; }
 @media (max-width: 600px) { .two { grid-template-columns: 1fr; } }
 footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 16px; display: flex; flex-direction: column; gap: 6px; }
+.oldver { background: var(--warn-bg); color: var(--warn); border-radius: 6px; padding: 8px 12px; font-size: 15px; font-weight: 500; }
 </style>
 </head>
 <body>
@@ -107,6 +108,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
   <h1>COMET 1.2.0 분석 — SAIN zzap과 무엇이 다른가</h1>
   <p class="lede">COMET은 PMC를 진짜 사람처럼 싸우게 만드는 봇 전술 모드입니다. 같은 일을 하는 SAIN zzap과 작동 방식이 어떻게 다른지, zzap에서 무엇이 빠지고 무엇이 새로 들어갔는지를 소스 코드로 직접 대조했습니다.</p>
   <p class="meta">제작자 Chazut · MIT 라이선스 · COMET 1.2.0 (커밋 0812238, 2026-11-28) · 비교 대상 SAIN zzap Remix7.6 (커밋 d8655293) · SPT 4.1.6 · 분석 2026-11-29</p>
+  <p class="oldver">SPT 4.1 때 쓴 분석입니다. SPT 5.0에서는 동작과 결론이 다를 수 있습니다.</p>
 </header>
 
 <section>
@@ -129,7 +131,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
       <tr><td>적용 봇</td><td>모든 봇. 봇 종류별로 전술을 켜고 끌 수 있고, 기본값은 "스캐브는 근접전 전술 제외"입니다.</td><td>PMC와 AI 플레이어 스캐브만. 일반 스캐브·보스·호위병·레이더 등은 원래 SAIN 그대로입니다.</td></tr>
       <tr><td>설정 화면</td><td>게임 안 F6 창과 웹. ZZAP 탭에 쉬운 켬/끔 스위치 26개.</td><td>웹 편집기(<code>127.0.0.1:6969/comet</code>). 모듈 106개, 설정 889개. 난이도 Hard(기본)·Normal·Easy.</td></tr>
       <tr><td>프리셋</td><td>zzap 프리셋을 같이 줍니다(TwitchPlayers 사격값, ORBIT 성격 분포).</td><td>SAIN 프리셋은 주지 않습니다. 사용자가 쓰던 SAIN 프리셋을 그대로 씁니다.</td></tr>
-      <tr><td>기록·시험</td><td>레이드 일지, 진단 로그, 자동 레이드 시험장(SimLab).</td><td>전투·무기·조종 일지, 결정 횟수 집계, Raid Review·Satellite 재생 데이터. 시험 코드 약 8.2만 줄.</td></tr>
+      <tr><td>기록·시험</td><td>레이드 일지, 진단 로그, 자동 레이드 시험장.</td><td>전투·무기·조종 일지, 결정 횟수 집계, Raid Review·Satellite 재생 데이터. 시험 코드 약 8.2만 줄.</td></tr>
       <tr><td>코드 크기</td><td>SAIN 전체 포함 약 11.2만 줄.</td><td>클라 약 6.5만 줄 + 공용 약 3만 줄 + 서버 약 1,600줄.</td></tr>
     </tbody>
   </table></div>
@@ -143,7 +145,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     <li><b>문 몸통박치기.</b> zzap의 doordash·DualSideDoorBreach 기반 박치기(<code>BotRamEnabled</code>·<code>DoorModRam</code>)는 제외했습니다. 대신 게임 원래의 문 발차기 동작을 기다리는 방식을 씁니다.</li>
     <li><b>zzap 프리셋.</b> 사격·조준·반응 값과 성격 분포가 들어 있는 프리셋은 없습니다. README는 TwitchPlayers 프리셋을 추천합니다.</li>
     <li><b>zzap 전용 세부 스위치.</b> 봇 종류별 켬/끔(<code>SAINZzapBotSettings</code>) 같은 포크 전용 스위치는 "옮기지 않는다"고 적혀 있습니다. COMET은 "PMC 켬/끔"과 "플레이어 스캐브 켬/끔" 두 개만 있습니다.</li>
-    <li><b>게임 안 설정 창과 SimLab.</b> F6의 ZZAP 탭과 자동 레이드 시험장은 없고, 웹 편집기와 자체 시험 코드로 대신합니다.</li>
+    <li><b>게임 안 설정 창과 자동 시험장.</b> F6의 ZZAP 탭과 자동 레이드 시험장은 없고, 웹 편집기와 자체 시험 코드로 대신합니다.</li>
   </ol>
 </section>
 
@@ -261,6 +263,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
   <h1>COMET 1.2.0 review — how it differs from SAIN zzap</h1>
   <p class="lede">COMET is a bot tactics mod that makes PMCs fight more like real players. This review compares it with SAIN zzap, which does a similar job: how each one works, what COMET dropped from zzap and what it added. Both were checked directly in source code.</p>
   <p class="meta">Author Chazut · MIT license · COMET 1.2.0 (commit 0812238, 2026-11-28) · compared with SAIN zzap Remix7.6 (commit d8655293) · SPT 4.1.6 · reviewed 2026-11-29</p>
+  <p class="oldver">Written for SPT 4.1. Behaviour and conclusions may differ on SPT 5.0.</p>
 </header>
 
 <section>
@@ -283,7 +286,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
       <tr><td>Bots affected</td><td>All bots, with per-bot-type switches. By default scavs skip the close-combat tactics.</td><td>PMCs and AI player scavs only. Ordinary scavs, bosses, guards and raiders keep stock SAIN.</td></tr>
       <tr><td>Settings</td><td>In-game F6 window and web. 26 simple on/off switches on the ZZAP tab.</td><td>Web editor (<code>127.0.0.1:6969/comet</code>). 106 modules, 889 settings. Difficulty Hard (default), Normal, Easy.</td></tr>
       <tr><td>Presets</td><td>Ships zzap presets (TwitchPlayers aim values, ORBIT personality mix).</td><td>No SAIN preset. Uses whatever SAIN preset you already run.</td></tr>
-      <tr><td>Logs and tests</td><td>Raid journal, diagnostic logs, automated raid test lab (SimLab).</td><td>Combat, weapon and control journals, decision counters, Raid Review and Satellite replay data. About 82k lines of tests.</td></tr>
+      <tr><td>Logs and tests</td><td>Raid journal, diagnostic logs, automated raid test lab.</td><td>Combat, weapon and control journals, decision counters, Raid Review and Satellite replay data. About 82k lines of tests.</td></tr>
       <tr><td>Code size</td><td>About 112k lines including all of SAIN.</td><td>About 65k client + 30k shared + 1.6k server lines.</td></tr>
     </tbody>
   </table></div>
@@ -297,7 +300,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     <li><b>Door ramming.</b> zzap's ramming based on doordash and DualSideDoorBreach (<code>BotRamEnabled</code>, <code>DoorModRam</code>) is excluded. COMET waits for the game's own door kick animation instead.</li>
     <li><b>zzap presets.</b> No preset with aim, reaction and personality values. The README recommends the TwitchPlayers preset.</li>
     <li><b>zzap-only fine switches.</b> Fork-only switches such as per-bot-type toggles (<code>SAINZzapBotSettings</code>) are stated to stay out of the port. COMET has just two: PMCs on/off and player scavs on/off.</li>
-    <li><b>In-game settings tab and SimLab.</b> No F6 ZZAP tab and no automated raid lab; COMET uses its web editor and its own tests.</li>
+    <li><b>In-game settings tab and automated test lab.</b> No F6 ZZAP tab and no automated raid lab; COMET uses its web editor and its own tests.</li>
   </ol>
 </section>
 
