@@ -140,12 +140,15 @@
     if (SHOW_DL) {
       links = el("div", { cls: "links" }, [
         m.site ? el("a", { cls: "btn", href: m.site.main + (L === "en" ? "?lang=en" : "?lang=ko"), rel: "noopener", target: "_blank", text: t.site }) : null,
-        v5.dl ? el("a", { cls: "btn primary", href: OWNER + m.repo + "/releases/tag/" + v5.dl, rel: "noopener", target: "_blank", text: t.dl5 }) : null,
+        v5.dl ? el("a", { cls: "btn primary", href: OWNER + m.repo + "/releases/tag/" + v5.dl, rel: "noopener", target: "_blank", text: t.dl5 }) : null
+      ].concat((v5["with"] || []).map(function (x) {
+        return el("a", { cls: "btn", href: x.u, rel: "noopener", target: "_blank", text: x[L] });
+      }), [
         v5.dl4 ? el("a", { cls: "btn", href: OWNER + m.repo + "/releases/tag/" + v5.dl4, rel: "noopener", target: "_blank", text: t.dl4 }) : null,
         m.dlDiscord || v5.dl ? null : el("a", { cls: "btn primary", href: OWNER + m.repo + "/releases", rel: "noopener", target: "_blank", text: t.dl }),
         m.orig ? el("a", { cls: "btn", href: m.orig, rel: "noopener", target: "_blank", text: t.orig }) : null,
         m.donate ? el("a", { cls: "btn", href: "https://buymeacoffee.com/real_feels", rel: "noopener", target: "_blank", text: t.donate }) : null
-      ]);
+      ]));
     }
     if (!SHOW_DL && m.site) {
       links = el("div", { cls: "links" }, [el("a", { cls: "btn primary", href: m.site.arca + (L === "en" ? "?lang=en" : "?lang=ko"), rel: "noopener", target: "_blank", text: t.site })]);

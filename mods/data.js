@@ -6,7 +6,7 @@
    donate 후원 버튼(오리지널 중 남의 코드를 안 쓴 것만 — 나랏말싸미 제외, 사용자 2026-11-08) · note 덧붙임 · site 소개 페이지{main 다운로드판용, arca 아카판용} · what 하는 일 · plus 강화한 점 · tl 날짜별 변경 [날짜, 한국어, English] ·
    v5 SPT 5.0판 {st: yes 있음/wip 준비 중/map 맵이 게임에 들어 있음/no 4.1만, ver 판, ko·en 한 줄, items 바뀐 점{ko,en}, known 참고{ko,en}, date 공개일, dl 5.0 릴리즈 태그, dl4 4.1 릴리즈 태그} */
 
-window.MODS_UPDATED = "2026-12-24";
+window.MODS_UPDATED = "2026-12-25";
 window.MODS = [
 {
   "site": {
@@ -181,28 +181,30 @@ window.MODS = [
         "못 지나가는 창 하나 때문에 건물 포위를 포기하던 것 고침. 세관에서 포위할 수 있는 건물이 8곳에서 19곳으로 늘어남",
         "한 발씩 넣는 총(SKS·펌프 산탄총)은 적이 앞에 보이면 장전을 멈추고 쏨",
         "단발로 쏜 뒤 총이 멈추던 것, 수술을 그만둔 뒤 손이 묶이던 것 고침",
-        "오류로 꺼져 있던 플레이어 적응이 켜짐. 봇이 전보다 까다로울 수 있음(F6에서 끌 수 있음)",
-        "Waypoints가 필요 없어져 뺌. 받는 파일이 47MB에서 2MB로 줄어듦"
+        "오류로 꺼져 있던 플레이어 적응이 켜짐. 봇이 전보다 까다로울 수 있음(F6에서 끌 수 있음)"
       ],
       "en": [
         "USEC and BEAR squads no longer ignore each other. They follow the chances set by the SPT server",
         "One window nobody can walk through no longer rules out sieges on the whole building. On Customs, buildings a squad can surround went from 8 to 19",
         "Guns loaded round by round (SKS, pump shotguns) stop loading and shoot when an enemy is in front of them",
         "Fixed the gun locking up after a single shot and hands staying busy after a cancelled surgery",
-        "Player adaptation, off until now because of an error, works. Bots may feel tougher (you can turn it off in F6)",
-        "Waypoints is no longer needed and is gone. The download went from 47 MB to 2 MB"
+        "Player adaptation, off until now because of an error, works. Bots may feel tougher (you can turn it off in F6)"
       ]
     },
     "date": "2026-12-24",
     "known": {
       "ko": [
-        "공식 BigBrain 2.0.0을 따로 설치해야 합니다(이제 같이 넣지 않음). 1.0.0에 들어 있던 DrakiaXYZ-BigBrain·DrakiaXYZ-Waypoints 폴더는 지워 주세요."
+        "공식 BigBrain 2.0.0을 따로 설치해야 합니다(이제 같이 넣지 않음). Fums의 Pathing Fixes도 권장합니다. 1.0.0을 쓰던 폴더라면 DrakiaXYZ-BigBrain·DrakiaXYZ-Waypoints 폴더를 먼저 지워 주세요."
       ],
       "en": [
-        "Install the official BigBrain 2.0.0 yourself (no longer included). Delete the DrakiaXYZ-BigBrain and DrakiaXYZ-Waypoints folders that came with 1.0.0."
+        "Install the official BigBrain 2.0.0 yourself (no longer included). Pathing Fixes by Fums is recommended. Coming from 1.0.0, first delete the DrakiaXYZ-BigBrain and DrakiaXYZ-Waypoints folders."
       ]
     },
     "dl": "rebuild1.0.1",
+    "with": [
+      { "u": "https://sp-mod.com/mod/902/bigbrain", "ko": "BigBrain (필수)", "en": "BigBrain (required)" },
+      { "u": "https://github.com/MrFums/PathingFixes-SPT5/releases/latest", "ko": "Pathing Fixes · Fums (권장)", "en": "Pathing Fixes · Fums (recommended)" }
+    ],
     "dl4": "remake8.2"
   }
 },
