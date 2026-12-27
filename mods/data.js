@@ -6,7 +6,7 @@
    donate 후원 버튼(오리지널 중 남의 코드를 안 쓴 것만 — 나랏말싸미 제외, 사용자 2026-11-08) · note 덧붙임 · site 소개 페이지{main 다운로드판용, arca 아카판용} · what 하는 일 · plus 강화한 점 · tl 날짜별 변경 [날짜, 한국어, English] ·
    v5 SPT 5.0판 {st: yes 있음/wip 준비 중/map 맵이 게임에 들어 있음/no 4.1만, ver 판, ko·en 한 줄, items 바뀐 점{ko,en}, known 참고{ko,en}, date 공개일, dl 5.0 릴리즈 태그, dl4 4.1 릴리즈 태그} */
 
-window.MODS_UPDATED = "2026-12-25";
+window.MODS_UPDATED = "2026-12-28";
 window.MODS = [
 {
   "site": {
@@ -166,32 +166,52 @@ window.MODS = [
       "2026-12-24",
       "Rebuild 1.0.1 — USEC와 BEAR가 다시 싸움, 건물 포위·장전·단발 사격 고침",
       "Rebuild 1.0.1 — USEC and BEAR fight again; sieges, reloading and single shots fixed"
+    ],
+    [
+      "2026-12-25",
+      "Rebuild 1.0.2 — 좀비 전용 공장·연구소의 맵별 설정, 늦게 온 분대원을 쏘던 PMC 고침",
+      "Rebuild 1.0.2 — per-map settings on zombie Factory and Labs, PMCs no longer shoot late squadmates"
+    ],
+    [
+      "2026-12-26",
+      "Rebuild 1.1.0 — F6와 웹 설정 화면을 새로 만듦, 봇 헤드샷이 다시 통함, 5.0에서 쉬던 코드 되살림",
+      "Rebuild 1.1.0 — new F6 and web settings, bot headshots count again, code idle on 5.0 works again"
+    ],
+    [
+      "2026-12-26",
+      "Rebuild 1.1.1 — Fika(멀티)에서 부활과 문 부수기 고침",
+      "Rebuild 1.1.1 — revive and door ram fixes for Fika (co-op)"
+    ],
+    [
+      "2026-12-27",
+      "Rebuild 1.1.2 — PMC가 스캐브를 다시 공격함, 탄창 없는 총을 들고 멈칫하던 봇 고침",
+      "Rebuild 1.1.2 — PMCs attack scavs again, bots with no magazine can reload"
     ]
   ],
   "kind": "v",
   "lang": "both",
   "v5": {
     "st": "yes",
-    "ver": "Rebuild 1.0.1",
-    "ko": "USEC와 BEAR가 다시 싸움, 건물 포위·장전·단발 사격 고침",
-    "en": "USEC and BEAR fight again; sieges, reloading and single shots fixed",
+    "ver": "Rebuild 1.1.2",
+    "ko": "PMC가 스캐브를 다시 공격함, 탄창 없는 총을 들고 멈칫하던 봇 고침",
+    "en": "PMCs attack scavs again, bots with no magazine can reload",
     "items": {
       "ko": [
-        "USEC와 BEAR 분대가 서로 못 본 척하던 것 고침. SPT 서버가 정한 적대 확률대로 싸움",
-        "못 지나가는 창 하나 때문에 건물 포위를 포기하던 것 고침. 세관에서 포위할 수 있는 건물이 8곳에서 19곳으로 늘어남",
-        "한 발씩 넣는 총(SKS·펌프 산탄총)은 적이 앞에 보이면 장전을 멈추고 쏨",
-        "단발로 쏜 뒤 총이 멈추던 것, 수술을 그만둔 뒤 손이 묶이던 것 고침",
-        "오류로 꺼져 있던 플레이어 적응이 켜짐. 봇이 전보다 까다로울 수 있음(F6에서 끌 수 있음)"
+        "PMC가 스캐브를 봐도 거의 쏘지 않던 것 고침. 맵마다 정해진 확률(70~100%)대로 싸움",
+        "총에 탄창이 없는 채로 교전이 끝난 봇이 재장전을 못 하던 것 고침",
+        "1.1.0부터 F6와 웹 설정 화면이 같은 메뉴로 새로 바뀜. 핵심은 '빠른 설정'에 모음",
+        "1.1.0부터 봇의 헤드샷이 다시 통함. 너무 아프면 빠른 설정의 '머리 노리기'를 낮추면 됨",
+        "20레벨 이하 그라운드 제로에서 USEC와 BEAR가 서로 지나치던 것 고침"
       ],
       "en": [
-        "USEC and BEAR squads no longer ignore each other. They follow the chances set by the SPT server",
-        "One window nobody can walk through no longer rules out sieges on the whole building. On Customs, buildings a squad can surround went from 8 to 19",
-        "Guns loaded round by round (SKS, pump shotguns) stop loading and shoot when an enemy is in front of them",
-        "Fixed the gun locking up after a single shot and hands staying busy after a cancelled surgery",
-        "Player adaptation, off until now because of an error, works. Bots may feel tougher (you can turn it off in F6)"
+        "PMCs rarely shot at scavs. They now fight by each map's own chance (70–100%)",
+        "Bots whose gun had no magazine after a fight can reload again",
+        "Since 1.1.0, F6 and the web page share one new menu, with the essentials in Quick settings",
+        "Since 1.1.0, bot headshots count again. If it hurts too much, lower \"Head aiming\" in Quick settings",
+        "USEC and BEAR no longer walk past each other on the level 1–20 Ground Zero"
       ]
     },
-    "date": "2026-12-24",
+    "date": "2026-12-27",
     "known": {
       "ko": [
         "공식 BigBrain 2.0.0을 따로 설치해야 합니다(이제 같이 넣지 않음). Fums의 Pathing Fixes도 권장합니다. 1.0.0을 쓰던 폴더라면 DrakiaXYZ-BigBrain·DrakiaXYZ-Waypoints 폴더를 먼저 지워 주세요."
@@ -200,10 +220,18 @@ window.MODS = [
         "Install the official BigBrain 2.0.0 yourself (no longer included). Pathing Fixes by Fums is recommended. Coming from 1.0.0, first delete the DrakiaXYZ-BigBrain and DrakiaXYZ-Waypoints folders."
       ]
     },
-    "dl": "rebuild1.0.1",
+    "dl": "rebuild1.1.2",
     "with": [
-      { "u": "https://sp-mod.com/mod/902/bigbrain", "ko": "BigBrain (필수)", "en": "BigBrain (required)" },
-      { "u": "https://github.com/MrFums/PathingFixes-SPT5/releases/latest", "ko": "Pathing Fixes · Fums (권장)", "en": "Pathing Fixes · Fums (recommended)" }
+      {
+        "u": "https://sp-mod.com/mod/902/bigbrain",
+        "ko": "BigBrain (필수)",
+        "en": "BigBrain (required)"
+      },
+      {
+        "u": "https://github.com/MrFums/PathingFixes-SPT5/releases/latest",
+        "ko": "Pathing Fixes · Fums (권장)",
+        "en": "Pathing Fixes · Fums (recommended)"
+      }
     ],
     "dl4": "remake8.2"
   }
@@ -652,12 +680,14 @@ window.MODS = [
     "ko": [
       "건너뛸 때 돈을 내게 함 — 정액 또는 퀘스트 보상 기준으로 자동 계산",
       "확인창에 얼마가 나가는지 먼저 보여 줌",
-      "F12 설정과 게임 안 문구 한국어"
+      "F12 설정과 게임 안 문구 한국어",
+      "메인 스토리(기본 꺼짐)와 등대지기·BTR 조종수 임무도 건너뛸 수 있음"
     ],
     "en": [
       "Skipping now costs money — flat fee or priced from the quest's reward",
       "The confirm box shows the cost first",
-      "Korean F12 settings and in-game text"
+      "Korean F12 settings and in-game text",
+      "Also works for the main story (off by default) and for Lightkeeper and BTR Driver tasks"
     ]
   },
   "tl": [
@@ -670,32 +700,43 @@ window.MODS = [
       "2026-12-23",
       "2.0.0 — SPT 5.0에서 쓰는 판 공개. 이미 끝난 목표에 돈을 받지 않음, 버튼 겹침 고침",
       "2.0.0 — SPT 5.0 build released. No charge for finished objectives, buttons no longer pile up"
+    ],
+    [
+      "2026-12-26",
+      "2.1.0 — 메인 스토리와 등대지기·BTR 임무도 건너뛰기, 게임을 끄면 스킵이 풀리던 것 고침(디스코드)",
+      "2.1.0 — main story, Lightkeeper and BTR Driver tasks; skips now survive a restart (Discord)"
     ]
   ],
   "kind": "v",
   "lang": "ko",
   "v5": {
     "st": "yes",
-    "ver": "2.0.0",
-    "ko": "이미 끝난 목표에 돈을 받지 않음, 버튼 겹침 고침",
-    "en": "No charge for finished objectives, buttons no longer pile up",
+    "ver": "2.1.0",
+    "ko": "메인 스토리와 등대지기·BTR 임무도 건너뛰기, 게임을 끄면 스킵이 풀리던 것 고침",
+    "en": "Main story, Lightkeeper and BTR Driver tasks; skips now survive a restart",
     "items": {
       "ko": [
-        "확인창을 띄워 둔 사이 목표가 이미 끝났으면 돈을 받지 않음",
-        "퀘스트를 바꿔 볼 때 SKIP 버튼이 겹쳐 쌓이지 않음"
+        "스킵한 뒤 임무를 넘기지 않고 게임을 끄면 스킵이 풀리고 돈만 나가던 것 고침",
+        "등대지기·BTR 조종수 임무: 활성화된 임무에서 왼쪽 Ctrl을 누르면 SKIP이 나옴",
+        "메인 스토리: F12에서 켜면 단순한 할 일에 SKIP이 나옴. 갈림길에는 나오지 않음",
+        "보상 기준 요금을 낮추고, 목표 하나에 1만~30만 루블로 한계를 둠"
       ],
       "en": [
-        "You are not charged if the objective finishes while the confirm box is open.",
-        "SKIP buttons no longer pile up when you switch between quests."
+        "Skipping and then closing the game before handing the task in no longer undoes the skip and loses the money",
+        "Lightkeeper and BTR Driver tasks: hold Left Ctrl under Active tasks to see SKIP",
+        "Main story: turn it on in F12 and SKIP appears on simple story tasks, never on branching choices",
+        "Reward-based pricing is cheaper, and each objective costs between 10,000 and 300,000 roubles"
       ]
     },
-    "date": "2026-12-23",
+    "date": "2026-12-26",
     "known": {
       "ko": [
-        "게임에서 SKIP 버튼을 직접 눌러 끝까지 진행하는 것은 아직 확인하지 못했습니다."
+        "2.1.0은 디스코드에서만 나눕니다. GitHub에 있는 5.0판은 2.0.0입니다.",
+        "메인 스토리 스킵은 되돌릴 수 없습니다. 켜기 전에 프로필을 백업해 주세요."
       ],
       "en": [
-        "Clicking SKIP all the way through in game has not been checked yet."
+        "2.1.0 is shared on Discord only. The 5.0 build on GitHub is 2.0.0.",
+        "Skipping the main story cannot be undone. Back up your profile before turning it on."
       ]
     },
     "dl": "2.0.0",
@@ -1333,13 +1374,13 @@ window.MODS = [
   },
   "plus": {
     "ko": [
-      "(새 기능) 퀘스트 이름 옆에 [퀘스트 완화됨: 무기 무관 · 목표 5→3]처럼 무엇이 풀렸는지 표시",
+      "(새 기능) 퀘스트에 '사살 수 5 → 3', '거리 100m 이상 → 상관없음'처럼 원래 조건과 지금 조건을 나란히 표시",
       "(새 기능) F12에서 바꾸면 서버 재시작 없이 바로 적용",
       "이미 받은 퀘스트에도 적용하는 옵션",
       "QuestTracker 화면에서 표시가 화면을 덮던 문제 수정"
     ],
     "en": [
-      "(New) tags like [Relaxed: any weapon · goal 5→3] next to quest names",
+      "(New) quests show the old and new condition side by side, such as kills 5 → 3 or distance 100 m+ → any",
       "(New) F12 changes apply without restarting the server",
       "Option to apply to quests you already took",
       "Fixed the tag covering the QuestTracker panel"
@@ -1370,6 +1411,11 @@ window.MODS = [
       "2026-12-23",
       "5.0.0 — SPT 5.0에서 쓰는 판 공개. 5.0 퀘스트 문구에 완화 표시, 이야기 퀘스트는 그대로",
       "5.0.0 — SPT 5.0 build released. Labels work with 5.0 quest text, story quests untouched"
+    ],
+    [
+      "2026-12-27",
+      "5.0.1 — 완화 표시를 '원래 → 지금'으로, 빠지거나 잘못된 표시와 완화 고침(디스코드)",
+      "5.0.1 — labels read \"before → after\", missing or wrong labels and relaxations fixed (Discord)"
     ]
   ],
   "kind": "v",
@@ -1380,27 +1426,31 @@ window.MODS = [
   },
   "v5": {
     "st": "yes",
-    "ver": "5.0.0",
-    "ko": "5.0 퀘스트 문구에 완화 표시, 이야기 퀘스트는 그대로",
-    "en": "Labels work with 5.0 quest text, story quests untouched",
+    "ver": "5.0.1",
+    "ko": "완화 표시를 '원래 → 지금'으로, 빠지거나 잘못된 표시와 완화 고침",
+    "en": "Labels read \"before → after\", missing or wrong labels and relaxations fixed",
     "items": {
       "ko": [
-        "완화 표시를 5.0 퀘스트의 문구에 맞춤",
-        "5.0의 이야기 퀘스트는 건드리지 않음",
-        "F12에서 바꾸면 서버를 다시 켜지 않아도 바로 적용되는 것은 그대로입니다."
+        "원래 조건은 회색, 지금 조건은 밝은 글씨로 나란히 보임",
+        "조건을 풀어 목표째 사라지는 퀘스트는 설명 맨 위에 알려 줌",
+        "구역 제한을 풀면 맵까지 풀리던 목표 고침. 정해진 맵에서 해야 함",
+        "목표가 하나도 남지 않은 퀘스트가 목록에서 사라지던 것 고침. 받자마자 완료할 수 있음"
       ],
       "en": [
-        "Relaxed-condition labels work with the quest text in SPT 5.0.",
-        "Story quests in SPT 5.0 are left as they are.",
-        "F12 changes still apply without a server restart."
+        "The old condition is grey and the new one bright, side by side",
+        "If an objective disappears because its condition is gone, the top of the quest description says so",
+        "Removing the zone limit no longer removes the map. You have to be on the right map",
+        "Quests left with no objective no longer vanish from the list and can be handed in right away"
       ]
     },
-    "date": "2026-12-23",
+    "date": "2026-12-27",
     "known": {
       "ko": [
+        "5.0.1은 디스코드에서만 나눕니다. GitHub에 있는 5.0판은 5.0.0입니다.",
         "기본 설정은 모두 꺼져 있습니다. 원하는 완화를 켜야 바뀝니다."
       ],
       "en": [
+        "5.0.1 is shared on Discord only. The 5.0 build on GitHub is 5.0.0.",
         "Everything is off by default. Turn on the relaxations you want."
       ]
     },
@@ -2600,12 +2650,16 @@ window.MODS = [
       "맵마다 PMC·스캐브·보스의 인원, 확률, 나오는 시각을 정함",
       "봇 장비를 레벨과 티어에 맞춰 조립하고, 모드 아이템도 섞을 수 있음",
       "AppleTree: 봇이 입을 장비 세트를 직접 만들어 입힘",
+      "봇 미리보기: 레이드와 같은 방법으로 봇 10명을 만들어 장비·탄·가방 속까지 미리 봄",
+      "PMC 난이도를 모두 같게, 봇 티어별, 내 레벨별로 정함",
       "프리셋 저장·나눔, 레이드 미리보기 타임라인, 한국어·영어 화면"
     ],
     "en": [
       "Set counts, chances and timing of PMCs, scavs and bosses per map",
       "Bot gear is built to match level and tier, with modded items if you want them",
       "AppleTree: build your own gear sets and have bots wear them",
+      "Bot preview: rolls ten bots the way a raid makes them, down to ammo and backpack items",
+      "PMC difficulty: same for all, by bot gear tier, or by your level",
       "Save and share presets, preview a raid on a timeline, Korean and English pages"
     ]
   },
@@ -2659,28 +2713,67 @@ window.MODS = [
       "2026-12-24",
       "2.0.1 — USEC와 BEAR가 다시 싸움, 블랙아웃 랩 소리 고침",
       "2.0.1 — USEC and BEAR fight again, Blackout Lab sound fixed"
+    ],
+    [
+      "2026-12-25",
+      "2.0.2 — 난이도 탭과 봇 가방 설정, 봇 무장이 난이도를 따라가던 것 고침",
+      "2.0.2 — Difficulty tab and bot backpack setting, bot gear no longer drifts with difficulty"
+    ],
+    [
+      "2026-12-25",
+      "2.0.3 — 같은 분대 PMC끼리 쏘던 것, 시작 스캐브가 안 나오던 것 고침",
+      "2.0.3 — PMC squads no longer shoot each other, starting scavs spawn again"
+    ],
+    [
+      "2026-12-26",
+      "2.0.4 — 낮은 티어 PMC가 티어보다 좋은 탄을 들던 것 고침",
+      "2.0.4 — low-tier PMCs no longer carry ammo above their tier"
+    ],
+    [
+      "2026-12-26",
+      "2.0.5 — 도중에 멎던 스캐브 보충, 조준경 없이 나오던 PMC, 그라운드 제로의 PMC 싸움 고침",
+      "2.0.5 — fixed scav refills that stopped, PMCs without sights, and PMC fights on Ground Zero"
+    ],
+    [
+      "2026-12-27",
+      "2.0.6 — 봇 미리보기와 게임 안 AppleTree 창, PMC가 스캐브를 다시 공격함",
+      "2.0.6 — bot preview, in-game AppleTree window, PMCs attack scavs again"
     ]
   ],
   "v5": {
     "st": "yes",
-    "ver": "2.0.1",
-    "ko": "USEC와 BEAR가 다시 싸움, 블랙아웃 랩 소리 고침",
-    "en": "USEC and BEAR fight again, Blackout Lab sound fixed",
+    "ver": "2.0.6",
+    "ko": "봇 미리보기와 게임 안 AppleTree 창, PMC가 스캐브를 다시 공격함",
+    "en": "Bot preview, in-game AppleTree window, PMCs attack scavs again",
     "items": {
       "ko": [
-        "USEC와 BEAR가 서로 못 본 척하던 것 고침. 서버가 정한 적대 확률대로 싸움",
-        "블랙아웃 랩에서 벽과 문 너머 소리가 맵에 맞게 들림",
-        "레이드를 거듭할수록 메모리가 쌓이던 것 고침"
+        "봇 미리보기: 봇과 티어를 고르면 10명을 만들어 장비·탄·가방 속까지 보여 줌. 마음에 드는 봇은 세트로 복사",
+        "게임 안 창: 메인 메뉴나 은신처에서 내 장비 프리셋을 봇에게 입힘(F12에서 열거나 단축키 지정)",
+        "PMC가 스캐브를 봐도 거의 쏘지 않던 것 고침. 맵마다 정해진 확률(70~100%)대로 싸움",
+        "레이드 도중에 나오는 PMC 분대원이 분대장과 떨어져 나오던 것 고침",
+        "수류탄이나 의약품만 받는 조끼·가방 칸에 봇이 다른 물건을 넣던 것 고침"
       ],
       "en": [
-        "USEC and BEAR no longer ignore each other. They follow the hostility chances set by the server",
-        "Sounds behind walls and doors match the map in the Blackout Lab",
-        "Memory no longer piles up raid after raid"
+        "Bot preview: pick a bot and tiers and see ten bots with their gear, ammo and backpack items. Copy one you like to a set",
+        "In-game window: put your own gear presets on bots from the main menu or hideout (open it from F12 or set a key)",
+        "PMCs rarely shot at scavs. They now fight by each map's own chance (70–100%)",
+        "PMC squads arriving mid-raid no longer spawn apart",
+        "Bots no longer put the wrong items in rig or backpack pockets made only for grenades or meds"
       ]
     },
-    "date": "2026-12-24",
-    "dl": "v2.0.1",
-    "dl4": "v1.3.0"
+    "date": "2026-12-27",
+    "dl": "v2.0.6",
+    "dl4": "v1.3.0",
+    "known": {
+      "ko": [
+        "서버와 클라이언트는 2.0.x끼리만 맞습니다. 둘 다 같이 바꿔 주세요.",
+        "Fika도 계속 지원합니다. 문제가 생기면 이슈 탭에 로그 파일을 꼭 같이 올려 주세요."
+      ],
+      "en": [
+        "Server and client must both be 2.0.x. Update them together.",
+        "Fika support continues. If something breaks, please attach your log files on the Issues tab."
+      ]
+    }
   }
 },
 {
