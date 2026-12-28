@@ -186,41 +186,48 @@ window.MODS = [
       "2026-12-27",
       "Rebuild 1.1.2 — PMC가 스캐브를 다시 공격함, 탄창 없는 총을 들고 멈칫하던 봇 고침",
       "Rebuild 1.1.2 — PMCs attack scavs again, bots with no magazine can reload"
+    ],
+    [
+      "2026-12-28",
+      "Rebuild 1.1.3 — 봇 진영끼리의 적대 관계를 직접 정함, 새 행동 여러 개, 은신처 야투경 고침",
+      "Rebuild 1.1.3 — decide which bot sides fight each other, new bot behaviour, night vision in the hideout fixed"
     ]
   ],
   "kind": "v",
   "lang": "both",
   "v5": {
     "st": "yes",
-    "ver": "Rebuild 1.1.2",
-    "ko": "PMC가 스캐브를 다시 공격함, 탄창 없는 총을 들고 멈칫하던 봇 고침",
-    "en": "PMCs attack scavs again, bots with no magazine can reload",
+    "ver": "Rebuild 1.1.3",
+    "ko": "봇 진영끼리의 적대 관계를 직접 정함, 새 행동 여러 개, 은신처 야투경 고침",
+    "en": "Decide which bot sides fight each other, new bot behaviour, night vision in the hideout fixed",
     "items": {
       "ko": [
-        "PMC가 스캐브를 봐도 거의 쏘지 않던 것 고침. 맵마다 정해진 확률(70~100%)대로 싸움",
-        "총에 탄창이 없는 채로 교전이 끝난 봇이 재장전을 못 하던 것 고침",
-        "1.1.0부터 F6와 웹 설정 화면이 같은 메뉴로 새로 바뀜. 핵심은 '빠른 설정'에 모음",
-        "1.1.0부터 봇의 헤드샷이 다시 통함. 너무 아프면 빠른 설정의 '머리 노리기'를 낮추면 됨",
-        "20레벨 이하 그라운드 제로에서 USEC와 BEAR가 서로 지나치던 것 고침"
+        "적대 관계 화면(웹): 봇 진영 14개가 서로 적인지, 중립인지, 아군인지를 고정하거나 퍼센트로 정함",
+        "새 행동: 아군이 총구 앞을 막으면 옆으로 비켜 쏨, 멀리서 사라진 적은 잊음, 크게 다치면 싸움에서 빠지기도 함",
+        "어두운 곳에 선 상대는 봇이 알아채는 데 최대 35% 더 걸림(기본 켜짐)",
+        "은신처에서 야투경이 켜지지 않던 것 고침",
+        "바로 앞에 붙어 선 분대원을 쏘던 것과 수류탄 앞에서 갔다 섰다 하던 것 고침"
       ],
       "en": [
-        "PMCs rarely shot at scavs. They now fight by each map's own chance (70–100%)",
-        "Bots whose gun had no magazine after a fight can reload again",
-        "Since 1.1.0, F6 and the web page share one new menu, with the essentials in Quick settings",
-        "Since 1.1.0, bot headshots count again. If it hurts too much, lower \"Head aiming\" in Quick settings",
-        "USEC and BEAR no longer walk past each other on the level 1–20 Ground Zero"
+        "\"Who fights whom\" web page: set each of 14 bot sides as enemy, neutral or friend, fixed or as a percentage",
+        "New behaviour: bots sidestep a squadmate in the line of fire, forget far enemies who vanish, and may break off a fight when badly hurt",
+        "Bots take up to 35% longer to notice someone standing in the dark (on by default)",
+        "Night vision works in the hideout again",
+        "Bots no longer shoot a squadmate right at their muzzle, or run to and fro in front of a grenade"
       ]
     },
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "known": {
       "ko": [
-        "공식 BigBrain 2.0.0을 따로 설치해야 합니다(이제 같이 넣지 않음). Fums의 Pathing Fixes도 권장합니다. 1.0.0을 쓰던 폴더라면 DrakiaXYZ-BigBrain·DrakiaXYZ-Waypoints 폴더를 먼저 지워 주세요."
+        "공식 BigBrain 2.0.0을 따로 설치해야 합니다(이제 같이 넣지 않음). Fums의 Pathing Fixes도 권장합니다. 1.0.0을 쓰던 폴더라면 DrakiaXYZ-BigBrain·DrakiaXYZ-Waypoints 폴더를 먼저 지워 주세요.",
+        "봇이 전보다 조금 빨리 쏩니다. 어렵게 느껴지시면 zzap 보통이나 쉬움 프리셋을 써 보십시오."
       ],
       "en": [
-        "Install the official BigBrain 2.0.0 yourself (no longer included). Pathing Fixes by Fums is recommended. Coming from 1.0.0, first delete the DrakiaXYZ-BigBrain and DrakiaXYZ-Waypoints folders."
+        "Install the official BigBrain 2.0.0 yourself (no longer included). Pathing Fixes by Fums is recommended. Coming from 1.0.0, first delete the DrakiaXYZ-BigBrain and DrakiaXYZ-Waypoints folders.",
+        "Bots shoot a little sooner than before. If that feels too hard, try the zzap normal or easy preset."
       ]
     },
-    "dl": "rebuild1.1.2",
+    "dl": "rebuild1.1.3",
     "with": [
       {
         "u": "https://sp-mod.com/mod/902/bigbrain",
@@ -2738,31 +2745,38 @@ window.MODS = [
       "2026-12-27",
       "2.0.6 — 봇 미리보기와 게임 안 AppleTree 창, PMC가 스캐브를 다시 공격함",
       "2.0.6 — bot preview, in-game AppleTree window, PMCs attack scavs again"
+    ],
+    [
+      "2026-12-28",
+      "2.0.7 — 봇 진영끼리의 적대 관계를 직접 정함, 방탄판이 비던 것 고침",
+      "2.0.7 — decide which bot sides fight each other, missing armor plates fixed"
     ]
   ],
   "v5": {
     "st": "yes",
-    "ver": "2.0.6",
-    "ko": "봇 미리보기와 게임 안 AppleTree 창, PMC가 스캐브를 다시 공격함",
-    "en": "Bot preview, in-game AppleTree window, PMCs attack scavs again",
+    "ver": "2.0.7",
+    "ko": "봇 진영끼리의 적대 관계를 직접 정함, 방탄판이 비던 것 고침",
+    "en": "Decide which bot sides fight each other, missing armor plates fixed",
     "items": {
       "ko": [
-        "봇 미리보기: 봇과 티어를 고르면 10명을 만들어 장비·탄·가방 속까지 보여 줌. 마음에 드는 봇은 세트로 복사",
-        "게임 안 창: 메인 메뉴나 은신처에서 내 장비 프리셋을 봇에게 입힘(F12에서 열거나 단축키 지정)",
-        "PMC가 스캐브를 봐도 거의 쏘지 않던 것 고침. 맵마다 정해진 확률(70~100%)대로 싸움",
-        "레이드 도중에 나오는 PMC 분대원이 분대장과 떨어져 나오던 것 고침",
-        "수류탄이나 의약품만 받는 조끼·가방 칸에 봇이 다른 물건을 넣던 것 고침"
+        "적대 관계 화면: 봇 진영 14개가 서로 적인지, 중립인지, 아군인지를 고정하거나 퍼센트로 정함. SAIN이 이 일을 맡으면 Gravity는 자동으로 비켜섬",
+        "PMC가 블랙 디비전·웨지·러시아군과 서로 지나치던 것 고침",
+        "방탄판 확률을 100%로 두었는데도 판이 비던 것 고침",
+        "탄창 없이 나오는 총과 약실이 빈 리볼버 고침",
+        "스폰만, 또는 장비만 끄는 스위치를 두 화면 맨 위에도 둠",
+        "기본 제공 장비 프리셋 Realistic Live-like를 뺌. 이미 적용한 장비 설정은 그대로 남음"
       ],
       "en": [
-        "Bot preview: pick a bot and tiers and see ten bots with their gear, ammo and backpack items. Copy one you like to a set",
-        "In-game window: put your own gear presets on bots from the main menu or hideout (open it from F12 or set a key)",
-        "PMCs rarely shot at scavs. They now fight by each map's own chance (70–100%)",
-        "PMC squads arriving mid-raid no longer spawn apart",
-        "Bots no longer put the wrong items in rig or backpack pockets made only for grenades or meds"
+        "\"Who fights whom\" page: set each of 14 bot sides as enemy, neutral or friend, fixed or as a percentage. Gravity steps aside when SAIN handles this",
+        "PMCs no longer walk past Black Division, Wedge and the Russian soldiers",
+        "Armor plates no longer go missing with the plate chance at 100%",
+        "Fixed guns without a magazine and revolvers with empty chambers",
+        "Switches to turn off only spawns or only loadouts are now at the top of both pages",
+        "The built-in loadout preset Realistic Live-like is removed. Loadout settings you already applied stay"
       ]
     },
-    "date": "2026-12-27",
-    "dl": "v2.0.6",
+    "date": "2026-12-28",
+    "dl": "v2.0.7",
     "dl4": "v1.3.0",
     "known": {
       "ko": [
