@@ -1118,18 +1118,15 @@ window.MODS = [
     "known": {
       "ko": [
         "3.0.0은 Show Me The Money 3.0.1과 함께 켜지지 않습니다. 둘 다 바꿔 주세요.",
-        "3.0.1은 디스코드에서만 나눕니다. GitHub에 있는 5.0판은 3.0.0입니다.",
         "확인 창 없이 바로 팔립니다."
       ],
       "en": [
         "Version 3.0.0 does not load with Show Me The Money 3.0.1. Update both.",
-        "3.0.1 is shared on Discord only. The 5.0 build on GitHub is 3.0.0.",
         "Items sell without a confirmation window."
       ]
-    },
-    "dl": "3.0.0",
-    "dl4": "fix1"
-  }
+    }
+  },
+  "dlDiscord": true
 },
 {
   "n": "Reach Extender",
@@ -1188,18 +1185,9 @@ window.MODS = [
         "Features and settings are the same as before."
       ]
     },
-    "date": "2026-12-29",
-    "dl": "2.0.0",
-    "dl4": "4.1",
-    "known": {
-      "ko": [
-        "2.0.1은 디스코드에서만 나눕니다. GitHub에 있는 5.0판은 2.0.0입니다."
-      ],
-      "en": [
-        "2.0.1 is shared on Discord only. The 5.0 build on GitHub is 2.0.0."
-      ]
-    }
-  }
+    "date": "2026-12-29"
+  },
+  "dlDiscord": true
 },
 {
   "n": "Skipper",
@@ -1600,10 +1588,9 @@ window.MODS = [
         "The calculation and settings file are unchanged."
       ]
     },
-    "date": "2026-12-23",
-    "dl": "4.0.0",
-    "dl4": "4.1"
-  }
+    "date": "2026-12-23"
+  },
+  "dlDiscord": true
 },
 {
   "n": "VeilSight",
@@ -2062,18 +2049,9 @@ window.MODS = [
         "Delete any old \"Transmog.dll\" in another folder."
       ]
     },
-    "date": "2026-12-29",
-    "dl": "2.0.0",
-    "dl4": "v1",
-    "known": {
-      "ko": [
-        "2.0.1은 디스코드에서만 나눕니다. GitHub에 있는 5.0판은 2.0.0입니다."
-      ],
-      "en": [
-        "2.0.1 is shared on Discord only. The 5.0 build on GitHub is 2.0.0."
-      ]
-    }
-  }
+    "date": "2026-12-29"
+  },
+  "dlDiscord": true
 },
 {
   "n": "Painter",
