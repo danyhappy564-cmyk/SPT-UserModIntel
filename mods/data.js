@@ -466,6 +466,46 @@ window.DELETED = [
   ],
   "repo": "Munitions-Expert-zzap--Bootleg-",
   "dl4": "4.1"
+},
+{
+  "n": "Geko's Better Progression",
+  "a": "DrunkGeko (marbL-)",
+  "ours": "Geko's Better Progression 4.1",
+  "official": "3.1.1",
+  "url": "https://sp-mod.com/mod/2088/gekos-better-progression",
+  "note": {
+    "ko": "저는 SPT 4.1판만 올렸습니다. SPT 5.0에서는 공식판을 쓰시면 됩니다.",
+    "en": "I only shared a build for SPT 4.1. On SPT 5.0, use the official one."
+  },
+  "paths": [
+    "BepInEx/plugins/gekos_api",
+    "SPT_Runtime/user/mods/Gekos_BetterProgression"
+  ],
+  "date": "2026-12-29",
+  "what": {
+    "ko": "스킬·상인·퀘스트 보상 등 성장 속도와 균형을 다시 짜는 모드입니다.",
+    "en": "Rebalances progression: skills, traders, quest rewards."
+  },
+  "repo": "Gekos_BetterProgressionCombied-zzap--Bootleg-"
+},
+{
+  "n": "AutoCompat Framework",
+  "a": "Solid-Rhoads",
+  "ours": "AutoCompat Framework 2.0.0",
+  "official": "",
+  "note": {
+    "ko": "공식 5.0판은 없습니다. 제 판을 더 고치거나 나누지 않기로 해서 뺐습니다.",
+    "en": "There is no official 5.0 release. I stopped updating and sharing my build."
+  },
+  "paths": [
+    "SPT_Runtime/user/mods/AutoCompatFramework"
+  ],
+  "date": "2026-12-29",
+  "what": {
+    "ko": "모드 무기·부품·탄약끼리 서로 꽂히도록 서버가 켜질 때 자동으로 맞춰 주는 모드입니다.",
+    "en": "At server start, makes modded guns, parts and ammo fit each other automatically."
+  },
+  "repo": "AutoCompat-Framework-zzap--Bootleg-"
 }
 ];
 window.MODS = [
@@ -791,6 +831,11 @@ window.MODS = [
     "st": "map",
     "ko": "쇄빙선 맵은 SPT 5.0 게임에 이미 들어 있어 5.0판이 필요 없습니다.",
     "en": "The Icebreaker map is already part of the game in SPT 5.0, so no 5.0 build is needed."
+  },
+  "dlDiscord": true,
+  "note": {
+    "ko": "SPT 4.1용으로 마무리한 모드입니다. 더 고치지 않고, 파일은 디스코드에서 나눕니다.",
+    "en": "Finished on SPT 4.1. No more updates. The files are shared on Discord."
   }
 },
 {
@@ -1031,29 +1076,26 @@ window.MODS = [
         "상인 시세가 레이드를 거듭할수록 메모리에 쌓이던 것 고침",
         "기능과 설정은 이전 판과 같습니다.",
         "클라와 서버를 zip 하나로 합침",
-        "Quick Sell을 같이 쓰면 Quick Sell도 3.0.0으로 바꾸십시오."
+        "Quick Sell을 같이 쓰면 Quick Sell도 3.0.1로 바꾸십시오."
       ],
       "en": [
         "Trader prices no longer build up in memory from raid to raid",
         "Features and settings are the same as before.",
         "Client and server now come in one zip.",
-        "If you use Quick Sell, update it to 3.0.0 as well."
+        "If you use Quick Sell, update it to 3.0.1 as well."
       ]
     },
     "date": "2026-12-29",
-    "dl": "3.0.0",
-    "dl4": "4.1%28fix1%29",
     "known": {
       "ko": [
-        "Quick Sell을 같이 쓰시면 둘 다 3.0.1로 바꿔 주세요.",
-        "3.0.1은 디스코드에서만 나눕니다. GitHub에 있는 5.0판은 3.0.0입니다."
+        "Quick Sell을 같이 쓰시면 둘 다 3.0.1로 바꿔 주세요."
       ],
       "en": [
-        "If you use Quick Sell, update both to 3.0.1.",
-        "3.0.1 is shared on Discord only. The 5.0 build on GitHub is 3.0.0."
+        "If you use Quick Sell, update both to 3.0.1."
       ]
     }
-  }
+  },
+  "dlDiscord": true
 },
 {
   "n": "Show Me The Money: Quick Sell",
@@ -1106,12 +1148,12 @@ window.MODS = [
       "ko": [
         "Show Me The Money 3.0.1과 함께 켜지게 함. 기능은 3.0.0과 같음",
         "기능과 설정은 이전 판과 같습니다.",
-        "Show Me The Money 3.0.0이 필요합니다."
+        "Show Me The Money 3.0.1이 필요합니다."
       ],
       "en": [
         "Now loads with Show Me The Money 3.0.1. Features are the same as 3.0.0",
         "Features and settings are the same as before.",
-        "Requires Show Me The Money 3.0.0."
+        "Requires Show Me The Money 3.0.1."
       ]
     },
     "date": "2026-12-29",
@@ -1257,64 +1299,14 @@ window.MODS = [
     "date": "2026-12-26",
     "known": {
       "ko": [
-        "2.1.0은 디스코드에서만 나눕니다. GitHub에 있는 5.0판은 2.0.0입니다.",
         "메인 스토리 스킵은 되돌릴 수 없습니다. 켜기 전에 프로필을 백업해 주세요."
       ],
       "en": [
-        "2.1.0 is shared on Discord only. The 5.0 build on GitHub is 2.0.0.",
         "Skipping the main story cannot be undone. Back up your profile before turning it on."
       ]
-    },
-    "dl": "2.0.0",
-    "dl4": "1.0.0"
-  }
-},
-{
-  "n": "Geko's Better Progression",
-  "a": "DrunkGeko (marbL-)",
-  "side": "cs",
-  "s": "2026-09-08",
-  "docsEn": true,
-  "v": "game",
-  "repo": "Gekos_BetterProgressionCombied-zzap--Bootleg-",
-  "orig": "https://forge.sp-tarkov.com/mod/2088/gekos-better-progression",
-  "what": {
-    "ko": "스킬·상인·퀘스트 보상 등 성장 속도와 균형을 다시 짜는 모드입니다.",
-    "en": "Rebalances progression: skills, traders, quest rewards."
+    }
   },
-  "plus": {
-    "ko": [
-      "SPT 4.1용으로 게임·서버 양쪽 고침 — 패치 대상 41개 전부 실제 4.1 파일로 조회해 확인",
-      "4.1에서 서버를 죽이던 원인(설정 수명 규칙 변경) 수정",
-      "조용히 깨질 뻔한 버그 2개 미리 수정",
-      "보안 컨테이너 퀘스트 보상을 다른 모드를 다 불러온 뒤 다시 확인"
-    ],
-    "en": [
-      "Fixed both game and server sides for SPT 4.1 — all 41 patch targets looked up in the real 4.1 files",
-      "Fixed what crashed the server on 4.1 (a lifetime rule change)",
-      "Caught two bugs that would have broken silently",
-      "Secure container quest rewards re-checked after all mods load"
-    ]
-  },
-  "tl": [
-    [
-      "2026-09-08",
-      "SPT 4.1.5 포팅",
-      "SPT 4.1.5 port"
-    ],
-    [
-      "2026-09-24",
-      "보안 컨테이너 퀘스트 보상 보강",
-      "Secure container quest rewards hardened"
-    ]
-  ],
-  "kind": "p",
-  "lang": "en",
-  "v5": {
-    "st": "no",
-    "ko": "SPT 5.0판은 없습니다.",
-    "en": "There is no SPT 5.0 build."
-  }
+  "dlDiscord": true
 },
 {
   "n": "SPT Scope Tweaks",
@@ -1368,10 +1360,9 @@ window.MODS = [
         "The multiplier no longer stacks when you have several of the same scope."
       ]
     },
-    "date": "2026-12-23",
-    "dl": "2.0.0",
-    "dl4": "4.1"
-  }
+    "date": "2026-12-23"
+  },
+  "dlDiscord": true
 },
 {
   "n": "Weapon Attachment Modifier",
@@ -1437,10 +1428,9 @@ window.MODS = [
       "en": [
         "All multipliers start at 1.0, so nothing changes until you set them."
       ]
-    },
-    "dl": "4.0.0",
-    "dl4": "4.1"
-  }
+    }
+  },
+  "dlDiscord": true
 },
 {
   "n": "Raid Armor Repair",
@@ -1653,10 +1643,9 @@ window.MODS = [
         "Brightness is measured on the Icebreaker and in the blackout Lab too."
       ]
     },
-    "date": "2026-12-23",
-    "dl": "2.0.0",
-    "dl4": "VeilSight-zzap-Bootlegv2"
-  }
+    "date": "2026-12-23"
+  },
+  "dlDiscord": true
 },
 {
   "n": "Quest Tweaks",
@@ -1745,17 +1734,14 @@ window.MODS = [
     "date": "2026-12-27",
     "known": {
       "ko": [
-        "5.0.1은 디스코드에서만 나눕니다. GitHub에 있는 5.0판은 5.0.0입니다.",
         "기본 설정은 모두 꺼져 있습니다. 원하는 완화를 켜야 바뀝니다."
       ],
       "en": [
-        "5.0.1 is shared on Discord only. The 5.0 build on GitHub is 5.0.0.",
         "Everything is off by default. Turn on the relaxations you want."
       ]
-    },
-    "dl": "5.0.0",
-    "dl4": "v4"
-  }
+    }
+  },
+  "dlDiscord": true
 },
 {
   "n": "Scrollable Attachments",
@@ -1807,10 +1793,9 @@ window.MODS = [
         "The scroll window and yellow borders were rebuilt for the SPT 5.0 part list. Features and settings are unchanged."
       ]
     },
-    "date": "2026-12-23",
-    "dl": "2.0.0",
-    "dl4": "v1"
-  }
+    "date": "2026-12-23"
+  },
+  "dlDiscord": true
 },
 {
   "n": "PiP-Disabler",
@@ -1926,66 +1911,6 @@ window.MODS = [
     "date": "2026-12-24",
     "dl": "4.0.1",
     "dl4": "v3.8.1"
-  }
-},
-{
-  "n": "AutoCompat Framework",
-  "a": "Solid-Rhoads",
-  "side": "s",
-  "s": "2026-10-12",
-  "docsEn": true,
-  "v": "game",
-  "repo": "AutoCompat-Framework-zzap--Bootleg-",
-  "orig": "https://github.com/Solid-Rhoads/AutoCompat-Framework",
-  "what": {
-    "ko": "모드 무기·부품·탄약끼리 서로 꽂히도록 서버가 켜질 때 자동으로 맞춰 주는 모드입니다.",
-    "en": "At server start, makes modded guns, parts and ammo fit each other automatically."
-  },
-  "plus": {
-    "ko": [
-      "SPT 3.11용 원작을 SPT 4.1 서버 언어(C#)로 새로 씀",
-      "4.1 새 바닐라 아이템 29개가 모드 아이템으로 잘못 잡히지 않게 목록 갱신",
-      "모드 파일을 한 번만 읽어 훨씬 빨라짐, 모드 구성이 바뀌면 자동으로 다시 만듦"
-    ],
-    "en": [
-      "Rewrote the SPT 3.11 original in C# for SPT 4.1",
-      "Updated the vanilla list so 29 new 4.1 items aren't treated as modded",
-      "Reads mod files once (much faster), rebuilds its cache when mods change"
-    ]
-  },
-  "tl": [
-    [
-      "2026-10-12",
-      "SPT 4.1 서버용으로 첫 포팅, 실제 4.1.6 서버에서 기동 확인",
-      "First port to SPT 4.1 server, booted on a real 4.1.6 server"
-    ],
-    [
-      "2026-12-23",
-      "2.0.0 — SPT 5.0에서 쓰는 판 공개. 5.0 아이템 목록으로 새로 맞춤",
-      "2.0.0 — SPT 5.0 build released. Item list rebuilt for 5.0"
-    ]
-  ],
-  "kind": "p",
-  "lang": "none",
-  "note": {
-    "ko": "나비팩 전용입니다.",
-    "en": "For the Navi pack only."
-  },
-  "v5": {
-    "st": "yes",
-    "ver": "2.0.0",
-    "ko": "5.0 아이템 목록으로 새로 맞춤",
-    "en": "Item list rebuilt for 5.0",
-    "items": {
-      "ko": [
-        "기본 아이템 목록을 5.0 자료로 다시 뽑음. 5.0의 새 무기·부품·탄약이 모드 아이템으로 잘못 잡히지 않습니다."
-      ],
-      "en": [
-        "The vanilla item list was rebuilt from SPT 5.0 data, so new 5.0 weapons, parts and ammo are no longer mistaken for modded items."
-      ]
-    },
-    "date": "2026-12-23",
-    "dl": "2.0.0"
   }
 },
 {
@@ -2185,6 +2110,11 @@ window.MODS = [
     "st": "map",
     "ko": "터미널 맵은 SPT 5.0 게임에 이미 들어 있어 5.0판이 필요 없습니다.",
     "en": "Terminal map is already part of the game in SPT 5.0, so no 5.0 build is needed."
+  },
+  "dlDiscord": true,
+  "note": {
+    "ko": "SPT 4.1용으로 마무리한 모드입니다. 더 고치지 않고, 파일은 디스코드에서 나눕니다.",
+    "en": "Finished on SPT 4.1. No more updates. The files are shared on Discord."
   }
 },
 {
@@ -2222,6 +2152,11 @@ window.MODS = [
     "st": "map",
     "ko": "새 인터체인지 맵은 SPT 5.0 게임에 이미 들어 있어 5.0판이 필요 없습니다.",
     "en": "The new Interchange map is already part of the game in SPT 5.0, so no 5.0 build is needed."
+  },
+  "dlDiscord": true,
+  "note": {
+    "ko": "SPT 4.1용으로 마무리한 모드입니다. 더 고치지 않고, 파일은 디스코드에서 나눕니다.",
+    "en": "Finished on SPT 4.1. No more updates. The files are shared on Discord."
   }
 },
 {
@@ -2264,6 +2199,11 @@ window.MODS = [
     "st": "map",
     "ko": "새 등대 맵은 SPT 5.0 게임에 이미 들어 있어 5.0판이 필요 없습니다.",
     "en": "The new Lighthouse map is already part of the game in SPT 5.0, so no 5.0 build is needed."
+  },
+  "dlDiscord": true,
+  "note": {
+    "ko": "SPT 4.1용으로 마무리한 모드입니다. 더 고치지 않고, 파일은 디스코드에서 나눕니다.",
+    "en": "Finished on SPT 4.1. No more updates. The files are shared on Discord."
   }
 },
 {
@@ -2359,10 +2299,9 @@ window.MODS = [
         "The Lab drawing still misses a few areas. Your position marker is correct there too.",
         "Do not install it together with DynamicMaps-Extended."
       ]
-    },
-    "dl": "2.1.0",
-    "dl4": "v2"
-  }
+    }
+  },
+  "dlDiscord": true
 },
 {
   "site": {

@@ -20,7 +20,7 @@ Both reviews below were written for SPT 4.1. Behaviour and conclusions may diffe
 
 ## zzap mods change log (original · variant · port)
 
-9 original, 15 variant and 19 ported mods (43 total) in tabs, plus separate tabs for new versions (UPDATE) and mods replaced by an official release (DELETED), with date-ordered changes, improvements, and guide / in-game languages (Korean only, English only, or both), and whether an SPT 5.0 build exists. Korean/English switch, phone-friendly.
+9 original, 15 variant and 17 ported mods (41 total) in tabs, plus separate tabs for new versions (UPDATE) and mods taken off the list (DELETED), with date-ordered changes, improvements, and guide / in-game languages (Korean only, English only, or both), and whether an SPT 5.0 build exists. Korean/English switch, phone-friendly.
 Updated only on request — the as-of date is at the top of the page.
 
 | Page | Use |

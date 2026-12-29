@@ -22,9 +22,9 @@
       lgV5: "SPT 4.1판과 5.0판은 서로 바꿔 쓸 수 없습니다. 쓰는 SPT에 맞는 판을 받아 주세요.",
       sortLbl: "정렬", sortStart: "작업 시작 순", sortLast: "최근 변경 순",
       tabs: { o: "오리지널", v: "변형", p: "포팅", u: "UPDATE", d: "DELETED" },
-      tabDesc: { o: "제가 처음부터 만든 모드입니다(아이디어나 일부 기능을 참고한 경우 원작자를 적었습니다).", v: "다른 분의 모드를 바탕으로 원작에 없던 기능을 넣거나 동작을 크게 바꾼 것입니다.", p: "다른 분의 모드를 SPT 4.1과 5.0에서 돌아가게 옮긴 것입니다. 기능은 원작과 거의 같고 버그만 고쳤습니다.", u: "12월 28일 글 뒤에 새 판이 나온 모드입니다. 모두 SPT 5.0판이고, 화살표 왼쪽이 그때 판, 오른쪽이 지금 판입니다.", d: "원작의 공식 SPT 5.0판이 나와서 12월 29일에 제 판을 목록에서 뺀 모드입니다. 앞으로는 모드 사이트 Forge에 있는 공식판을 쓰시면 됩니다." },
+      tabDesc: { o: "제가 처음부터 만든 모드입니다(아이디어나 일부 기능을 참고한 경우 원작자를 적었습니다).", v: "다른 분의 모드를 바탕으로 원작에 없던 기능을 넣거나 동작을 크게 바꾼 것입니다.", p: "다른 분의 모드를 SPT 4.1과 5.0에서 돌아가게 옮긴 것입니다. 기능은 원작과 거의 같고 버그만 고쳤습니다.", u: "12월 28일 글 뒤에 새 판이 나온 모드입니다. 모두 SPT 5.0판이고, 화살표 왼쪽이 그때 판, 오른쪽이 지금 판입니다.", d: "12월 29일에 목록에서 뺀 모드입니다. 대부분 원작의 공식 SPT 5.0판이 나와서 뺐으니, 앞으로는 모드 사이트 Forge에 있는 공식판을 쓰시면 됩니다." },
       uDisc: "디스코드에서 배포", uGh: "GitHub·디스코드에서 배포", uBack: "목록에 다시 넣음",
-      dOurs: "제가 올렸던 판", dOff: "공식 5.0판", dRule: "공식판을 넣기 전에 제 판을 먼저 지워 주세요. 둘이 같이 있으면 충돌합니다. 공식판의 숫자가 더 낮은 모드도 있지만, 번호를 따로 매긴 것이라 그대로 바꾸시면 됩니다.", dPaths: "지울 파일과 폴더", dOffLink: "공식판 보기", d4: "SPT 4.1을 쓰시면 전에 받은 4.1판을 그대로 쓰시면 됩니다.",
+      dOurs: "제가 올렸던 판", dOff: "공식 5.0판", dNone: "없음", dRule: "공식판을 넣기 전에 제 판을 먼저 지워 주세요. 둘이 같이 있으면 충돌합니다. 공식판의 숫자가 더 낮은 모드도 있지만, 번호를 따로 매긴 것이라 그대로 바꾸시면 됩니다.", dPaths: "지울 파일과 폴더", dOffLink: "공식판 보기", d4: "SPT 4.1을 쓰시면 전에 받은 4.1판을 그대로 쓰시면 됩니다.",
       side: { c: "게임(클라이언트)", s: "서버", cs: "게임 + 서버", t: "별도 프로그램" },
       docs2: "설명서 한·영", docs1: "설명서 한국어 + 원작 영어",
       lang: { ko: "게임 안: 한국어만", en: "게임 안: 영어만", both: "게임 안: 한국어·영어", multi: "게임 안: 여러 언어", none: "게임 안 글자 없음" },
@@ -35,7 +35,7 @@
       pre: "원본 모드를 먼저 설치한 뒤 이 판을 덮어써야 작동합니다.", preLink: "원본 모드 받기",
       dl: "다운로드 (릴리즈)", dl5: "SPT 5.0판 받기", dl4: "SPT 4.1판 받기", known: "참고", orig: "원작 보기", repo: "저장소",
       empty: "이 조건에 맞는 모드가 없습니다.",
-      foot1: "배포하지 않는 모드는 이 목록에 없습니다. 공식판이 나와 뺀 모드는 DELETED 탭에 있습니다.",
+      foot1: "배포하지 않는 모드는 이 목록에 없습니다. 뺀 모드는 DELETED 탭에 있습니다.",
       foot2: "이 페이지는 요청이 있을 때만 갱신합니다. 위 기준일 이후 바뀐 것은 반영돼 있지 않을 수 있습니다.",
       src: "소스"
     },
@@ -55,9 +55,9 @@
       lgV5: "SPT 4.1 and 5.0 builds are not interchangeable. Get the one that matches your SPT.",
       sortLbl: "Sort", sortStart: "By start date", sortLast: "Recently changed",
       tabs: { o: "Original", v: "Variant", p: "Port", u: "UPDATE", d: "DELETED" },
-      tabDesc: { o: "Mods I made from scratch (authors are credited where an idea or a feature came from someone else).", v: "Based on someone else's mod, with features the original doesn't have or with clearly changed behaviour.", p: "Someone else's mod moved to run on SPT 4.1 and 5.0. Features match the original; only bugs were fixed.", u: "Mods with a new version since the December 28 post. All are SPT 5.0 builds. Left of the arrow is the version back then, right is the current one.", d: "Mods I took off the list on December 29 because the original now has an official SPT 5.0 release. Please use the official one on Forge from now on." },
+      tabDesc: { o: "Mods I made from scratch (authors are credited where an idea or a feature came from someone else).", v: "Based on someone else's mod, with features the original doesn't have or with clearly changed behaviour.", p: "Someone else's mod moved to run on SPT 4.1 and 5.0. Features match the original; only bugs were fixed.", u: "Mods with a new version since the December 28 post. All are SPT 5.0 builds. Left of the arrow is the version back then, right is the current one.", d: "Mods I took off the list on December 29. Most of them now have an official SPT 5.0 release, so please use the official one on Forge from now on." },
       uDisc: "Shared on Discord", uGh: "On GitHub and Discord", uBack: "Back on the list",
-      dOurs: "My build", dOff: "Official 5.0 release", dRule: "Delete my build before you add the official one. The two conflict when both are installed. Some official versions have a lower number because the two were numbered separately. Switch anyway.", dPaths: "Files and folders to delete", dOffLink: "Official release", d4: "On SPT 4.1, keep using the 4.1 build you already have.",
+      dOurs: "My build", dOff: "Official 5.0 release", dNone: "None", dRule: "Delete my build before you add the official one. The two conflict when both are installed. Some official versions have a lower number because the two were numbered separately. Switch anyway.", dPaths: "Files and folders to delete", dOffLink: "Official release", d4: "On SPT 4.1, keep using the 4.1 build you already have.",
       side: { c: "Game (client)", s: "Server", cs: "Game + server", t: "Standalone app" },
       docs2: "Guide KO · EN", docs1: "Guide KO + original EN",
       lang: { ko: "In game: Korean only", en: "In game: English only", both: "In game: Korean · English", multi: "In game: several languages", none: "No in-game text" },
@@ -68,7 +68,7 @@
       pre: "Install the original mod first, then extract this build over it.", preLink: "Get the original mod",
       dl: "Download (releases)", dl5: "Get the SPT 5.0 build", dl4: "Get the SPT 4.1 build", known: "Notes", orig: "Original", repo: "Repository",
       empty: "No mods match this filter.",
-      foot1: "Mods that are not released are left out. Mods replaced by an official release are in the DELETED tab.",
+      foot1: "Mods that are not released are left out. Mods I took off the list are in the DELETED tab.",
       foot2: "This page is updated only on request. Changes after the date above may be missing.",
       src: "Source"
     }
@@ -204,14 +204,14 @@
     return el("article", { cls: "card" }, [
       el("h3", { text: d.n }),
       el("p", { cls: "what", text: d.what[L] }),
-      el("dl", { cls: "facts" }, [row(t.dOurs, d.ours.split(" ").pop()), row(t.dOff, d.official), row(t.author, d.a)]),
+      el("dl", { cls: "facts" }, [row(t.dOurs, d.ours.split(" ").pop()), row(t.dOff, d.official || t.dNone), row(t.author, d.a)]),
       d.note ? el("p", { cls: "note", text: d.note[L] }) : null,
       d.dl4 ? el("p", { cls: "note", text: t.d4 }) : null,
       el("details", { cls: "tl" }, [
         el("summary", { text: t.dPaths + " (" + d.paths.length + ")" }),
         el("ul", { cls: "paths" }, d.paths.map(function (p) { return el("li", {}, [el("code", { text: p })]); }))
       ]),
-      SHOW_DL ? el("div", { cls: "links" }, [el("a", { cls: "btn primary", href: d.url, rel: "noopener", target: "_blank", text: t.dOffLink })]) : null
+      SHOW_DL && d.url ? el("div", { cls: "links" }, [el("a", { cls: "btn primary", href: d.url, rel: "noopener", target: "_blank", text: t.dOffLink })]) : null
     ]);
   }
 
