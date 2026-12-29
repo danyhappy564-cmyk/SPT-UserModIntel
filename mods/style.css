@@ -91,9 +91,12 @@ details.tl li .d { font-family: var(--font-mono); font-size: 12px; color: var(--
 .empty { color: var(--muted); font-size: 14px; }
 footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 16px; display: flex; flex-direction: column; gap: 6px; }
 footer a { color: var(--accent); }
-.tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--surface); }
-.tabs button { font: 700 15px var(--font-body); min-height: 48px; padding: 8px 4px; border: 0; border-right: 1px solid var(--line); background: transparent; color: var(--muted); cursor: pointer; }
-.tabs button:last-child { border-right: 0; }
+/* 탭 사이 가는 선은 바탕색이 비치는 1px 틈이다. 휴대폰은 위 3칸(종류) + 아래 2칸(UPDATE·DELETED) */
+.tabs { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--line); }
+.tabs button { grid-column: span 2; }
+.tabs button:nth-child(n+4) { grid-column: span 3; }
+@media (min-width: 620px) { .tabs { grid-template-columns: repeat(5, minmax(0, 1fr)); } .tabs button, .tabs button:nth-child(n+4) { grid-column: auto; } }
+.tabs button { font: 700 15px var(--font-body); min-height: 48px; padding: 8px 4px; border: 0; background: var(--surface); color: var(--muted); cursor: pointer; }
 .tabs button[aria-pressed="true"] { background: var(--accent); color: var(--bg); }
 .tabs button:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
 .tabdesc { font-size: 14px; color: var(--muted); margin-top: -14px; }
@@ -104,3 +107,16 @@ footer a { color: var(--accent); }
 .five h4 { margin: 0 0 4px; font-size: 14px; }
 .five ul { margin: 0; padding-left: 20px; font-size: 15px; }
 .five .small { margin: 6px 0 0; }
+/* UPDATE·DELETED 탭 */
+.uphead { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
+.vers { font-family: var(--font-mono); font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.vers b { color: var(--accent); font-weight: 500; }
+.chg { margin: 0; padding-left: 1.15em; display: flex; flex-direction: column; gap: 4px; font-size: 15px; }
+.note { font-size: 14px; color: var(--muted); }
+.facts { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 16px; font-size: 15px; }
+@media (min-width: 620px) { .facts { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.facts dt { font-size: 13px; color: var(--muted); }
+.facts dd { margin: 0; }
+.paths { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: 13px; }
+details.tl .paths li::before { content: none; }
+.paths code { font-family: var(--font-mono); overflow-wrap: anywhere; }
