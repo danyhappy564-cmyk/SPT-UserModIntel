@@ -37,25 +37,19 @@ window.UPDATES = [
 {
   "n": "Gravity",
   "from": "2.0.6",
-  "ver": "2.0.8",
-  "date": "2026-12-29",
+  "ver": "2.0.7",
+  "date": "2026-12-28",
   "ko": [
-    "2.0.8: 새 맵 End of the Line의 PMC 자리, 보스 포보디르, 시작 보스를 다른 맵처럼 조절",
-    "2.0.8: 새 맵의 시작 보스가 부하 없이 혼자 나오던 것 고침",
-    "2.0.8: 포보디르 구역의 환영 5명을 동시 봇 상한에 넣지 않음. 넣으면 뒤에 올 PMC가 약 2분 밀렸음",
-    "2.0.7: 봇 진영 14개가 서로 적인지, 중립인지, 아군인지 직접 정함",
-    "2.0.7: 방탄판 확률을 100%로 두었는데도 판이 비던 것 고침"
+    "봇 진영 14개가 서로 적인지, 중립인지, 아군인지 직접 정함",
+    "방탄판 확률을 100%로 두었는데도 판이 비던 것 고침"
   ],
   "en": [
-    "2.0.8: set PMC spots, the boss Povodyr and the starting bosses of the new map End of the Line like on any other map",
-    "2.0.8: starting bosses on the new map no longer spawn without their guards",
-    "2.0.8: the 5 phantoms in Povodyr's zone no longer count toward the bot cap, which delayed later PMCs by about 2 minutes",
-    "2.0.7: decide whether each of 14 bot sides is an enemy, neutral or a friend",
-    "2.0.7: armor plates no longer go missing with the plate chance at 100%"
+    "decide whether each of 14 bot sides is an enemy, neutral or a friend",
+    "armor plates no longer go missing with the plate chance at 100%"
   ],
   "note": {
-    "ko": "새 맵 모드(Season Backport)를 쓰지 않으면 2.0.8은 2.0.7과 같습니다. 서버와 게임 쪽 파일을 함께 바꿔 주세요.",
-    "en": "Without the new map mod (Season Backport), 2.0.8 is the same as 2.0.7. Update the server and game files together."
+    "ko": "서버와 게임 쪽 파일을 함께 바꿔 주세요.",
+    "en": "Update the server and game files together."
   }
 },
 {
@@ -3015,23 +3009,15 @@ window.MODS = [
       "2026-12-28",
       "2.0.7 — 봇 진영끼리의 적대 관계를 직접 정함, 방탄판이 비던 것 고침",
       "2.0.7 — decide which bot sides fight each other, missing armor plates fixed"
-    ],
-    [
-      "2026-12-29",
-      "2.0.8 — 새 맵 End of the Line의 스폰 설정과 타임라인(디스코드)",
-      "2.0.8 — Spawn settings and timeline for the new map End of the Line (Discord)"
     ]
   ],
   "v5": {
     "st": "yes",
-    "ver": "2.0.8",
-    "ko": "새 맵 End of the Line의 스폰 설정과 타임라인",
-    "en": "Spawn settings and timeline for the new map End of the Line",
+    "ver": "2.0.7",
+    "ko": "봇 진영끼리의 적대 관계를 직접 정함, 방탄판이 비던 것 고침",
+    "en": "Decide which bot sides fight each other, missing armor plates fixed",
     "items": {
       "ko": [
-        "새 맵 End of the Line의 PMC 자리, 보스 포보디르, 시작 보스를 다른 맵처럼 조절",
-        "새 맵의 시작 보스가 부하 없이 혼자 나오던 것 고침",
-        "포보디르 구역의 환영 5명을 동시 봇 상한에 넣지 않음. 넣으면 뒤에 올 PMC가 약 2분 밀렸음",
         "적대 관계 화면: 봇 진영 14개가 서로 적인지, 중립인지, 아군인지를 고정하거나 퍼센트로 정함. SAIN이 이 일을 맡으면 Gravity는 자동으로 비켜섬",
         "PMC가 블랙 디비전·웨지·러시아군과 서로 지나치던 것 고침",
         "방탄판 확률을 100%로 두었는데도 판이 비던 것 고침",
@@ -3040,9 +3026,6 @@ window.MODS = [
         "기본 제공 장비 프리셋 Realistic Live-like를 뺌. 이미 적용한 장비 설정은 그대로 남음"
       ],
       "en": [
-        "set PMC spots, the boss Povodyr and the starting bosses of the new map End of the Line like on any other map",
-        "starting bosses on the new map no longer spawn without their guards",
-        "the 5 phantoms in Povodyr's zone no longer count toward the bot cap, which delayed later PMCs by about 2 minutes",
         "\"Who fights whom\" page: set each of 14 bot sides as enemy, neutral or friend, fixed or as a percentage. Gravity steps aside when SAIN handles this",
         "PMCs no longer walk past Black Division, Wedge and the Russian soldiers",
         "Armor plates no longer go missing with the plate chance at 100%",
@@ -3051,19 +3034,15 @@ window.MODS = [
         "The built-in loadout preset Realistic Live-like is removed. Loadout settings you already applied stay"
       ]
     },
-    "date": "2026-12-29",
+    "date": "2026-12-28",
     "dl": "v2.0.7",
     "dl4": "v1.3.0",
     "known": {
       "ko": [
-        "새 맵 모드(Season Backport)를 쓰지 않으면 2.0.8은 2.0.7과 같습니다. 서버와 게임 쪽 파일을 함께 바꿔 주세요.",
-        "2.0.8은 디스코드에서만 나눕니다. GitHub에 있는 5.0판은 2.0.7입니다.",
         "서버와 클라이언트는 2.0.x끼리만 맞습니다. 둘 다 같이 바꿔 주세요.",
         "Fika도 계속 지원합니다. 문제가 생기면 이슈 탭에 로그 파일을 꼭 같이 올려 주세요."
       ],
       "en": [
-        "Without the new map mod (Season Backport), 2.0.8 is the same as 2.0.7. Update the server and game files together.",
-        "2.0.8 is shared on Discord only. The 5.0 build on GitHub is 2.0.7.",
         "Server and client must both be 2.0.x. Update them together.",
         "Fika support continues. If something breaks, please attach your log files on the Issues tab."
       ]
