@@ -8,7 +8,7 @@
    UPDATES = UPDATE 탭(지난 아카라이브 글 뒤에 바뀐 것만, 다음 글 때 새로 씀): n은 MODS의 n과 같게 · from 지난 글의 판 · ver 지금 판 · back 뺐다가 다시 올림 ·
    DELETED = DELETED 탭(내린 모드, 쌓아 둠): n 공식 이름 · ours 내가 올렸던 판 · official 공식판 · url 공식판 주소 · paths 지울 폴더 · dl4 남아 있는 4.1판 태그 */
 
-window.MODS_UPDATED = "2026-12-29";
+window.MODS_UPDATED = "2026-12-30";
 window.UPDATES = [
 {
   "n": "SAIN (zzap)",
@@ -37,15 +37,21 @@ window.UPDATES = [
 {
   "n": "Gravity",
   "from": "2.0.6",
-  "ver": "2.0.7",
-  "date": "2026-12-28",
+  "ver": "2.0.8",
+  "date": "2026-12-30",
   "ko": [
-    "봇 진영 14개가 서로 적인지, 중립인지, 아군인지 직접 정함",
-    "방탄판 확률을 100%로 두었는데도 판이 비던 것 고침"
+    "2.0.8: 레이드 중에 오는 PMC를 플레이어 시작 지점에서만 나오게 할 수 있음",
+    "2.0.8: AppleTree에서 부품을 사진의 X로 바로 빼고, 다른 세트의 총과 장비를 후보로 가져옴",
+    "2.0.8: 구경이 다른 총을 후보로 둔 세트에서 안 맞는 예비 탄창이 가던 것 고침",
+    "2.0.7: 봇 진영 14개가 서로 적인지, 중립인지, 아군인지 직접 정함",
+    "2.0.7: 방탄판 확률을 100%로 두었는데도 판이 비던 것 고침"
   ],
   "en": [
-    "decide whether each of 14 bot sides is an enemy, neutral or a friend",
-    "armor plates no longer go missing with the plate chance at 100%"
+    "2.0.8: PMCs that arrive mid-raid can be limited to player spawn points",
+    "2.0.8: in AppleTree, remove parts with the X on their picture and take guns and gear from other sets as choices",
+    "2.0.8: sets with guns of different calibers no longer give bots spare magazines that do not fit",
+    "2.0.7: decide whether each of 14 bot sides is an enemy, neutral or a friend",
+    "2.0.7: armor plates no longer go missing with the plate chance at 100%"
   ],
   "note": {
     "ko": "서버와 게임 쪽 파일을 함께 바꿔 주세요.",
@@ -3009,15 +3015,24 @@ window.MODS = [
       "2026-12-28",
       "2.0.7 — 봇 진영끼리의 적대 관계를 직접 정함, 방탄판이 비던 것 고침",
       "2.0.7 — decide which bot sides fight each other, missing armor plates fixed"
+    ],
+    [
+      "2026-12-30",
+      "2.0.8 — 레이드 중에 오는 PMC를 플레이어 시작 지점에서만, AppleTree 부품 빼기와 후보 가져오기",
+      "2.0.8 — mid-raid PMCs at player spawns only, quicker part removal and shared choices in AppleTree"
     ]
   ],
   "v5": {
     "st": "yes",
-    "ver": "2.0.7",
-    "ko": "봇 진영끼리의 적대 관계를 직접 정함, 방탄판이 비던 것 고침",
-    "en": "Decide which bot sides fight each other, missing armor plates fixed",
+    "ver": "2.0.8",
+    "ko": "레이드 중에 오는 PMC를 플레이어 시작 지점에서만, AppleTree 부품 빼기와 후보 가져오기",
+    "en": "Mid-raid PMCs at player spawns only, quicker part removal and shared choices in AppleTree",
     "items": {
       "ko": [
+        "웨이브 PMC 위치에 \"플레이어 시작 지점만\"을 더함. 맵마다 따로 정하고 기본값은 그대로",
+        "AppleTree: 세트 카드의 부품 사진에서 X로 바로 빼고 10초 안에 되돌림",
+        "AppleTree: 다른 세트의 총이나 장비를 한 칸의 후보로 가져옴. 끌어다 놓아도 됨",
+        "구경이 다른 총을 후보로 둔 세트에서 안 맞는 예비 탄창이 가던 것 고침",
         "적대 관계 화면: 봇 진영 14개가 서로 적인지, 중립인지, 아군인지를 고정하거나 퍼센트로 정함. SAIN이 이 일을 맡으면 Gravity는 자동으로 비켜섬",
         "PMC가 블랙 디비전·웨지·러시아군과 서로 지나치던 것 고침",
         "방탄판 확률을 100%로 두었는데도 판이 비던 것 고침",
@@ -3026,6 +3041,10 @@ window.MODS = [
         "기본 제공 장비 프리셋 Realistic Live-like를 뺌. 이미 적용한 장비 설정은 그대로 남음"
       ],
       "en": [
+        "New \"Player spawns only\" choice for wave PMCs, set per map. The default has not changed",
+        "AppleTree: remove a part with the X on its picture on the set card, with 10 seconds to undo",
+        "AppleTree: take guns and gear from another set as choices for a slot, also by dragging",
+        "Sets with guns of different calibers no longer give bots spare magazines that do not fit",
         "\"Who fights whom\" page: set each of 14 bot sides as enemy, neutral or friend, fixed or as a percentage. Gravity steps aside when SAIN handles this",
         "PMCs no longer walk past Black Division, Wedge and the Russian soldiers",
         "Armor plates no longer go missing with the plate chance at 100%",
@@ -3034,15 +3053,19 @@ window.MODS = [
         "The built-in loadout preset Realistic Live-like is removed. Loadout settings you already applied stay"
       ]
     },
-    "date": "2026-12-28",
-    "dl": "v2.0.7",
+    "date": "2026-12-30",
+    "dl": "v2.0.8",
     "dl4": "v1.3.0",
     "known": {
       "ko": [
+        "\"플레이어 시작 지점만\"은 빈 자리가 날 때까지 기다리므로 PMC가 늦게 오거나 덜 올 수 있습니다. 숲과 연구소에서 특히 그렇습니다.",
+        "Season Backport의 새 맵 End of the Line과 새 보스 포보디르는 지원하지 않고 그대로 둡니다.",
         "서버와 클라이언트는 2.0.x끼리만 맞습니다. 둘 다 같이 바꿔 주세요.",
         "Fika도 계속 지원합니다. 문제가 생기면 이슈 탭에 로그 파일을 꼭 같이 올려 주세요."
       ],
       "en": [
+        "With \"Player spawns only\", squads wait for a free point, so PMCs can come late or in smaller numbers. This shows most on Woods and Labs.",
+        "Season Backport's new map End of the Line and new boss Povodyr are not supported and are left alone.",
         "Server and client must both be 2.0.x. Update them together.",
         "Fika support continues. If something breaks, please attach your log files on the Issues tab."
       ]
