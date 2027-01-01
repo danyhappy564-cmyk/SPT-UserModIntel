@@ -8,7 +8,7 @@
    UPDATES = UPDATE 탭(지난 아카라이브 글 뒤에 바뀐 것만, 다음 글 때 새로 씀): n은 MODS의 n과 같게 · from 지난 글의 판 · ver 지금 판 · back 뺐다가 다시 올림 ·
    DELETED = DELETED 탭(내린 모드, 쌓아 둠): n 공식 이름 · ours 내가 올렸던 판 · official 공식판 · url 공식판 주소 · paths 지울 폴더 · dl4 남아 있는 4.1판 태그 */
 
-window.MODS_UPDATED = "2026-12-30";
+window.MODS_UPDATED = "2027-01-02";
 window.UPDATES = [
 {
   "n": "SAIN (zzap)",
@@ -697,17 +697,23 @@ window.MODS = [
       "2026-12-29",
       "Rebuild 1.1.4 — 새 맵 End of the Line 지원",
       "Rebuild 1.1.4 — Support for the new map End of the Line"
+    ],
+    [
+      "2026-12-30",
+      "Rebuild 1.1.5 — SAIN이 맡지 않는 봇(저격 스캐브, 즈랴치 등)도 총소리를 들음",
+      "Rebuild 1.1.5 — bots that SAIN does not control (sniper scavs, Zryachiy and others) hear gunshots again"
     ]
   ],
   "kind": "v",
   "lang": "both",
   "v5": {
     "st": "yes",
-    "ver": "Rebuild 1.1.4",
-    "ko": "새 맵 End of the Line 지원",
-    "en": "Support for the new map End of the Line",
+    "ver": "Rebuild 1.1.5",
+    "ko": "SAIN이 맡지 않는 봇도 총소리를 들음",
+    "en": "Bots that SAIN does not control hear gunshots again",
     "items": {
       "ko": [
+        "저격 스캐브, 즈랴치와 부하, 직접 바닐라로 둔 봇이 총소리를 전혀 듣지 못하던 것 고침",
         "새 맵 End of the Line을 연구소 같은 실내 맵으로 읽어 교전 거리와 움직임을 맞춤",
         "새 보스 포보디르와 부하, 환영은 새 맵 모드가 만든 싸움을 그대로 둠",
         "적대 관계 화면(웹): 봇 진영 14개가 서로 적인지, 중립인지, 아군인지를 고정하거나 퍼센트로 정함",
@@ -717,6 +723,7 @@ window.MODS = [
         "바로 앞에 붙어 선 분대원을 쏘던 것과 수류탄 앞에서 갔다 섰다 하던 것 고침"
       ],
       "en": [
+        "Sniper scavs, Zryachiy and his guards, and bots you set to vanilla never heard a gunshot. Fixed",
         "bots read the new map End of the Line as an indoor map like The Lab, so fighting range and movement fit it",
         "the new boss Povodyr, his guards and phantoms keep the fight made by the new map mod",
         "\"Who fights whom\" web page: set each of 14 bot sides as enemy, neutral or friend, fixed or as a percentage",
@@ -726,20 +733,20 @@ window.MODS = [
         "Bots no longer shoot a squadmate right at their muzzle, or run to and fro in front of a grenade"
       ]
     },
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "known": {
       "ko": [
-        "새 맵 모드(Season Backport)를 쓰지 않으면 1.1.4는 1.1.3과 같습니다.",
+        "저격 스캐브가 근처 총소리에 반응할 수 있으므로 전보다 조심하셔야 합니다.",
         "공식 BigBrain 2.0.0을 따로 설치해야 합니다(이제 같이 넣지 않음). Fums의 Pathing Fixes도 권장합니다. 1.0.0을 쓰던 폴더라면 DrakiaXYZ-BigBrain·DrakiaXYZ-Waypoints 폴더를 먼저 지워 주세요.",
         "봇이 전보다 조금 빨리 쏩니다. 어렵게 느껴지시면 zzap 보통이나 쉬움 프리셋을 써 보십시오."
       ],
       "en": [
-        "Without the new map mod (Season Backport), 1.1.4 is the same as 1.1.3.",
+        "Sniper scavs can now react to shots nearby, so be more careful around them.",
         "Install the official BigBrain 2.0.0 yourself (no longer included). Pathing Fixes by Fums is recommended. Coming from 1.0.0, first delete the DrakiaXYZ-BigBrain and DrakiaXYZ-Waypoints folders.",
         "Bots shoot a little sooner than before. If that feels too hard, try the zzap normal or easy preset."
       ]
     },
-    "dl": "rebuild1.1.4",
+    "dl": "rebuild1.1.5",
     "with": [
       {
         "u": "https://sp-mod.com/mod/902/bigbrain",
@@ -1881,17 +1888,29 @@ window.MODS = [
       "2026-12-24",
       "4.0.1 — 안 나오던 레티클, 고배율 크기, 조준 중 떨림·끊김 고침",
       "4.0.1 — Missing reticles, high-power scope size, trembling and stutter while aiming fixed"
+    ],
+    [
+      "2026-12-30",
+      "4.0.2 — 조준 중 배율을 바꿀 때 검은 원과 레티클이 화면과 따로 움직이던 것 고침",
+      "4.0.2 — The black ring and the reticle now move together with the zoom"
+    ],
+    [
+      "2027-01-01",
+      "4.0.3 — 게임을 켠 뒤 첫 레이드가 시작될 때 잠깐 멈추던 것 고침",
+      "4.0.3 — No more short freeze at the start of the first raid"
     ]
   ],
   "kind": "v",
   "lang": "both",
   "v5": {
     "st": "yes",
-    "ver": "4.0.1",
-    "ko": "안 나오던 레티클, 고배율 크기, 조준 중 떨림·끊김 고침",
-    "en": "Missing reticles, high-power scope size, trembling and stutter while aiming fixed",
+    "ver": "4.0.3",
+    "ko": "첫 레이드 시작 때 멈춤과 배율을 바꿀 때 스코프가 늦게 맞던 것 고침",
+    "en": "No freeze at the start of the first raid, and the scope follows magnification changes",
     "items": {
       "ko": [
+        "게임을 켠 뒤 첫 레이드가 시작될 때 잠깐 멈추던 것 고침. 모드가 많을수록 차이가 큼",
+        "조준 중 배율을 바꾸면 스코프 둘레의 검은 원과 레티클이 확대되는 화면과 함께 움직임",
         "고배율 스코프 여러 개에서 레티클이 안 나오던 것, 확대가 덜 되고 화면에 꽉 차던 것 고침",
         "조준 중 스코프 떨림과 주기적인 끊김을 고침",
         "배율을 돌려도 스코프 크기가 그대로. 크기는 F12의 \"스코프 크기\"에서 바꿈",
@@ -1900,6 +1919,8 @@ window.MODS = [
         "F12 설정을 7묶음으로 나누고 쉬운 말로 다시 적음"
       ],
       "en": [
+        "No more short freeze when the first raid after starting the game begins. The more mods you run, the bigger the difference",
+        "When you change magnification while aiming, the black ring and the reticle move together with the view",
         "High-power scopes that showed no reticle, or zoomed too little and filled the screen, are fixed",
         "No more trembling scope and fewer regular stutters while aiming",
         "The scope keeps one size while you change magnification. Set it in F12 under \"Scope size\"",
@@ -1908,8 +1929,8 @@ window.MODS = [
         "F12 settings are sorted into 7 groups in plain words"
       ]
     },
-    "date": "2026-12-24",
-    "dl": "4.0.1",
+    "date": "2027-01-01",
+    "dl": "4.0.3",
     "dl4": "v3.8.1"
   }
 },
@@ -3070,6 +3091,64 @@ window.MODS = [
         "Fika support continues. If something breaks, please attach your log files on the Issues tab."
       ]
     }
+  }
+},
+{
+  "n": "Right Now",
+  "a": "R_F",
+  "side": "c",
+  "s": "2026-12-29",
+  "docsEn": true,
+  "v": "game",
+  "what": {
+    "ko": "임무를 안 했어도 쇄빙선, 미궁(래버린스), 터미널을 지도 화면에서 바로 고르는 모드입니다.",
+    "en": "Pick Icebreaker, Labyrinth and Terminal straight from the map screen, whatever your quest progress."
+  },
+  "plus": {
+    "ko": [
+      "쇄빙선과 미궁은 처음부터 열려 있고 입장 아이템이 없어도 됩니다. 가지고 있어도 쓰지 않습니다.",
+      "터미널은 처음에 닫혀 있습니다. F12에서 켭니다.",
+      "End of the Line은 Season Backport를 깔았을 때만 나옵니다.",
+      "F12에서 맵마다 열기와 입장 아이템을 따로 켜고 끕니다. 끄면 게임 원래 규칙으로 돌아갑니다."
+    ],
+    "en": [
+      "Icebreaker and Labyrinth are open from the start and need no entry item. If you carry the item, it is not used up.",
+      "Terminal is closed at first. Turn it on in F12.",
+      "End of the Line is only shown when Season Backport is installed.",
+      "F12 has separate switches per map for opening it and for the entry item. Off means the game's own rules."
+    ]
+  },
+  "tl": [
+    [
+      "2026-12-29",
+      "1.0.0 — SPT 5.0에서 쓰는 판 공개(디스코드)",
+      "1.0.0 — SPT 5.0 build released (Discord)"
+    ]
+  ],
+  "kind": "o",
+  "lang": "both",
+  "dlDiscord": true,
+  "donate": true,
+  "v5": {
+    "st": "yes",
+    "ver": "1.0.0",
+    "date": "2026-12-29",
+    "known": {
+      "ko": [
+        "터미널은 게임의 마지막 이야기 임무입니다. 들어가면 이야기용 아이템 5개가 지워지고 입고 있던 장비를 빼앗깁니다. 레이드에서 얻은 것은 저장되지 않고 열린 탈출구도 없습니다. 준비가 되었을 때만 켜 주세요.",
+        "미궁과 End of the Line은 PMC로만 들어갑니다.",
+        "Fika에서는 아직 확인하지 못했습니다."
+      ],
+      "en": [
+        "Terminal is the game's final story mission. Entering removes five story items from your profile and takes the gear you are wearing. Nothing from the raid is saved and no extract is open. Turn it on only when you are ready.",
+        "Labyrinth and End of the Line are PMC only.",
+        "Not tested with Fika yet."
+      ]
+    }
+  },
+  "note": {
+    "ko": "아이디어: acidphantasm님의 Enable Labyrinth (코드는 새로 썼습니다).",
+    "en": "Idea from Enable Labyrinth by acidphantasm (the code was written from scratch)."
   }
 },
 {
