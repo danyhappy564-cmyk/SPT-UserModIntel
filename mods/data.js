@@ -13,45 +13,59 @@ window.UPDATES = [
 {
   "n": "SAIN (zzap)",
   "from": "Rebuild 1.1.2",
-  "ver": "Rebuild 1.1.4",
-  "date": "2026-12-29",
+  "ver": "Rebuild 1.2.0",
+  "date": "2027-01-02",
   "ko": [
+    "1.2.0: 분대원이 재장전하거나 치료하는 동안 옆의 봇이 엄호함",
+    "1.2.0: 재장전이나 치료를 시작해도 쓰던 엄폐물을 버리지 않음",
+    "1.2.0: PMC가 50m 밖의 적과 쏠 때 옆으로 자리를 옮김(설정에서 끌 수 있음)",
+    "1.2.0: 팔을 다치면 조준이 느려지고, 손전등 눈부심은 멀수록 약해짐",
+    "1.2.0: 은신처에 들렀다 레이드에 들어가면 봇을 두 번씩 계산하던 것 고침",
+    "1.1.5: SAIN이 맡지 않는 봇(저격 스캐브, 즈랴치 등)도 총소리를 들음",
     "1.1.4: 새 맵 End of the Line을 연구소 같은 실내 맵으로 읽어 교전 거리와 움직임을 맞춤",
-    "1.1.4: 새 보스 포보디르와 부하, 환영은 새 맵 모드가 만든 싸움을 그대로 둠",
     "1.1.3: 아군이 막으면 비켜서 쏘고, 수류탄에서 흩어지고, 크게 다치면 물러남",
-    "1.1.3: 웹 화면에서 봇 진영끼리 적·중립·아군을 정함",
-    "1.1.3: 은신처에서 야투경이 안 켜지던 것 고침"
+    "1.1.3: 웹 화면에서 봇 진영끼리 적·중립·아군을 정함"
   ],
   "en": [
+    "1.2.0: bots cover a squadmate who is reloading or healing",
+    "1.2.0: starting a reload or a heal no longer makes a bot leave its cover",
+    "1.2.0: PMCs step sideways when trading shots beyond 50 m (you can turn it off)",
+    "1.2.0: a wounded arm slows a bot's aim, and flashlight glare fades with distance",
+    "1.2.0: visiting the hideout before a raid no longer makes every bot run twice per frame",
+    "1.1.5: bots that SAIN does not control (sniper scavs, Zryachiy and others) hear gunshots again",
     "1.1.4: bots read the new map End of the Line as an indoor map like The Lab, so fighting range and movement fit it",
-    "1.1.4: the new boss Povodyr, his guards and phantoms keep the fight made by the new map mod",
     "1.1.3: bots step aside when a squadmate blocks the shot, scatter from grenades and fall back when badly hurt",
-    "1.1.3: decide on the web page which bot sides are enemies, neutral or friends",
-    "1.1.3: night vision works in the hideout again"
+    "1.1.3: decide on the web page which bot sides are enemies, neutral or friends"
   ],
   "note": {
-    "ko": "새 맵 모드(Season Backport)를 쓰지 않으면 1.1.4는 1.1.3과 같습니다.",
-    "en": "Without the new map mod (Season Backport), 1.1.4 is the same as 1.1.3."
+    "ko": "기본 zzap 프리셋은 어두운 곳의 적을 전보다 조금 빨리 알아챕니다. 어려우면 zzap 보통이나 쉬움을 골라 주세요.",
+    "en": "The default zzap preset notices enemies in the dark a little sooner. If that is too hard, pick zzap normal or easy."
   }
 },
 {
   "n": "Gravity",
   "from": "2.0.6",
-  "ver": "2.0.8",
-  "date": "2026-12-30",
+  "ver": "2.0.9",
+  "date": "2027-01-02",
   "ko": [
+    "2.0.9: AppleTree: 총은 정한 그대로 두고 부착물만 Gravity가 봇마다 다르게 고르게 할 수 있음",
+    "2.0.9: 봇별 아이템 표에서 여러 아이템의 무게를 한꺼번에 바꿈",
+    "2.0.9: 60발 이상 탄창이 낮은 티어 PMC에게 나오던 것과 T1~T3 USEC가 거의 PACA만 입던 것 고침",
+    "2.0.9: 저격 스캐브 인원의 최소와 최대가 같으면 확률 100%에서도 안 나오던 것 고침",
+    "2.0.9: 협동에서 한 사람만 블랙아웃 랩이나 좀비판으로 들어가던 것 고침(실제 협동 판에서는 아직 확인 못 함)",
     "2.0.8: 레이드 중에 오는 PMC를 플레이어 시작 지점에서만 나오게 할 수 있음",
     "2.0.8: AppleTree에서 부품을 사진의 X로 바로 빼고, 다른 세트의 총과 장비를 후보로 가져옴",
-    "2.0.8: 구경이 다른 총을 후보로 둔 세트에서 안 맞는 예비 탄창이 가던 것 고침",
-    "2.0.7: 봇 진영 14개가 서로 적인지, 중립인지, 아군인지 직접 정함",
-    "2.0.7: 방탄판 확률을 100%로 두었는데도 판이 비던 것 고침"
+    "2.0.7: 봇 진영 14개가 서로 적인지, 중립인지, 아군인지 직접 정함"
   ],
   "en": [
+    "2.0.9: AppleTree: keep the gun you chose and let Gravity vary the attachments for each bot",
+    "2.0.9: change the weights of several items at once in the per-bot tables",
+    "2.0.9: magazines of 60 rounds or more no longer reach low-tier PMCs, and T1–T3 USEC wear more than the PACA",
+    "2.0.9: sniper scavs spawn again when their min and max counts are the same",
+    "2.0.9: a co-op group now gets the same Blackout Lab or zombie raid (not yet tried in a real co-op raid)",
     "2.0.8: PMCs that arrive mid-raid can be limited to player spawn points",
     "2.0.8: in AppleTree, remove parts with the X on their picture and take guns and gear from other sets as choices",
-    "2.0.8: sets with guns of different calibers no longer give bots spare magazines that do not fit",
-    "2.0.7: decide whether each of 14 bot sides is an enemy, neutral or a friend",
-    "2.0.7: armor plates no longer go missing with the plate chance at 100%"
+    "2.0.7: decide whether each of 14 bot sides is an enemy, neutral or a friend"
   ],
   "note": {
     "ko": "서버와 게임 쪽 파일을 함께 바꿔 주세요.",
@@ -702,17 +716,27 @@ window.MODS = [
       "2026-12-30",
       "Rebuild 1.1.5 — SAIN이 맡지 않는 봇(저격 스캐브, 즈랴치 등)도 총소리를 들음",
       "Rebuild 1.1.5 — bots that SAIN does not control (sniper scavs, Zryachiy and others) hear gunshots again"
+    ],
+    [
+      "2027-01-02",
+      "Rebuild 1.2.0 — 분대원 엄호, 엄폐 지키기, 사격과 시야 계산 고침",
+      "Rebuild 1.2.0 — bots cover squadmates and hold their cover, shooting and sight fixes"
     ]
   ],
   "kind": "v",
   "lang": "both",
   "v5": {
     "st": "yes",
-    "ver": "Rebuild 1.1.5",
-    "ko": "SAIN이 맡지 않는 봇도 총소리를 들음",
-    "en": "Bots that SAIN does not control hear gunshots again",
+    "ver": "Rebuild 1.2.0",
+    "ko": "분대원 엄호, 엄폐 지키기, 사격과 시야 계산 고침",
+    "en": "Bots cover squadmates and hold their cover, shooting and sight fixes",
     "items": {
       "ko": [
+        "분대원이 재장전하거나 치료하는 동안 옆의 봇이 엄호함",
+        "재장전이나 치료를 시작해도 쓰던 엄폐물을 버리지 않음",
+        "PMC가 50m 밖의 적과 쏠 때 옆으로 자리를 옮김(설정에서 끌 수 있음)",
+        "팔을 다치면 조준이 느려지고, 손전등 눈부심은 멀수록 약해짐",
+        "은신처에 들렀다 레이드에 들어가면 봇을 두 번씩 계산하던 것 고침",
         "저격 스캐브, 즈랴치와 부하, 직접 바닐라로 둔 봇이 총소리를 전혀 듣지 못하던 것 고침",
         "새 맵 End of the Line을 연구소 같은 실내 맵으로 읽어 교전 거리와 움직임을 맞춤",
         "새 보스 포보디르와 부하, 환영은 새 맵 모드가 만든 싸움을 그대로 둠",
@@ -723,6 +747,11 @@ window.MODS = [
         "바로 앞에 붙어 선 분대원을 쏘던 것과 수류탄 앞에서 갔다 섰다 하던 것 고침"
       ],
       "en": [
+        "Bots cover a squadmate who is reloading or healing",
+        "Starting a reload or a heal no longer makes a bot leave its cover",
+        "PMCs step sideways when trading shots beyond 50 m (you can turn it off)",
+        "A wounded arm slows a bot's aim, and flashlight glare fades with distance",
+        "Visiting the hideout before a raid no longer makes every bot run twice per frame",
         "Sniper scavs, Zryachiy and his guards, and bots you set to vanilla never heard a gunshot. Fixed",
         "bots read the new map End of the Line as an indoor map like The Lab, so fighting range and movement fit it",
         "the new boss Povodyr, his guards and phantoms keep the fight made by the new map mod",
@@ -733,20 +762,22 @@ window.MODS = [
         "Bots no longer shoot a squadmate right at their muzzle, or run to and fro in front of a grenade"
       ]
     },
-    "date": "2026-12-30",
+    "date": "2027-01-02",
     "known": {
       "ko": [
+        "기본 zzap 프리셋은 어두운 곳의 적을 전보다 조금 빨리 알아챕니다.",
         "저격 스캐브가 근처 총소리에 반응할 수 있으므로 전보다 조심하셔야 합니다.",
         "공식 BigBrain 2.0.0을 따로 설치해야 합니다(이제 같이 넣지 않음). Fums의 Pathing Fixes도 권장합니다. 1.0.0을 쓰던 폴더라면 DrakiaXYZ-BigBrain·DrakiaXYZ-Waypoints 폴더를 먼저 지워 주세요.",
         "봇이 전보다 조금 빨리 쏩니다. 어렵게 느껴지시면 zzap 보통이나 쉬움 프리셋을 써 보십시오."
       ],
       "en": [
+        "The default zzap preset notices enemies in the dark a little sooner than before.",
         "Sniper scavs can now react to shots nearby, so be more careful around them.",
         "Install the official BigBrain 2.0.0 yourself (no longer included). Pathing Fixes by Fums is recommended. Coming from 1.0.0, first delete the DrakiaXYZ-BigBrain and DrakiaXYZ-Waypoints folders.",
         "Bots shoot a little sooner than before. If that feels too hard, try the zzap normal or easy preset."
       ]
     },
-    "dl": "rebuild1.1.5",
+    "dl": "rebuild1.2.0",
     "with": [
       {
         "u": "https://sp-mod.com/mod/902/bigbrain",
@@ -3041,15 +3072,25 @@ window.MODS = [
       "2026-12-30",
       "2.0.8 — 레이드 중에 오는 PMC를 플레이어 시작 지점에서만, AppleTree 부품 빼기와 후보 가져오기",
       "2.0.8 — mid-raid PMCs at player spawns only, quicker part removal and shared choices in AppleTree"
+    ],
+    [
+      "2027-01-02",
+      "2.0.9 — AppleTree 부착물을 봇마다 다르게, 무게 한꺼번에 바꾸기, 협동과 낮은 티어 장비 고침",
+      "2.0.9 — attachments that vary per bot, change several weights at once, co-op and low-tier gear fixes"
     ]
   ],
   "v5": {
     "st": "yes",
-    "ver": "2.0.8",
-    "ko": "레이드 중에 오는 PMC를 플레이어 시작 지점에서만, AppleTree 부품 빼기와 후보 가져오기",
-    "en": "Mid-raid PMCs at player spawns only, quicker part removal and shared choices in AppleTree",
+    "ver": "2.0.9",
+    "ko": "AppleTree 부착물을 봇마다 다르게, 무게 한꺼번에 바꾸기, 협동과 낮은 티어 장비 고침",
+    "en": "Attachments that vary per bot, change several weights at once, co-op and low-tier gear fixes",
     "items": {
       "ko": [
+        "AppleTree: 총은 정한 그대로 두고 부착물만 Gravity가 봇마다 다르게 고르게 할 수 있음",
+        "봇별 아이템 표에서 여러 아이템의 무게를 한꺼번에 바꿈",
+        "60발 이상 탄창이 낮은 티어 PMC에게 나오던 것과 T1~T3 USEC가 거의 PACA만 입던 것 고침",
+        "저격 스캐브 인원의 최소와 최대가 같으면 확률 100%에서도 안 나오던 것 고침",
+        "협동에서 한 사람만 블랙아웃 랩이나 좀비판으로 들어가던 것 고침(실제 협동 판에서는 아직 확인 못 함)",
         "웨이브 PMC 위치에 \"플레이어 시작 지점만\"을 더함. 맵마다 따로 정하고 기본값은 그대로",
         "AppleTree: 세트 카드의 부품 사진에서 X로 바로 빼고 10초 안에 되돌림",
         "AppleTree: 다른 세트의 총이나 장비를 한 칸의 후보로 가져옴. 끌어다 놓아도 됨",
@@ -3062,6 +3103,11 @@ window.MODS = [
         "기본 제공 장비 프리셋 Realistic Live-like를 뺌. 이미 적용한 장비 설정은 그대로 남음"
       ],
       "en": [
+        "AppleTree: keep the gun you chose and let Gravity vary the attachments for each bot",
+        "Change the weights of several items at once in the per-bot tables",
+        "Magazines of 60 rounds or more no longer reach low-tier PMCs, and T1–T3 USEC wear more than the PACA",
+        "Sniper scavs spawn again when their min and max counts are the same",
+        "A co-op group now gets the same Blackout Lab or zombie raid (not yet tried in a real co-op raid)",
         "New \"Player spawns only\" choice for wave PMCs, set per map. The default has not changed",
         "AppleTree: remove a part with the X on its picture on the set card, with 10 seconds to undo",
         "AppleTree: take guns and gear from another set as choices for a slot, also by dragging",
@@ -3074,8 +3120,8 @@ window.MODS = [
         "The built-in loadout preset Realistic Live-like is removed. Loadout settings you already applied stay"
       ]
     },
-    "date": "2026-12-30",
-    "dl": "v2.0.8",
+    "date": "2027-01-02",
+    "dl": "v2.0.9",
     "dl4": "v1.3.0",
     "known": {
       "ko": [
